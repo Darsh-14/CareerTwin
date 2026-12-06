@@ -1,12 +1,14 @@
 import { PageHeader } from "@/components/PageHeader";
+import { PeopleTable } from "./PeopleTable";
 
 export default function Page() {
   return (
     <>
-      <PageHeader title="Founders ranked for you" subtitle="Indian startup founders ranked by what you have in common." />
-      <div className="rounded-2xl border border-dashed border-zinc-300 bg-white p-10 text-center text-sm text-zinc-400">
-        Coming in step 3.
-      </div>
+      <PageHeader
+        title="Founders ranked for you"
+        subtitle="Founders of Indian startups I'd want to work at, ranked by shared background and how well each startup fits you. Click a founder to see why."
+      />
+      <PeopleTable />
     </>
   );
 }

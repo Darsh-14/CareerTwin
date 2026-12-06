@@ -1,20 +1,185 @@
-import { Suspense } from "react";
-import { PageHeader } from "@/components/PageHeader";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { ArrowLeft, Briefcase, Building2, ExternalLink, GraduationCap, MapPin, ShieldCheck, Sparkles } from "lucide-react";
+import { Avatar } from "@/components/Avatar";
+import { founderById, founders, startupOf } from "@/lib/data";
+import type { VerificationSource } from "@/lib/types";
+import { CommonGround } from "./CommonGround";
 
-async function FounderId({ params }: { params: Promise<{ id: string }> }) {
-  const { id } = await params;
-  return <PageHeader title="Founder profile" subtitle={id} />;
+export function generateStaticParams() {
+  return founders.map((f) => ({ id: f.id }));
 }
 
-export default function FounderPage({ params }: PageProps<"/people/[id]">) {
+const VERIFY_LABEL: Record<VerificationSource, string> = { "company-site": "Company site", wikipedia: "Wikipedia", press: "Press" };
+
+export default async function FounderPage({ params }: PageProps<"/people/[id]">) {
+  const { id } = await params;
+  const f = founderById.get(id);
+  if (!f) notFound();
+  const s = startupOf(f);
+  const cofounders = founders.filter((x) => x.startupId === s.id && x.id !== f.id);
+
   return (
-    <>
-      <Suspense fallback={<div className="h-10 w-48 animate-pulse rounded bg-zinc-200" />}>
-        <FounderId params={params} />
-      </Suspense>
-      <div className="rounded-2xl border border-dashed border-zinc-300 bg-white p-10 text-center text-sm text-zinc-400">
-        Coming in step 4.
+    <div className="space-y-6">
+      <Link href="/people" className="inline-flex items-center gap-1 text-sm text-zinc-500 hover:text-zinc-900">
+        <ArrowLeft className="h-4 w-4" /> All founders
+      </Link>
+
+      {/* Header */}
+      <div className="flex flex-wrap items-start gap-5 rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm">
+        <Avatar name={f.name} size="lg" />
+        <div className="min-w-0 flex-1">
+          <h1 className="text-2xl font-semibold tracking-tight">{f.name}</h1>
+          <p className="text-zinc-600">
+            {f.role} · <span className="font-medium text-zinc-900">{s.name}</span>
+          </p>
+          <div className="mt-2 flex flex-wrap items-center gap-3 text-sm text-zinc-500">
+            <span className="inline-flex items-center gap-1">
+              <MapPin className="h-4 w-4" /> {f.location}
+            </span>
+            <span className="inline-flex items-center gap-1">
+              <ShieldCheck className="h-4 w-4 text-emerald-600" />
+              Verified via {f.verifiedBy.map((v) => VERIFY_LABEL[v]).join(", ")}
+            </span>
+          </div>
+        </div>
       </div>
-    </>
+
+      <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_380px]">
+        <div className="space-y-6">
+          {/* Experience */}
+          <section className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm">
+            <h2 className="mb-4 flex items-center gap-2 font-semibold">
+              <Briefcase className="h-4 w-4 text-zinc-400" /> Experience
+            </h2>
+            <ol className="relative space-y-5 border-l border-zinc-200 pl-6">
+              <TimelineItem title={f.role} org={s.name} sub={`${s.founded ? `${s.founded} – present · ` : ""}${s.city}`} current />
+              {f.pastCompanies.map((c) => (
+                <TimelineItem key={c.name} title={c.role ?? "Previously"} org={c.name} />
+              ))}
+            </ol>
+            {f.highlights.length > 0 && (
+              <ul className="mt-5 space-y-2 border-t border-zinc-100 pt-4">
+                {f.highlights.map((h) => (
+                  <li key={h} className="flex gap-2 text-sm text-zinc-700">
+                    <Sparkles className="mt-0.5 h-4 w-4 shrink-0 text-amber-500" /> {h}
+                  </li>
+                ))}
+              </ul>
+            )}
+            {f.pastCompanies.length === 0 && f.highlights.length === 0 && (
+              <p className="mt-4 text-xs text-zinc-400">No earlier roles are publicly documented in our sources, so none are shown.</p>
+            )}
+          </section>
+
+          {/* Education */}
+          <section className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm">
+            <h2 className="mb-4 flex items-center gap-2 font-semibold">
+              <GraduationCap className="h-4 w-4 text-zinc-400" /> Education
+            </h2>
+            {f.education.length ? (
+              <ul className="space-y-3">
+                {f.education.map((e) => (
+                  <li key={e.school} className="flex items-center gap-3">
+                    <span className="grid h-9 w-9 place-items-center rounded-lg bg-zinc-100 text-zinc-500">
+                      <GraduationCap className="h-4 w-4" />
+                    </span>
+                    <div>
+                      <p className="font-medium">{e.school}</p>
+                      {e.degree && <p className="text-xs text-zinc-500">{e.degree}</p>}
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p className="text-sm text-zinc-400">Not publicly documented in our sources.</p>
+            )}
+          </section>
+
+          {/* Startup */}
+          <section className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm">
+            <h2 className="mb-1 flex items-center gap-2 font-semibold">
+              <Building2 className="h-4 w-4 text-zinc-400" /> {s.name}
+            </h2>
+            <p className="mb-4 text-sm text-zinc-600">{s.oneLiner}</p>
+            <dl className="grid grid-cols-2 gap-x-6 gap-y-3 text-sm sm:grid-cols-3">
+              <Fact k="Stage" v={s.stage} />
+              <Fact k="Founded" v={s.founded ? String(s.founded) : "—"} />
+              <Fact k="HQ" v={s.city} />
+              <Fact k="Sectors" v={s.sectors.join(", ")} />
+              {s.investors.length > 0 && <Fact k="Investors" v={s.investors.join(", ")} />}
+              {s.techStack.length > 0 && <Fact k="Tech stack" v={s.techStack.join(", ")} />}
+            </dl>
+            <div className="mt-4 rounded-xl bg-brand-50/60 p-4 text-sm text-brand-900">
+              <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-brand-700">Why it&apos;s in the database</p>
+              {s.whyIdWorkThere}
+            </div>
+            <div className="mt-4 flex flex-wrap gap-4 text-sm">
+              <a href={s.website} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-brand-700 hover:underline">
+                Website <ExternalLink className="h-3.5 w-3.5" />
+              </a>
+              {s.careersUrl && (
+                <a href={s.careersUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-brand-700 hover:underline">
+                  Careers page <ExternalLink className="h-3.5 w-3.5" />
+                </a>
+              )}
+            </div>
+            {cofounders.length > 0 && (
+              <div className="mt-5 border-t border-zinc-100 pt-4">
+                <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-zinc-400">Co-founders</p>
+                <div className="flex flex-wrap gap-2">
+                  {cofounders.map((c) => (
+                    <Link key={c.id} href={`/people/${c.id}`} className="flex items-center gap-2 rounded-full border border-zinc-200 py-1 pl-1 pr-3 text-sm hover:bg-zinc-50">
+                      <Avatar name={c.name} size="sm" /> {c.name}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
+          </section>
+        </div>
+
+        <aside className="space-y-6">
+          <CommonGround founderId={f.id} />
+
+          {/* Sources */}
+          <section className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm">
+            <h2 className="mb-3 font-semibold">Sources</h2>
+            <ul className="space-y-2 text-xs">
+              {[...f.sources, ...s.sources]
+                .filter((src, i, all) => all.findIndex((x) => x.url === src.url) === i)
+                .map((src) => (
+                  <li key={src.url} className="flex items-start justify-between gap-2">
+                    <a href={src.url} target="_blank" rel="noreferrer" className="break-all text-brand-700 hover:underline">
+                      {src.url.replace(/^https?:\/\/(www\.)?/, "")}
+                    </a>
+                    <span className="shrink-0 text-zinc-400">{src.accessedOn}</span>
+                  </li>
+                ))}
+            </ul>
+          </section>
+        </aside>
+      </div>
+    </div>
+  );
+}
+
+function TimelineItem({ title, org, sub, current }: { title: string; org: string; sub?: string; current?: boolean }) {
+  return (
+    <li className="relative">
+      <span className={`absolute -left-[31px] top-1 h-3 w-3 rounded-full border-2 border-white ${current ? "bg-brand-600" : "bg-zinc-300"}`} />
+      <p className="font-medium">{title}</p>
+      <p className="text-sm text-zinc-600">{org}</p>
+      {sub && <p className="text-xs text-zinc-400">{sub}</p>}
+    </li>
+  );
+}
+
+function Fact({ k, v }: { k: string; v: string }) {
+  return (
+    <div>
+      <dt className="text-xs text-zinc-400">{k}</dt>
+      <dd className="text-zinc-800">{v}</dd>
+    </div>
   );
 }
