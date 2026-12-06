@@ -1,0 +1,82 @@
+// Shared domain types for CareerTwin.
+
+export type Source = { url: string; accessedOn: string };
+
+export type Stage = "Pre-seed" | "Seed" | "Series A" | "Series B" | "Series C" | "Series D+" | "Bootstrapped";
+
+export interface Startup {
+  id: string;
+  name: string;
+  website: string;
+  domain: string;
+  city: string;
+  sectors: string[];
+  stage: Stage;
+  founded?: number;
+  investors: string[];
+  hiring: boolean;
+  techStack: string[];
+  oneLiner: string;
+  whyIdWorkThere: string;
+  sources: Source[];
+}
+
+export type EmailStatus = "verified" | "likely" | "catch-all" | "guess" | "invalid" | "unknown";
+
+export interface FounderEmail {
+  address: string;
+  pattern: string;
+  status: EmailStatus;
+  confidence: number; // 0-100
+  evidence: string[];
+  checkedOn: string;
+}
+
+export interface Founder {
+  id: string;
+  startupId: string;
+  name: string;
+  role: string;
+  location: string;
+  education: { school: string; degree?: string; year?: number }[];
+  pastCompanies: { name: string; role?: string }[];
+  highlights: string[];
+  interests: string[];
+  linkedinUrl?: string;
+  email?: FounderEmail;
+  sources: Source[];
+}
+
+export interface UserProfile {
+  name: string;
+  email: string;
+  hometown?: string;
+  education: { school: string; degree?: string; year?: number }[];
+  companies: { name: string; role?: string }[];
+  skills: string[];
+  interests: string[];
+  targetRoles: string[];
+  domains: string[];
+  cities: string[];
+  freeText: string;
+  resumeText?: string;
+}
+
+export interface Draft {
+  founderId: string;
+  subject: string;
+  body: string;
+  factsUsed: string[];
+  generator: "template" | "llm";
+  updatedAt: string;
+}
+
+export type OutreachStage = "drafted" | "sent" | "replied" | "meeting" | "closed";
+
+export interface Outreach {
+  founderId: string;
+  stage: OutreachStage;
+  sentAt?: string;
+  followUpDue?: string;
+  notes: { at: string; text: string }[];
+}
