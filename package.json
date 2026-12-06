@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "db:build": "tsx scripts/build-db.ts"
+    "db:build": "tsx scripts/build-db.ts",
+    "postinstall": "node scripts/copy-pdf-worker.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",

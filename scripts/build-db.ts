@@ -122,9 +122,10 @@ const saveWikiCache = () => {
   mkdirSync(CACHE_DIR, { recursive: true });
   writeFileSync(CACHE_FILE, JSON.stringify(wikiCache));
 };
+type WikiJson = { query?: { search?: { title: string }[]; pages?: Record<string, unknown> } };
 let wikiChain: Promise<unknown> = Promise.resolve();
-function wikiGet(params: string): Promise<any | null> {
-  if (params in wikiCache) return Promise.resolve(wikiCache[params]);
+function wikiGet(params: string): Promise<WikiJson | null> {
+  if (params in wikiCache) return Promise.resolve(wikiCache[params] as WikiJson);
   const run = async () => {
     for (let attempt = 0; attempt < 5; attempt++) {
       await sleep(attempt === 0 ? 1000 : 5000 * 2 ** (attempt - 1)); // 1s, then 5/10/20/40s back-off
