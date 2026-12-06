@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowRight, Mail, Search, SlidersHorizontal, UserRound } from "lucide-react";
 import { Avatar } from "@/components/Avatar";
+import { EmailBadge } from "@/components/EmailStatus";
 import { Button, Card, Chip, inputCls, useHydrated } from "@/components/ui";
 import { useApp } from "@/lib/store";
 import { headlineReasons, rankFounders, type ReasonKind } from "@/lib/match";
@@ -140,7 +141,9 @@ function Table() {
                             {m.founder.name}
                             {st && <span className="ml-2 rounded bg-zinc-100 px-1.5 py-0.5 text-[10px] font-medium uppercase text-zinc-500">{st}</span>}
                           </p>
-                          <p className="text-xs text-zinc-500">{m.founder.role}</p>
+                          <p className="flex items-center gap-1.5 text-xs text-zinc-500">
+                            <EmailBadge email={m.founder.email} compact /> {m.founder.role}
+                          </p>
                         </div>
                       </div>
                     </td>

@@ -1,0 +1,1852 @@
+[
+  {
+    "founderId": "sarvam-ai--vivek-raghavan",
+    "domain": "sarvam.ai",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "v••••@sarvam.ai",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: smtp.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "sarvam-ai--pratyush-kumar",
+    "domain": "sarvam.ai",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "p••••••@sarvam.ai",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: smtp.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "krutrim--bhavish-aggarwal",
+    "domain": "olakrutrim.com",
+    "provider": "Google Workspace",
+    "pattern": "firstlast",
+    "masked": "b••••••@olakrutrim.com",
+    "status": "likely",
+    "confidence": 55,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "Company pattern \"firstlast\" seen in 1 published address(es) on olakrutrim.com"
+    ],
+    "alternatives": [
+      "first",
+      "first.last",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "composio--soham-ganatra",
+    "domain": "composio.dev",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "s••••@composio.dev",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "composio--karan-vaidya",
+    "domain": "composio.dev",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "k••••@composio.dev",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "gnani-ai--ganesh-gopalan",
+    "domain": "gnani.ai",
+    "provider": "Microsoft 365",
+    "pattern": "first",
+    "masked": "g•••••@gnani.ai",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: gnani-ai.mail.protection.outlook.com (Microsoft 365)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "gnani-ai--ananth-nagaraj",
+    "domain": "gnani.ai",
+    "provider": "Microsoft 365",
+    "pattern": "first",
+    "masked": "a•••••@gnani.ai",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: gnani-ai.mail.protection.outlook.com (Microsoft 365)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "uniphore--umesh-sachdev",
+    "domain": "uniphore.com",
+    "provider": "Microsoft 365",
+    "pattern": "first",
+    "masked": "u••••@uniphore.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: uniphore-com.mail.protection.outlook.com (Microsoft 365)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "postman--abhinav-asthana",
+    "domain": "postman.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "a••••••@postman.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "postman--ankit-sobti",
+    "domain": "postman.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "a••••@postman.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "postman--abhijit-kane",
+    "domain": "postman.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "a••••••@postman.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "browserstack--ritesh-arora",
+    "domain": "browserstack.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "r•••••@browserstack.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: smtp.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "browserstack--nakul-aggarwal",
+    "domain": "browserstack.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "n••••@browserstack.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: smtp.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "hasura--tanmai-gopal",
+    "domain": "hasura.io",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "t•••••@hasura.io",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "hasura--rajoshi-ghosh",
+    "domain": "hasura.io",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "r••••••@hasura.io",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "atlan--prukalpa-sankar",
+    "domain": "atlan.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "p••••••@atlan.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "atlan--varun-banka",
+    "domain": "atlan.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "v••••@atlan.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "sprinto--girish-redekar",
+    "domain": "sprinto.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "g•••••@sprinto.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "sprinto--raghuveer-kancherla",
+    "domain": "sprinto.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "r••••••@sprinto.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "spotdraft--shashank-bijapur",
+    "domain": "spotdraft.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "s••••••@spotdraft.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "spotdraft--madhav-bhagat",
+    "domain": "spotdraft.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "m•••••@spotdraft.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "chargebee--krish-subramanian",
+    "domain": "chargebee.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "k••••@chargebee.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "chargebee--rajaraman-santhanam",
+    "domain": "chargebee.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "r••••••@chargebee.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "chargebee--saravanan-kp",
+    "domain": "chargebee.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "s••••••@chargebee.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "kissflow--suresh-sambandam",
+    "domain": "kissflow.com",
+    "provider": "Google Workspace",
+    "pattern": "last",
+    "masked": "s••••••@kissflow.com",
+    "status": "likely",
+    "confidence": 55,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "Company pattern \"last\" seen in 1 published address(es) on kissflow.com"
+    ],
+    "alternatives": [
+      "first",
+      "first.last",
+      "firstlast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "darwinbox--jayant-paleti",
+    "domain": "darwinbox.com",
+    "provider": "Microsoft 365",
+    "pattern": "first.last",
+    "masked": "j••••••@darwinbox.com",
+    "status": "likely",
+    "confidence": 55,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: darwinbox-com.mail.protection.outlook.com (Microsoft 365)",
+      "Company pattern \"first.last\" seen in 1 published address(es) on darwinbox.com"
+    ],
+    "alternatives": [
+      "first",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "darwinbox--chaitanya-peddi",
+    "domain": "darwinbox.com",
+    "provider": "Microsoft 365",
+    "pattern": "first.last",
+    "masked": "c••••••@darwinbox.com",
+    "status": "likely",
+    "confidence": 55,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: darwinbox-com.mail.protection.outlook.com (Microsoft 365)",
+      "Company pattern \"first.last\" seen in 1 published address(es) on darwinbox.com"
+    ],
+    "alternatives": [
+      "first",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "darwinbox--rohit-chennamaneni",
+    "domain": "darwinbox.com",
+    "provider": "Microsoft 365",
+    "pattern": "first.last",
+    "masked": "r••••••@darwinbox.com",
+    "status": "likely",
+    "confidence": 55,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: darwinbox-com.mail.protection.outlook.com (Microsoft 365)",
+      "Company pattern \"first.last\" seen in 1 published address(es) on darwinbox.com"
+    ],
+    "alternatives": [
+      "first",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "locus--nishith-rastogi",
+    "domain": "locus.sh",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "n••••••@locus.sh",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "locus--geet-garg",
+    "domain": "locus.sh",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "g•••@locus.sh",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "shiprocket--saahil-goel",
+    "domain": "shiprocket.in",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "s•••••@shiprocket.in",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "razorpay--harshil-mathur",
+    "domain": "razorpay.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "h••••••@razorpay.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "razorpay--shashank-kumar",
+    "domain": "razorpay.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "s••••••@razorpay.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "juspay--vimal-kumar",
+    "domain": "juspay.io",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "v••••@juspay.io",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: smtp.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "juspay--sheetal-lalwani",
+    "domain": "juspay.io",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "s••••••@juspay.io",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: smtp.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "cashfree-payments--akash-sinha",
+    "domain": "cashfree.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "a••••@cashfree.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: smtp.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "cashfree-payments--reeju-datta",
+    "domain": "cashfree.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "r••••@cashfree.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: smtp.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "smallcase--vasanth-kamath",
+    "domain": "smallcase.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "v••••••@smallcase.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "smallcase--anugrah-shrivastava",
+    "domain": "smallcase.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "a••••••@smallcase.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "smallcase--rohan-gupta",
+    "domain": "smallcase.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "r••••@smallcase.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "zerodha--nithin-kamath",
+    "domain": "zerodha.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "n•••••@zerodha.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "zerodha--nikhil-kamath",
+    "domain": "zerodha.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "n•••••@zerodha.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "cred--kunal-shah",
+    "domain": "cred.club",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "k••••@cred.club",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: smtp.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "navi--sachin-bansal",
+    "domain": "navi.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "s•••••@navi.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: mxa-00adad01.gslb.pphosted.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "zeta--bhavin-turakhia",
+    "domain": "zeta.tech",
+    "provider": "Microsoft 365",
+    "pattern": "first",
+    "masked": "b•••••@zeta.tech",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: zeta-tech.mail.protection.outlook.com (Microsoft 365)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "zeta--ramki-gaddipati",
+    "domain": "zeta.tech",
+    "provider": "Microsoft 365",
+    "pattern": "first",
+    "masked": "r••••@zeta.tech",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: zeta-tech.mail.protection.outlook.com (Microsoft 365)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "jupiter--jitendra-gupta",
+    "domain": "jupiter.money",
+    "provider": "Other",
+    "pattern": "first",
+    "masked": "j••••••@jupiter.money",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: jupitermoney.in.tmes-in.trendmicro.com (Other)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "slice--rajan-bajaj",
+    "domain": "sliceit.com",
+    "provider": "Microsoft 365",
+    "pattern": "first",
+    "masked": "r••••@sliceit.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: sliceit-com.mail.protection.outlook.com (Microsoft 365)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "indmoney--ashish-kashyap",
+    "domain": "indmoney.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "a•••••@indmoney.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "jar--nishchay-ag",
+    "domain": "myjar.app",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "n••••••@myjar.app",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "jar--misbah-ashraf",
+    "domain": "myjar.app",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "m•••••@myjar.app",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "khatabook--ravish-naresh",
+    "domain": "khatabook.com",
+    "provider": "Other",
+    "pattern": "first",
+    "masked": "r•••••@khatabook.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: d366665a.ess.barracudanetworks.com (Other)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "acko--varun-dua",
+    "domain": "acko.com",
+    "provider": "Google Workspace",
+    "pattern": "first.last",
+    "masked": "v••••••@acko.com",
+    "status": "likely",
+    "confidence": 70,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "Company pattern \"first.last\" seen in 4 published address(es) on acko.com"
+    ],
+    "alternatives": [
+      "first",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "plum--abhishek-poddar",
+    "domain": "plumhq.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "a••••••@plumhq.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: smtp.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "plum--saurabh-arora",
+    "domain": "plumhq.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "s••••••@plumhq.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: smtp.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "zepto--aadit-palicha",
+    "domain": "zeptonow.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "a••••@zeptonow.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: smtp.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "zepto--kaivalya-vohra",
+    "domain": "zeptonow.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "k••••••@zeptonow.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: smtp.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "rapido--aravind-sanka",
+    "domain": "rapido.bike",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "a••••••@rapido.bike",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "rapido--pavan-guntupalli",
+    "domain": "rapido.bike",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "p••••@rapido.bike",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "rapido--rishikesh-sr",
+    "domain": "rapido.bike",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "r••••••@rapido.bike",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "yulu--amit-gupta",
+    "domain": "yulu.bike",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "a•••@yulu.bike",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "yulu--naveen-dachuri",
+    "domain": "yulu.bike",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "n•••••@yulu.bike",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "yulu--r-k-misra",
+    "domain": "yulu.bike",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "r••@yulu.bike",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "cult-fit--mukesh-bansal",
+    "domain": "cult.fit",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "m•••••@cult.fit",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: smtp.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "cult-fit--ankit-nagori",
+    "domain": "cult.fit",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "a••••@cult.fit",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: smtp.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "ultrahuman--mohit-kumar",
+    "domain": "ultrahuman.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "m••••@ultrahuman.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "ultrahuman--vatsal-singhal",
+    "domain": "ultrahuman.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "v•••••@ultrahuman.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "licious--abhay-hanjura",
+    "domain": "licious.in",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "a••••@licious.in",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "licious--vivek-gupta",
+    "domain": "licious.in",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "v••••@licious.in",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "pocket-fm--rohan-nayak",
+    "domain": "pocketfm.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "r••••@pocketfm.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "pocket-fm--prateek-dixit",
+    "domain": "pocketfm.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "p••••••@pocketfm.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "pocket-fm--nishanth-ks",
+    "domain": "pocketfm.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "n••••••@pocketfm.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "sharechat--ankush-sachdeva",
+    "domain": "sharechat.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "a•••••@sharechat.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "sharechat--bhanu-pratap-singh",
+    "domain": "sharechat.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "b••••@sharechat.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "sharechat--farid-ahsan",
+    "domain": "sharechat.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "f••••@sharechat.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "udaan--amod-malviya",
+    "domain": "udaan.com",
+    "provider": "Microsoft 365",
+    "pattern": "first",
+    "masked": "a•••@udaan.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: udaan-com.mail.protection.outlook.com (Microsoft 365)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "udaan--vaibhav-gupta",
+    "domain": "udaan.com",
+    "provider": "Microsoft 365",
+    "pattern": "first",
+    "masked": "v••••••@udaan.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: udaan-com.mail.protection.outlook.com (Microsoft 365)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "udaan--sujeet-kumar",
+    "domain": "udaan.com",
+    "provider": "Microsoft 365",
+    "pattern": "first",
+    "masked": "s•••••@udaan.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: udaan-com.mail.protection.outlook.com (Microsoft 365)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "apna--nirmit-parikh",
+    "domain": "apna.co",
+    "provider": "Google Workspace",
+    "pattern": "first_last",
+    "masked": "n••••••@apna.co",
+    "status": "likely",
+    "confidence": 55,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: smtp.google.com (Google Workspace)",
+      "Company pattern \"first_last\" seen in 2 published address(es) on apna.co"
+    ],
+    "alternatives": [
+      "first",
+      "first.last",
+      "firstlast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "scaler--abhimanyu-saxena",
+    "domain": "scaler.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "a••••••@scaler.com",
+    "status": "likely",
+    "confidence": 55,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "Company pattern \"first\" seen in 2 published address(es) on scaler.com"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "scaler--anshuman-singh",
+    "domain": "scaler.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "a••••••@scaler.com",
+    "status": "likely",
+    "confidence": 55,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "Company pattern \"first\" seen in 2 published address(es) on scaler.com"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "unacademy--gaurav-munjal",
+    "domain": "unacademy.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "g•••••@unacademy.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "unacademy--roman-saini",
+    "domain": "unacademy.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "r••••@unacademy.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "unacademy--hemesh-singh",
+    "domain": "unacademy.com",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "h•••••@unacademy.com",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "classplus--mukul-rustagi",
+    "domain": "classplusapp.com",
+    "provider": "None",
+    "pattern": null,
+    "masked": null,
+    "status": "invalid",
+    "confidence": 0,
+    "smtp": "not-run",
+    "evidence": [
+      "No MX records for classplusapp.com: the website domain can't receive email; the company likely uses another mail domain."
+    ],
+    "alternatives": [],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "classplus--bhaswat-agarwal",
+    "domain": "classplusapp.com",
+    "provider": "None",
+    "pattern": null,
+    "masked": null,
+    "status": "invalid",
+    "confidence": 0,
+    "smtp": "not-run",
+    "evidence": [
+      "No MX records for classplusapp.com: the website domain can't receive email; the company likely uses another mail domain."
+    ],
+    "alternatives": [],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "pixxel--awais-ahmed",
+    "domain": "pixxel.space",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "a••••@pixxel.space",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: smtp.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "pixxel--kshitij-khandelwal",
+    "domain": "pixxel.space",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "k••••••@pixxel.space",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: smtp.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "skyroot-aerospace--pawan-kumar-chandana",
+    "domain": "skyroot.in",
+    "provider": "Microsoft 365",
+    "pattern": "first",
+    "masked": "p••••@skyroot.in",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: skyroot-in-1.fortimailcloud.com (Microsoft 365)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "skyroot-aerospace--naga-bharath-daka",
+    "domain": "skyroot.in",
+    "provider": "Microsoft 365",
+    "pattern": "first",
+    "masked": "n•••@skyroot.in",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: skyroot-in-1.fortimailcloud.com (Microsoft 365)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "agnikul-cosmos--srinath-ravichandran",
+    "domain": "agnikul.in",
+    "provider": "Google Workspace",
+    "pattern": "first_last",
+    "masked": "s••••••@agnikul.in",
+    "status": "likely",
+    "confidence": 55,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "Company pattern \"first_last\" seen in 1 published address(es) on agnikul.in"
+    ],
+    "alternatives": [
+      "first",
+      "first.last",
+      "firstlast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "agnikul-cosmos--moin-spm",
+    "domain": "agnikul.in",
+    "provider": "Google Workspace",
+    "pattern": "first_last",
+    "masked": "m••••••@agnikul.in",
+    "status": "likely",
+    "confidence": 55,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "Company pattern \"first_last\" seen in 1 published address(es) on agnikul.in"
+    ],
+    "alternatives": [
+      "first",
+      "first.last",
+      "firstlast"
+    ],
+    "checkedOn": "2026-12-07"
+  },
+  {
+    "founderId": "dehaat--shashank-kumar",
+    "domain": "agrevolution.in",
+    "provider": "Google Workspace",
+    "pattern": "first",
+    "masked": "s••••••@agrevolution.in",
+    "status": "guess",
+    "confidence": 30,
+    "smtp": "not-run",
+    "evidence": [
+      "MX: aspmx.l.google.com (Google Workspace)",
+      "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)"
+    ],
+    "alternatives": [
+      "first.last",
+      "firstlast",
+      "flast"
+    ],
+    "checkedOn": "2026-12-07"
+  }
+]

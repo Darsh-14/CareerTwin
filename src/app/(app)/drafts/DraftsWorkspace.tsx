@@ -179,7 +179,10 @@ function Editor({ profile, match }: { profile: UserProfile; match: Match }) {
           <span className="rounded-full bg-amber-50 px-2.5 py-1 text-xs font-medium text-amber-800">
             Test mode → {profile.email || "your email"}
           </span>
-          <span className="truncate text-xs text-zinc-400">(live: {match.founder.name}, {match.startup.name})</span>
+          <span className="truncate text-xs text-zinc-400">
+            (live: {match.founder.email?.masked ?? match.founder.name}
+            {match.founder.email ? ` · ${match.founder.email.status} ${match.founder.email.confidence}%` : ""})
+          </span>
         </div>
         <div className="flex items-center gap-2 text-sm">
           <span className="w-16 text-zinc-400">Subject</span>

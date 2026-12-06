@@ -33,11 +33,16 @@ export type VerificationSource = "company-site" | "wikipedia" | "press";
 export type EmailStatus = "verified" | "likely" | "catch-all" | "guess" | "invalid" | "unknown";
 
 export interface FounderEmail {
-  address: string;
-  pattern: string;
+  founderId: string;
+  domain: string; // mail domain used (may differ from the website domain)
+  provider: string; // Google Workspace, Microsoft 365, Zoho, …
+  pattern: string | null; // best pattern; the full address is rebuilt from name + pattern, never stored
+  masked: string | null; // e.g. "v••••@sarvam.ai", safe to display
   status: EmailStatus;
   confidence: number; // 0-100
+  smtp: "accepted" | "rejected" | "catch-all" | "not-run";
   evidence: string[];
+  alternatives: string[]; // other candidate patterns, best first
   checkedOn: string;
 }
 

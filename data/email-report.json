@@ -1,0 +1,46 @@
+{
+  "generatedOn": "2026-12-07",
+  "founders": 93,
+  "startups": 48,
+  "smtpProbe": "requested, but port 25 blocked",
+  "status": {
+    "verified": 0,
+    "likely": 11,
+    "catch-all": 0,
+    "guess": 80,
+    "invalid": 2
+  },
+  "avgConfidence": 32,
+  "providers": {
+    "Google Workspace": 38,
+    "Microsoft 365": 7,
+    "Other": 2,
+    "None": 1
+  },
+  "pagesFetched": 316,
+  "publishedAddressesAtCompanyDomains": 107,
+  "personStyleAddresses": 47,
+  "foundersByInferredPattern": {
+    "firstlast": 1,
+    "last": 1,
+    "first.last": 4,
+    "first_last": 3,
+    "first": 2
+  },
+  "personStyleShapes": {
+    "word": 23,
+    "word-word": 4,
+    "word9word": 5,
+    "word9word-word": 1,
+    "word.word": 5,
+    "word-word-word": 1,
+    "word_word_word": 1,
+    "word9word.word": 1,
+    "word_word": 2,
+    "word9": 1,
+    "9word": 2,
+    "9word_word": 1
+  },
+  "startupsWithCompanyPattern": 7,
+  "runtimeSeconds": 73
+}

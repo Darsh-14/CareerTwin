@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, Briefcase, Building2, ExternalLink, GraduationCap, MapPin, ShieldCheck, Sparkles } from "lucide-react";
 import { Avatar } from "@/components/Avatar";
+import { EmailBadge, STATUS_META } from "@/components/EmailStatus";
 import { founderById, founders, startupOf } from "@/lib/data";
 import type { VerificationSource } from "@/lib/types";
 import { CommonGround } from "./CommonGround";
@@ -141,6 +142,39 @@ export default async function FounderPage({ params }: PageProps<"/people/[id]">)
 
         <aside className="space-y-6">
           <CommonGround founderId={f.id} />
+
+          {/* Contact: email found + how sure we are */}
+          <section className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm">
+            <div className="mb-3 flex items-center justify-between">
+              <h2 className="font-semibold">Contact</h2>
+              <EmailBadge email={f.email} />
+            </div>
+            {f.email?.masked ? (
+              <>
+                <p className="font-mono text-sm text-zinc-800">{f.email.masked}</p>
+                <p className="mt-1 text-xs text-zinc-500">
+                  Pattern <span className="font-mono">{f.email.pattern}@{f.email.domain}</span> · {f.email.provider}
+                </p>
+                <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-zinc-100">
+                  <div className="h-full rounded-full bg-emerald-500" style={{ width: `${f.email.confidence}%` }} />
+                </div>
+                <p className="mt-1 text-[11px] text-zinc-400">{STATUS_META[f.email.status].help}</p>
+              </>
+            ) : (
+              <p className="text-sm text-zinc-500">{f.email ? STATUS_META[f.email.status].help : "Not checked yet."}</p>
+            )}
+            {f.email && (
+              <ul className="mt-3 space-y-1 border-t border-zinc-100 pt-3 text-xs text-zinc-500">
+                {f.email.evidence.map((e) => (
+                  <li key={e}>• {e}</li>
+                ))}
+                {f.email.alternatives.length > 0 && <li>• Next patterns to try: {f.email.alternatives.join(", ")}</li>}
+              </ul>
+            )}
+            <p className="mt-3 text-[11px] text-zinc-400">
+              Addresses are masked and never stored in full. <Link href="/data" className="text-brand-700 hover:underline">How emails are found and checked →</Link>
+            </p>
+          </section>
 
           {/* Sources */}
           <section className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm">

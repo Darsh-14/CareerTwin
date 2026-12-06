@@ -9,7 +9,8 @@
     "lint": "eslint",
     "db:build": "tsx scripts/build-db.ts",
     "postinstall": "node scripts/copy-pdf-worker.mjs",
-    "test": "tsx scripts/tests/extract.test.mts && tsx scripts/tests/match.test.mts && tsx scripts/tests/compose.test.mts && tsx scripts/tests/send.test.mts"
+    "test": "tsx scripts/tests/extract.test.mts && tsx scripts/tests/match.test.mts && tsx scripts/tests/compose.test.mts && tsx scripts/tests/send.test.mts",
+    "emails:verify": "tsx scripts/verify-emails.ts --smtp"
   },
   "dependencies": {
     "clsx": "^2.1.1",
