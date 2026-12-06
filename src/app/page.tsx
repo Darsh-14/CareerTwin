@@ -87,7 +87,7 @@ export default function Home() {
       </section>
 
       <footer className="py-8 text-center text-xs text-zinc-400">
-        Built for the Proofr assignment · Open-source models only · No emails go to real founders in test mode
+        Built for the Proofr assignment · No API keys, no paid services · Your data stays in your browser · Test sends go only to you
       </footer>
     </div>
   );

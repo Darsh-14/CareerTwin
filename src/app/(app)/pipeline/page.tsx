@@ -1,5 +1,8 @@
+import type { Metadata } from "next";
 import { PageHeader } from "@/components/PageHeader";
 import { PipelineBoard } from "./PipelineBoard";
+
+export const metadata: Metadata = { title: "Pipeline" };
 
 export default function Page() {
   return (

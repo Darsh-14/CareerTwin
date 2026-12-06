@@ -2,9 +2,11 @@
 
 import { Suspense } from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { UserRound, Users, Mail, KanbanSquare, Database, Sparkles } from "lucide-react";
+import { usePathname, useRouter } from "next/navigation";
+import { UserRound, Users, Mail, KanbanSquare, Database, Sparkles, RotateCcw } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { useApp } from "@/lib/store";
+import { useHydrated } from "@/components/ui";
 
 const NAV = [
   { href: "/onboard", label: "Background", icon: UserRound },
@@ -56,9 +58,12 @@ function SidebarView({ pathname }: { pathname: string }) {
             );
           })}
         </nav>
-        <p className="mt-auto px-3 text-xs leading-relaxed text-zinc-400">
-          Test mode: emails only go to your own address.
-        </p>
+        <div className="mt-auto space-y-3 px-3">
+          <StartOver />
+          <p className="text-xs leading-relaxed text-zinc-400">
+            Test mode: emails only go to your own address. Your profile, drafts and pipeline stay in this browser.
+          </p>
+        </div>
       </aside>
 
       {/* Mobile bottom bar */}
@@ -78,5 +83,27 @@ function SidebarView({ pathname }: { pathname: string }) {
         })}
       </nav>
     </>
+  );
+}
+
+/** Clears the locally stored profile, drafts and pipeline (localStorage only; nothing is stored server-side). */
+function StartOver() {
+  const hydrated = useHydrated();
+  const hasData = useApp((st) => st.profile !== null || Object.keys(st.outreach).length > 0);
+  const reset = useApp((st) => st.reset);
+  const router = useRouter();
+  if (!hydrated || !hasData) return null;
+  return (
+    <button
+      type="button"
+      onClick={() => {
+        if (!window.confirm("Clear your profile, drafts and pipeline from this browser?")) return;
+        reset();
+        router.push("/onboard");
+      }}
+      className="inline-flex items-center gap-1.5 text-xs font-medium text-zinc-500 hover:text-red-600"
+    >
+      <RotateCcw className="h-3.5 w-3.5" /> Start over
+    </button>
   );
 }

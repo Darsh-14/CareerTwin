@@ -1,5 +1,8 @@
+import type { Metadata } from "next";
 import { PageHeader } from "@/components/PageHeader";
 import { PeopleTable } from "./PeopleTable";
+
+export const metadata: Metadata = { title: "Founders ranked for you" };
 
 export default function Page() {
   return (

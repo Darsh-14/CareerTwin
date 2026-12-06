@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, Briefcase, Building2, ExternalLink, GraduationCap, MapPin, ShieldCheck, Sparkles } from "lucide-react";
@@ -9,6 +10,12 @@ import { CommonGround } from "./CommonGround";
 
 export function generateStaticParams() {
   return founders.map((f) => ({ id: f.id }));
+}
+
+export async function generateMetadata({ params }: PageProps<"/people/[id]">): Promise<Metadata> {
+  const f = founderById.get((await params).id);
+  if (!f) return { title: "Founder not found" };
+  return { title: `${f.name}, ${f.role} at ${startupOf(f).name}` };
 }
 
 const VERIFY_LABEL: Record<VerificationSource, string> = { "company-site": "Company site", wikipedia: "Wikipedia", press: "Press" };

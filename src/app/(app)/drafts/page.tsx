@@ -1,6 +1,9 @@
+import type { Metadata } from "next";
 import { Suspense } from "react";
 import { PageHeader } from "@/components/PageHeader";
 import { DraftsWorkspace } from "./DraftsWorkspace";
+
+export const metadata: Metadata = { title: "Review & send" };
 
 export default function Page() {
   return (

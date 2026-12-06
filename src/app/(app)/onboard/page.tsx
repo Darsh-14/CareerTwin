@@ -1,5 +1,8 @@
+import type { Metadata } from "next";
 import { PageHeader } from "@/components/PageHeader";
 import { OnboardFlow } from "./OnboardFlow";
+
+export const metadata: Metadata = { title: "Add your background" };
 
 export default function Page() {
   return (

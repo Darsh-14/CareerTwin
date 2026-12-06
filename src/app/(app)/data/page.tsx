@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { CheckCircle2, Globe, Mail, Search, Server, ShieldCheck, XCircle } from "lucide-react";
 import { PageHeader } from "@/components/PageHeader";
@@ -16,6 +17,8 @@ const STEPS = [
 ];
 
 const ORDER: EmailStatus[] = ["verified", "likely", "catch-all", "guess", "invalid"];
+
+export const metadata: Metadata = { title: "Data & emails", description: "How the startup database was built and checked, how founder emails are found and verified, and what it costs." };
 
 export default function Page() {
   const v = validation;

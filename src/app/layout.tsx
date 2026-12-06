@@ -6,7 +6,7 @@ const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "CareerTwin — warm cold emails to Indian startup founders",
+  title: { default: "CareerTwin — warm cold emails to Indian startup founders", template: "%s · CareerTwin" },
   description:
     "Find the Indian startup founders you have the most in common with, and send them an email they'll actually read.",
 };
