@@ -1,12 +1,18 @@
+import { Suspense } from "react";
 import { PageHeader } from "@/components/PageHeader";
+import { DraftsWorkspace } from "./DraftsWorkspace";
 
 export default function Page() {
   return (
     <>
-      <PageHeader title="Review & send" subtitle="Personal emails built from shared facts. Edit, then send a test to yourself." />
-      <div className="rounded-2xl border border-dashed border-zinc-300 bg-white p-10 text-center text-sm text-zinc-400">
-        Coming in step 5.
-      </div>
+      <PageHeader
+        title="Review & send"
+        subtitle="Short emails built only from what you and each founder share. Edit freely. In test mode, sends go to your own inbox, never to founders."
+      />
+      {/* useSearchParams (?f=founder) is request data, so the workspace streams in behind a fallback. */}
+      <Suspense fallback={<div className="h-[520px] animate-pulse rounded-2xl bg-zinc-100" />}>
+        <DraftsWorkspace />
+      </Suspense>
     </>
   );
 }

@@ -82,7 +82,7 @@ export const SEED: SeedStartup[] = [
     sectors: ["AI", "LLMs", "Cloud"],
     stage: "Growth",
     founded: 2023,
-    oneLiner: "Ola group's AI company building Indian LLMs, AI cloud infrastructure and chips.",
+    oneLiner: "Indian LLMs, AI cloud infrastructure and AI chips, from the Ola group.",
     whyIdWorkThere: "Full-stack AI, from silicon to apps, with Ola-scale distribution.",
     wikipedia: "Krutrim",
     founders: [

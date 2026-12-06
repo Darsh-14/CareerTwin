@@ -88,6 +88,9 @@ export interface Outreach {
   founderId: string;
   stage: OutreachStage;
   sentAt?: string;
+  /** How the first email went out: test send via SMTP, Gmail compose, or copied by hand. */
+  sentVia?: "smtp-test" | "gmail" | "copy";
   followUpDue?: string;
+  followUps?: number; // follow-ups sent so far (max 3: days 7, 14, 21)
   notes: { at: string; text: string }[];
 }

@@ -1,12 +1,14 @@
 import { PageHeader } from "@/components/PageHeader";
+import { PipelineBoard } from "./PipelineBoard";
 
 export default function Page() {
   return (
     <>
-      <PageHeader title="Pipeline" subtitle="Who you contacted and what happened next." />
-      <div className="rounded-2xl border border-dashed border-zinc-300 bg-white p-10 text-center text-sm text-zinc-400">
-        Coming in step 6.
-      </div>
+      <PageHeader
+        title="Pipeline"
+        subtitle="Who you contacted and what happened next. Follow-ups come due on day 7, 14 and 21 and stop once someone replies."
+      />
+      <PipelineBoard />
     </>
   );
 }

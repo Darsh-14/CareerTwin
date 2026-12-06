@@ -28,6 +28,8 @@ interface AppState {
   setDraft: (d: Draft) => void;
   setSelected: (ids: string[]) => void;
   setStage: (founderId: string, stage: OutreachStage) => void;
+  markSent: (founderId: string, via: NonNullable<Outreach["sentVia"]>) => void;
+  logFollowUp: (founderId: string) => void;
   addNote: (founderId: string, text: string) => void;
   reset: () => void;
 }
@@ -57,10 +59,47 @@ export const useApp = create<AppState>()(
           const next: Outreach = { ...prev, stage };
           if (stage === "sent") {
             next.sentAt = prev.sentAt ?? now.toISOString();
-            next.followUpDue = new Date(new Date(next.sentAt).getTime() + 7 * DAY).toISOString();
+            const n = prev.followUps ?? 0;
+            next.followUpDue = n < 3 ? new Date(new Date(next.sentAt).getTime() + 7 * (n + 1) * DAY).toISOString() : undefined;
+          } else {
+            // Follow-ups stop once the contact leaves "sent" (they replied, met, or it's closed).
+            next.followUpDue = undefined;
           }
-          if (stage !== "sent") next.followUpDue = undefined;
           return { outreach: { ...s.outreach, [founderId]: next } };
+        }),
+      markSent: (founderId, via) =>
+        set((s) => {
+          const prev = s.outreach[founderId] ?? { founderId, stage: "drafted" as const, notes: [] };
+          const sentAt = prev.sentAt ?? new Date().toISOString();
+          const label = via === "smtp-test" ? "Test email sent to yourself" : via === "gmail" ? "Sent from Gmail" : "Copied and sent manually";
+          return {
+            outreach: {
+              ...s.outreach,
+              [founderId]: {
+                ...prev,
+                stage: "sent",
+                sentAt,
+                sentVia: via,
+                followUps: prev.followUps ?? 0,
+                followUpDue: new Date(new Date(sentAt).getTime() + 7 * DAY).toISOString(),
+                notes: [...prev.notes, { at: new Date().toISOString(), text: label }],
+              },
+            },
+          };
+        }),
+      logFollowUp: (founderId) =>
+        set((s) => {
+          const prev = s.outreach[founderId];
+          if (!prev?.sentAt) return {};
+          const n = (prev.followUps ?? 0) + 1;
+          // Follow-ups on day 7, 14 and 21 after the first email; none after the third.
+          const due = n < 3 ? new Date(new Date(prev.sentAt).getTime() + 7 * (n + 1) * DAY).toISOString() : undefined;
+          return {
+            outreach: {
+              ...s.outreach,
+              [founderId]: { ...prev, followUps: n, followUpDue: due, notes: [...prev.notes, { at: new Date().toISOString(), text: `Follow-up #${n} sent` }] },
+            },
+          };
         }),
       addNote: (founderId, text) =>
         set((s) => {
