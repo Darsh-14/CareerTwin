@@ -16,6 +16,8 @@ export type SeedFounder = {
   education?: { school: string; degree?: string }[];
   pastCompanies?: { name: string; role?: string }[];
   highlights?: string[];
+  /** Press / official URLs confirming this founder, found by manual web search (2026-12-07). */
+  press?: string[];
 };
 
 export type SeedStartup = {
@@ -105,8 +107,25 @@ export const SEED: SeedStartup[] = [
     oneLiner: "An integration platform that lets AI agents use hundreds of tools such as GitHub, Slack and Gmail.",
     whyIdWorkThere: "Sits at the centre of the AI-agent wave, with a developer-first, open-source product.",
     founders: [
-      { name: "Soham Ganatra", role: "Co-founder & CEO" },
-      { name: "Karan Vaidya", role: "Co-founder" },
+      {
+        name: "Soham Ganatra",
+        role: "Co-founder & CEO",
+        education: [IITB],
+        press: [
+          "https://lsvp.com/stories/investing-in-composio-building-the-backbone-of-ai-agent-intelligence/",
+          "https://analyticsindiamag.com/it-services/iit-bombay-duo-builds-platform-to-create-devin-like-ai-agents-effortlessly/",
+        ],
+      },
+      {
+        name: "Karan Vaidya",
+        role: "Co-founder & CTO",
+        education: [IITB],
+        pastCompanies: [{ name: "Rubrik" }, { name: "Google" }],
+        press: [
+          "https://lsvp.com/stories/investing-in-composio-building-the-backbone-of-ai-agent-intelligence/",
+          "https://analyticsindiamag.com/it-services/iit-bombay-duo-builds-platform-to-create-devin-like-ai-agents-effortlessly/",
+        ],
+      },
     ],
   },
   {
@@ -184,8 +203,17 @@ export const SEED: SeedStartup[] = [
     whyIdWorkThere: "Serious compiler and database engineering in Haskell and Rust, built in the open.",
     wikipedia: "Hasura",
     founders: [
-      { name: "Tanmai Gopal", role: "Co-founder & CEO", education: [IITM] },
-      { name: "Rajoshi Ghosh", role: "Co-founder" },
+      {
+        name: "Tanmai Gopal",
+        role: "Co-founder & CEO",
+        education: [IITM],
+        press: ["https://hasura.io/blog/hasura-year-one-50def1cc7b73", "https://lsvp.com/company/hasura/"],
+      },
+      {
+        name: "Rajoshi Ghosh",
+        role: "Co-founder & COO",
+        press: ["https://hasura.io/blog/hasura-year-one-50def1cc7b73", "https://lsvp.com/company/hasura/"],
+      },
     ],
   },
   {
@@ -201,9 +229,13 @@ export const SEED: SeedStartup[] = [
     founders: [
       {
         name: "Prukalpa Sankar",
-        role: "Co-founder",
+        role: "Co-founder & Co-CEO",
         education: [{ school: "Nanyang Technological University" }],
         highlights: ["Previously co-founded SocialCops, a data-for-good company"],
+        press: [
+          "https://www.ntu.edu.sg/alumni/alumni-stories-news/detail/ntu-bus-ride-led-to-global-data-company",
+          "https://techcrunch.com/2021/05/25/atlan-raises-16m-led-by-insight-partners-to-build-a-collaboration-hub-for-data-driven-teams",
+        ],
       },
       {
         name: "Varun Banka",
@@ -224,8 +256,18 @@ export const SEED: SeedStartup[] = [
     oneLiner: "Automates SOC 2, ISO 27001 and other security-compliance programs for cloud companies.",
     whyIdWorkThere: "B2B SaaS selling globally from India, run by second-time founders.",
     founders: [
-      { name: "Girish Redekar", role: "Co-founder & CEO", highlights: ["Previously co-founded RecruiterBox"] },
-      { name: "Raghuram Kulkarni", role: "Co-founder & CTO", highlights: ["Previously co-founded RecruiterBox"] },
+      {
+        name: "Girish Redekar",
+        role: "Co-founder & CEO",
+        highlights: ["Previously co-founded RecruiterBox (acquired by Turn/River Capital in 2018)"],
+        press: ["https://sprinto.com/about-us/", "https://techcrunch.com/2024/04/09/sprinto-funding-security-compliance-management/"],
+      },
+      {
+        name: "Raghuveer Kancherla",
+        role: "Co-founder",
+        highlights: ["Previously co-founded RecruiterBox, where he was CTO"],
+        press: ["https://sprinto.com/about-us/", "https://techcrunch.com/2024/04/09/sprinto-funding-security-compliance-management/"],
+      },
     ],
   },
   {
@@ -253,10 +295,24 @@ export const SEED: SeedStartup[] = [
     whyIdWorkThere: "One of Chennai's SaaS success stories, with a strong product culture.",
     wikipedia: "Chargebee",
     founders: [
-      { name: "Krish Subramanian", role: "Co-founder & CEO" },
-      { name: "Rajaraman Santhanam", role: "Co-founder" },
-      { name: "Thiyagarajan T", role: "Co-founder" },
-      { name: "Saravanan KP", role: "Co-founder" },
+      {
+        name: "Krish Subramanian",
+        role: "Co-founder & CEO",
+        pastCompanies: [{ name: "Cognizant" }],
+        press: ["https://www.chargebee.com/about", "https://india.entrepreneur.com/news-and-trends/how-1-ex-cognizant-and-3-former-zoho-employees-went-on-to/371734"],
+      },
+      {
+        name: "Rajaraman Santhanam",
+        role: "Co-founder & CPO",
+        pastCompanies: [{ name: "Zoho" }],
+        press: ["https://www.chargebee.com/about", "https://india.entrepreneur.com/news-and-trends/how-1-ex-cognizant-and-3-former-zoho-employees-went-on-to/371734"],
+      },
+      {
+        name: "Saravanan KP",
+        role: "Co-founder & CTO",
+        pastCompanies: [{ name: "Zoho", role: "Technical Architect" }],
+        press: ["https://www.chargebee.com/about", "https://india.entrepreneur.com/news-and-trends/how-1-ex-cognizant-and-3-former-zoho-employees-went-on-to/371734"],
+      },
     ],
   },
   {
@@ -281,9 +337,9 @@ export const SEED: SeedStartup[] = [
     whyIdWorkThere: "A Hyderabad-built enterprise SaaS company competing with Workday and SAP.",
     wikipedia: "Darwinbox",
     founders: [
-      { name: "Jayant Paleti", role: "Co-founder" },
-      { name: "Chaitanya Peddi", role: "Co-founder" },
-      { name: "Rohit Chennamaneni", role: "Co-founder" },
+      { name: "Jayant Paleti", role: "Co-founder & Co-CEO", press: ["https://www.businesstoday.in/magazine/corporate/story/indias-coolest-start-ups-heres-how-darwinbox-became-a-leading-hrtech-platform-412651-2024-01-10", "https://yourstory.com/2016/09/darwinbox/"] },
+      { name: "Chaitanya Peddi", role: "Co-founder & Co-CEO", press: ["https://www.businesstoday.in/magazine/corporate/story/indias-coolest-start-ups-heres-how-darwinbox-became-a-leading-hrtech-platform-412651-2024-01-10", "https://yourstory.com/2016/09/darwinbox/"] },
+      { name: "Rohit Chennamaneni", role: "Co-founder", press: ["https://www.businesstoday.in/magazine/corporate/story/indias-coolest-start-ups-heres-how-darwinbox-became-a-leading-hrtech-platform-412651-2024-01-10", "https://yourstory.com/2016/09/darwinbox/"] },
     ],
   },
   {
@@ -326,8 +382,8 @@ export const SEED: SeedStartup[] = [
     whyIdWorkThere: "Payments infrastructure at national scale, with a famously strong engineering culture.",
     wikipedia: "Razorpay",
     founders: [
-      { name: "Harshil Mathur", role: "Co-founder & CEO", education: [IITR], pastCompanies: [{ name: "Schlumberger" }] },
-      { name: "Shashank Kumar", role: "Co-founder & MD", education: [IITR], pastCompanies: [{ name: "Microsoft" }] },
+      { name: "Harshil Mathur", role: "Co-founder & CEO", education: [IITR], pastCompanies: [{ name: "Schlumberger" }], press: ["https://www.ycombinator.com/companies/razorpay", "https://www.ey.com/en_in/entrepreneur-of-the-year/winners-2021/harshil-mathur-and-shashank-kumar"] },
+      { name: "Shashank Kumar", role: "Co-founder & MD", education: [IITR], pastCompanies: [{ name: "Microsoft" }], press: ["https://www.ycombinator.com/companies/razorpay", "https://www.ey.com/en_in/entrepreneur-of-the-year/winners-2021/harshil-mathur-and-shashank-kumar"] },
     ],
   },
   {
@@ -341,8 +397,8 @@ export const SEED: SeedStartup[] = [
     oneLiner: "Payments orchestration and UPI infrastructure. Its open-source Hyperswitch is a payments switch.",
     whyIdWorkThere: "One of the few Indian companies running functional programming in production at scale.",
     founders: [
-      { name: "Vimal Kumar", role: "Founder & CEO" },
-      { name: "Sheetal Lalwani", role: "Co-founder & COO" },
+      { name: "Vimal Kumar", role: "Founder & CEO", press: ["https://juspay.io/about", "https://thefintechtimes.com/behind-the-idea-juspay/"] },
+      { name: "Sheetal Lalwani", role: "Co-founder & COO", press: ["https://juspay.io/about", "https://thefintechtimes.com/behind-the-idea-juspay/"] },
     ],
   },
   {
@@ -371,9 +427,9 @@ export const SEED: SeedStartup[] = [
     oneLiner: "Platform and APIs for investing in curated portfolios of Indian stocks and ETFs.",
     whyIdWorkThere: "Wealth-tech infrastructure used across India's brokers and fintechs.",
     founders: [
-      { name: "Vasanth Kamath", role: "Co-founder & CEO", education: [IITKGP] },
-      { name: "Anugrah Shrivastava", role: "Co-founder", education: [IITKGP] },
-      { name: "Rohan Gupta", role: "Co-founder", education: [IITKGP] },
+      { name: "Vasanth Kamath", role: "Co-founder & CEO", education: [IITKGP], press: ["https://www.smallcase.com/about", "https://ibsintelligence.com/ibsi-news/transforming-investment-interview-with-vasanth-kamath-ceo-of-smallcase/"] },
+      { name: "Anugrah Shrivastava", role: "Co-founder", education: [IITKGP], press: ["https://www.smallcase.com/about", "https://ibsintelligence.com/ibsi-news/transforming-investment-interview-with-vasanth-kamath-ceo-of-smallcase/"] },
+      { name: "Rohan Gupta", role: "Co-founder", education: [IITKGP], press: ["https://www.smallcase.com/about", "https://ibsintelligence.com/ibsi-news/transforming-investment-interview-with-vasanth-kamath-ceo-of-smallcase/"] },
     ],
   },
   {
@@ -478,7 +534,15 @@ export const SEED: SeedStartup[] = [
     founded: 2019,
     oneLiner: "Super-app for investing in Indian and US stocks, mutual funds and tracking net worth.",
     whyIdWorkThere: "A complex multi-asset product led by a serial founder.",
-    founders: [{ name: "Ashish Kashyap", role: "Founder & CEO", highlights: ["Founded ibibo (Goibibo)"] }],
+    founders: [
+      {
+        name: "Ashish Kashyap",
+        role: "Founder & CEO",
+        pastCompanies: [{ name: "Google India", role: "Country Head" }],
+        highlights: ["Founded the ibibo Group (Goibibo, redBus, PayU India)"],
+        press: ["https://indmoney.com/blog/author/ashish-kashyap", "https://yourstory.com/2018/11/why-ashish-kashyap-chose-fintech/"],
+      },
+    ],
   },
   {
     name: "Jar",
@@ -503,7 +567,18 @@ export const SEED: SeedStartup[] = [
     founded: 2018,
     oneLiner: "Digital ledger and business tools for India's small merchants.",
     whyIdWorkThere: "Software for tens of millions of small businesses, built mobile-first in vernacular languages.",
-    founders: [{ name: "Ravish Naresh", role: "Co-founder & CEO", education: [IITKGP] }],
+    founders: [
+      {
+        name: "Ravish Naresh",
+        role: "Co-founder & CEO",
+        education: [IITB],
+        highlights: ["Earlier ventures include Housing.com and Kyte.ai", "Khatabook was part of Y Combinator (Summer 2018)"],
+        press: [
+          "https://www.ycombinator.com/companies/khatabook",
+          "https://www.dnaindia.com/business/report-meet-man-ravish-naresh-who-built-rs-45000000000-company-with-ms-dhoni-s-help-his-business-is-khatabook-3105470",
+        ],
+      },
+    ],
   },
   {
     name: "Acko",
@@ -560,9 +635,14 @@ export const SEED: SeedStartup[] = [
     whyIdWorkThere: "A marketplace that grew against the giants, with real-time matching problems.",
     wikipedia: "Rapido (company)",
     founders: [
-      { name: "Aravind Sanka", role: "Co-founder", education: [IITKGP] },
-      { name: "Pavan Guntupalli", role: "Co-founder", education: [IITKGP] },
-      { name: "Rishikesh SR", role: "Co-founder" },
+      { name: "Aravind Sanka", role: "Co-founder" },
+      { name: "Pavan Guntupalli", role: "Co-founder", pastCompanies: [{ name: "Samsung", role: "Software developer" }] },
+      {
+        name: "Rishikesh SR",
+        role: "Co-founder",
+        education: [{ school: "PES University" }],
+        press: ["https://westbridgecap.com/people/founder/rishikesh-s-r"],
+      },
     ],
   },
   {
@@ -621,8 +701,8 @@ export const SEED: SeedStartup[] = [
     whyIdWorkThere: "D2C with deep supply-chain tech.",
     wikipedia: "Licious",
     founders: [
-      { name: "Abhay Hanjura", role: "Co-founder" },
-      { name: "Vivek Gupta", role: "Co-founder" },
+      { name: "Abhay Hanjura", role: "Co-founder", press: ["https://india.entrepreneur.com/entrepreneurs/meat-the-founders/426962", "https://yourstory.com/2023/09/licious-co-founders-clear-the-air-exclusively-with-yourstory-fundraising-business-plans"] },
+      { name: "Vivek Gupta", role: "Co-founder", pastCompanies: [{ name: "Helion Ventures" }], press: ["https://india.entrepreneur.com/entrepreneurs/meat-the-founders/426962", "https://yourstory.com/2023/09/licious-co-founders-clear-the-air-exclusively-with-yourstory-fundraising-business-plans"] },
     ],
   },
   {
@@ -634,11 +714,12 @@ export const SEED: SeedStartup[] = [
     founded: 2018,
     investors: ["Lightspeed"],
     oneLiner: "Audio-series platform with serialised stories, monetised globally.",
+    wikipedia: "Pocket FM (platform)",
     whyIdWorkThere: "A consumer content product scaling to the US from India, increasingly using generative AI.",
     founders: [
-      { name: "Rohan Nayak", role: "Co-founder & CEO", education: [IITKGP] },
-      { name: "Prateek Dixit", role: "Co-founder" },
-      { name: "Nishanth KS", role: "Co-founder" },
+      { name: "Rohan Nayak", role: "Co-founder & CEO", education: [{ school: "IIT Kharagpur", degree: "Mechanical Engineering" }], pastCompanies: [{ name: "Cube26" }], press: ["https://yourstory.com/2024/04/how-pocket-fm-cracked-audio-entertainment-rohan-nayak-interview"] },
+      { name: "Prateek Dixit", role: "Co-founder", pastCompanies: [{ name: "Flipkart" }, { name: "Grofers" }, { name: "Hike" }], press: ["https://yourstory.com/2024/04/how-pocket-fm-cracked-audio-entertainment-rohan-nayak-interview"] },
+      { name: "Nishanth KS", role: "Co-founder", education: [IITKGP], press: ["https://yourstory.com/2024/04/how-pocket-fm-cracked-audio-entertainment-rohan-nayak-interview"] },
     ],
   },
   {
@@ -682,8 +763,16 @@ export const SEED: SeedStartup[] = [
     founded: 2019,
     oneLiner: "Jobs and professional-networking platform for India's blue- and grey-collar workforce.",
     whyIdWorkThere: "Hiring and career tech at massive scale.",
-    wikipedia: "Apna (company)",
-    founders: [{ name: "Nirmit Parikh", role: "Founder & CEO", pastCompanies: [{ name: "Apple" }] }],
+    wikipedia: "Apna (India)",
+    founders: [
+      {
+        name: "Nirmit Parikh",
+        role: "Founder & CEO",
+        education: [{ school: "Stanford Graduate School of Business", degree: "MBA" }],
+        pastCompanies: [{ name: "Apple", role: "iPhone operations" }],
+        press: ["https://www.weforum.org/people/nirmit-parikh", "https://techcrunch.com/2021/03/01/apple-alum-jobs-app-apna-for-india-workers-raises-12-5-million"],
+      },
+    ],
   },
 
   // ───────────── Edtech ─────────────
@@ -745,8 +834,8 @@ export const SEED: SeedStartup[] = [
     oneLiner: "Lets coaching institutes and educators launch their own branded learning apps.",
     whyIdWorkThere: "SaaS for India's education creators. A B2B2C model.",
     founders: [
-      { name: "Mukul Rustagi", role: "Co-founder & CEO" },
-      { name: "Bhaswat Agarwal", role: "Co-founder" },
+      { name: "Mukul Rustagi", role: "Co-founder & CEO", education: [IITR], pastCompanies: [{ name: "Futures First" }], press: ["https://www.entrepreneurindia.com/2023/mukul-rustagi.php", "https://yourstory.com/2021/04/edtech-startup-classplus-pandemic-purplle-ivycap-ventures-nagarro"] },
+      { name: "Bhaswat Agarwal", role: "Co-founder", education: [{ school: "NSIT Delhi" }], pastCompanies: [{ name: "Microsoft" }], press: ["https://www.entrepreneurindia.com/2023/mukul-rustagi.php", "https://yourstory.com/2021/04/edtech-startup-classplus-pandemic-purplle-ivycap-ventures-nagarro"] },
     ],
   },
 

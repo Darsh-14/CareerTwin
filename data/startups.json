@@ -364,10 +364,10 @@
       "dnsOk": true,
       "mx": [
         "aspmx.l.google.com",
-        "alt2.aspmx.l.google.com",
         "alt1.aspmx.l.google.com",
-        "alt4.aspmx.l.google.com",
-        "alt3.aspmx.l.google.com"
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
       ],
       "siteReachable": true,
       "checkedOn": "2026-12-07"
@@ -477,10 +477,10 @@
       "dnsOk": true,
       "mx": [
         "aspmx.l.google.com",
-        "alt1.aspmx.l.google.com",
         "alt2.aspmx.l.google.com",
-        "alt3.aspmx.l.google.com",
-        "alt4.aspmx.l.google.com"
+        "alt1.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
       ],
       "siteReachable": true,
       "checkedOn": "2026-12-07"
@@ -553,7 +553,7 @@
       "mx": [
         "darwinbox-com.mail.protection.outlook.com"
       ],
-      "siteReachable": true,
+      "siteReachable": false,
       "checkedOn": "2026-12-07"
     },
     "sources": [
@@ -587,8 +587,8 @@
         "aspmx.l.google.com",
         "alt2.aspmx.l.google.com",
         "alt1.aspmx.l.google.com",
-        "aspmx2.googlemail.com",
-        "aspmx3.googlemail.com"
+        "aspmx3.googlemail.com",
+        "aspmx2.googlemail.com"
       ],
       "siteReachable": true,
       "checkedOn": "2026-12-07"
@@ -623,8 +623,8 @@
         "aspmx.l.google.com",
         "alt2.aspmx.l.google.com",
         "alt1.aspmx.l.google.com",
-        "alt3.aspmx.l.google.com",
-        "alt4.aspmx.l.google.com"
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
       ],
       "siteReachable": true,
       "checkedOn": "2026-12-07"
@@ -742,10 +742,10 @@
     "check": {
       "dnsOk": true,
       "mx": [
-        "aspmx.l.google.com",
         "smtp.google.com",
-        "alt2.aspmx.l.google.com",
+        "aspmx.l.google.com",
         "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
         "aspmx2.googlemail.com",
         "aspmx3.googlemail.com"
       ],
@@ -782,8 +782,8 @@
         "aspmx.l.google.com",
         "alt1.aspmx.l.google.com",
         "alt2.aspmx.l.google.com",
-        "alt4.aspmx.l.google.com",
-        "alt3.aspmx.l.google.com"
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
       ],
       "siteReachable": true,
       "checkedOn": "2026-12-07"
@@ -820,8 +820,8 @@
       "dnsOk": true,
       "mx": [
         "aspmx.l.google.com",
-        "alt1.aspmx.l.google.com",
         "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
         "aspmx2.googlemail.com",
         "aspmx3.googlemail.com"
       ],
@@ -897,13 +897,13 @@
     "check": {
       "dnsOk": true,
       "mx": [
-        "mxb-00adad01.gslb.pphosted.com",
         "mxa-00adad01.gslb.pphosted.com",
+        "mxb-00adad01.gslb.pphosted.com",
         "aspmx.l.google.com",
-        "alt1.aspmx.l.google.com",
         "alt2.aspmx.l.google.com",
-        "inbound-smtp.us-east-1.amazonaws.com",
+        "alt1.aspmx.l.google.com",
         "aspmx3.googlemail.com",
+        "inbound-smtp.us-east-1.amazonaws.com",
         "aspmx2.googlemail.com"
       ],
       "siteReachable": true,
@@ -1058,7 +1058,7 @@
         "alt3.aspmx.l.google.com",
         "alt4.aspmx.l.google.com"
       ],
-      "siteReachable": false,
+      "siteReachable": true,
       "checkedOn": "2026-12-07"
     },
     "sources": [
@@ -1287,9 +1287,9 @@
         "aspmx.l.google.com",
         "alt1.aspmx.l.google.com",
         "alt2.aspmx.l.google.com",
-        "alt4.aspmx.l.google.com",
         "alt3.aspmx.l.google.com",
-        "inbound-smtp.eu-west-1.amazonaws.com"
+        "inbound-smtp.eu-west-1.amazonaws.com",
+        "alt4.aspmx.l.google.com"
       ],
       "siteReachable": true,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Rapido_(company)",
@@ -1766,7 +1766,7 @@
       "mx": [
         "smtp.google.com"
       ],
-      "siteReachable": false,
+      "siteReachable": true,
       "wikipediaUrl": "https://en.wikipedia.org/wiki/Pixxel",
       "checkedOn": "2026-12-07"
     },

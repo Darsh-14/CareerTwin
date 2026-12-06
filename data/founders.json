@@ -119,25 +119,62 @@
     "name": "Soham Ganatra",
     "role": "Co-founder & CEO",
     "location": "Bengaluru",
-    "education": [],
+    "education": [
+      {
+        "school": "IIT Bombay"
+      }
+    ],
     "pastCompanies": [],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://lsvp.com/stories/investing-in-composio-building-the-backbone-of-ai-agent-intelligence/",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://analyticsindiamag.com/it-services/iit-bombay-duo-builds-platform-to-create-devin-like-ai-agents-effortlessly/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "composio--karan-vaidya",
     "startupId": "composio",
     "name": "Karan Vaidya",
-    "role": "Co-founder",
+    "role": "Co-founder & CTO",
     "location": "Bengaluru",
-    "education": [],
-    "pastCompanies": [],
+    "education": [
+      {
+        "school": "IIT Bombay"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "name": "Rubrik"
+      },
+      {
+        "name": "Google"
+      }
+    ],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://lsvp.com/stories/investing-in-composio-building-the-backbone-of-ai-agent-intelligence/",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://analyticsindiamag.com/it-services/iit-bombay-duo-builds-platform-to-create-devin-like-ai-agents-effortlessly/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "gnani-ai--ganesh-gopalan",
@@ -373,27 +410,49 @@
     "pastCompanies": [],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://hasura.io/blog/hasura-year-one-50def1cc7b73",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://lsvp.com/company/hasura/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "hasura--rajoshi-ghosh",
     "startupId": "hasura",
     "name": "Rajoshi Ghosh",
-    "role": "Co-founder",
+    "role": "Co-founder & COO",
     "location": "Bengaluru",
     "education": [],
     "pastCompanies": [],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://hasura.io/blog/hasura-year-one-50def1cc7b73",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://lsvp.com/company/hasura/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "atlan--prukalpa-sankar",
     "startupId": "atlan",
     "name": "Prukalpa Sankar",
-    "role": "Co-founder",
+    "role": "Co-founder & Co-CEO",
     "location": "Delhi NCR",
     "education": [
       {
@@ -405,8 +464,19 @@
       "Previously co-founded SocialCops, a data-for-good company"
     ],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://www.ntu.edu.sg/alumni/alumni-stories-news/detail/ntu-bus-ride-led-to-global-data-company",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://techcrunch.com/2021/05/25/atlan-raises-16m-led-by-insight-partners-to-build-a-collaboration-hub-for-data-driven-teams",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "atlan--varun-banka",
@@ -443,26 +513,48 @@
     "education": [],
     "pastCompanies": [],
     "highlights": [
-      "Previously co-founded RecruiterBox"
+      "Previously co-founded RecruiterBox (acquired by Turn/River Capital in 2018)"
     ],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://sprinto.com/about-us/",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://techcrunch.com/2024/04/09/sprinto-funding-security-compliance-management/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
-    "id": "sprinto--raghuram-kulkarni",
+    "id": "sprinto--raghuveer-kancherla",
     "startupId": "sprinto",
-    "name": "Raghuram Kulkarni",
-    "role": "Co-founder & CTO",
+    "name": "Raghuveer Kancherla",
+    "role": "Co-founder",
     "location": "Bengaluru",
     "education": [],
     "pastCompanies": [],
     "highlights": [
-      "Previously co-founded RecruiterBox"
+      "Previously co-founded RecruiterBox, where he was CTO"
     ],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://sprinto.com/about-us/",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://techcrunch.com/2024/04/09/sprinto-funding-security-compliance-management/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "spotdraft--shashank-bijapur",
@@ -511,15 +603,28 @@
     "role": "Co-founder & CEO",
     "location": "Chennai",
     "education": [],
-    "pastCompanies": [],
+    "pastCompanies": [
+      {
+        "name": "Cognizant"
+      }
+    ],
     "highlights": [],
     "interests": [],
     "verifiedBy": [
-      "company-site"
+      "company-site",
+      "press"
     ],
     "sources": [
       {
         "url": "https://www.chargebee.com/company/",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://www.chargebee.com/about",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://india.entrepreneur.com/news-and-trends/how-1-ex-cognizant-and-3-former-zoho-employees-went-on-to/371734",
         "accessedOn": "2026-12-07"
       }
     ]
@@ -528,51 +633,65 @@
     "id": "chargebee--rajaraman-santhanam",
     "startupId": "chargebee",
     "name": "Rajaraman Santhanam",
-    "role": "Co-founder",
+    "role": "Co-founder & CPO",
     "location": "Chennai",
     "education": [],
-    "pastCompanies": [],
+    "pastCompanies": [
+      {
+        "name": "Zoho"
+      }
+    ],
     "highlights": [],
     "interests": [],
     "verifiedBy": [
-      "company-site"
+      "company-site",
+      "press"
     ],
     "sources": [
       {
         "url": "https://www.chargebee.com/company/",
         "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://www.chargebee.com/about",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://india.entrepreneur.com/news-and-trends/how-1-ex-cognizant-and-3-former-zoho-employees-went-on-to/371734",
+        "accessedOn": "2026-12-07"
       }
     ]
-  },
-  {
-    "id": "chargebee--thiyagarajan-t",
-    "startupId": "chargebee",
-    "name": "Thiyagarajan T",
-    "role": "Co-founder",
-    "location": "Chennai",
-    "education": [],
-    "pastCompanies": [],
-    "highlights": [],
-    "interests": [],
-    "verifiedBy": [],
-    "sources": []
   },
   {
     "id": "chargebee--saravanan-kp",
     "startupId": "chargebee",
     "name": "Saravanan KP",
-    "role": "Co-founder",
+    "role": "Co-founder & CTO",
     "location": "Chennai",
     "education": [],
-    "pastCompanies": [],
+    "pastCompanies": [
+      {
+        "name": "Zoho",
+        "role": "Technical Architect"
+      }
+    ],
     "highlights": [],
     "interests": [],
     "verifiedBy": [
-      "company-site"
+      "company-site",
+      "press"
     ],
     "sources": [
       {
         "url": "https://www.chargebee.com/company/",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://www.chargebee.com/about",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://india.entrepreneur.com/news-and-trends/how-1-ex-cognizant-and-3-former-zoho-employees-went-on-to/371734",
         "accessedOn": "2026-12-07"
       }
     ]
@@ -601,27 +720,49 @@
     "id": "darwinbox--jayant-paleti",
     "startupId": "darwinbox",
     "name": "Jayant Paleti",
-    "role": "Co-founder",
+    "role": "Co-founder & Co-CEO",
     "location": "Hyderabad",
     "education": [],
     "pastCompanies": [],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://www.businesstoday.in/magazine/corporate/story/indias-coolest-start-ups-heres-how-darwinbox-became-a-leading-hrtech-platform-412651-2024-01-10",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://yourstory.com/2016/09/darwinbox/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "darwinbox--chaitanya-peddi",
     "startupId": "darwinbox",
     "name": "Chaitanya Peddi",
-    "role": "Co-founder",
+    "role": "Co-founder & Co-CEO",
     "location": "Hyderabad",
     "education": [],
     "pastCompanies": [],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://www.businesstoday.in/magazine/corporate/story/indias-coolest-start-ups-heres-how-darwinbox-became-a-leading-hrtech-platform-412651-2024-01-10",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://yourstory.com/2016/09/darwinbox/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "darwinbox--rohit-chennamaneni",
@@ -633,8 +774,19 @@
     "pastCompanies": [],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://www.businesstoday.in/magazine/corporate/story/indias-coolest-start-ups-heres-how-darwinbox-became-a-leading-hrtech-platform-412651-2024-01-10",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://yourstory.com/2016/09/darwinbox/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "locus--nishith-rastogi",
@@ -714,8 +866,19 @@
     ],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/razorpay",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://www.ey.com/en_in/entrepreneur-of-the-year/winners-2021/harshil-mathur-and-shashank-kumar",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "razorpay--shashank-kumar",
@@ -735,8 +898,19 @@
     ],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/razorpay",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://www.ey.com/en_in/entrepreneur-of-the-year/winners-2021/harshil-mathur-and-shashank-kumar",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "juspay--vimal-kumar",
@@ -748,8 +922,19 @@
     "pastCompanies": [],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://juspay.io/about",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://thefintechtimes.com/behind-the-idea-juspay/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "juspay--sheetal-lalwani",
@@ -761,8 +946,19 @@
     "pastCompanies": [],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://juspay.io/about",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://thefintechtimes.com/behind-the-idea-juspay/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "cashfree-payments--akash-sinha",
@@ -826,8 +1022,19 @@
     "pastCompanies": [],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://www.smallcase.com/about",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://ibsintelligence.com/ibsi-news/transforming-investment-interview-with-vasanth-kamath-ceo-of-smallcase/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "smallcase--anugrah-shrivastava",
@@ -843,8 +1050,19 @@
     "pastCompanies": [],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://www.smallcase.com/about",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://ibsintelligence.com/ibsi-news/transforming-investment-interview-with-vasanth-kamath-ceo-of-smallcase/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "smallcase--rohan-gupta",
@@ -860,8 +1078,19 @@
     "pastCompanies": [],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://www.smallcase.com/about",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://ibsintelligence.com/ibsi-news/transforming-investment-interview-with-vasanth-kamath-ceo-of-smallcase/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "zerodha--nithin-kamath",
@@ -874,9 +1103,14 @@
     "highlights": [],
     "interests": [],
     "verifiedBy": [
+      "company-site",
       "wikipedia"
     ],
     "sources": [
+      {
+        "url": "https://zerodha.com/about",
+        "accessedOn": "2026-12-07"
+      },
       {
         "url": "https://en.wikipedia.org/wiki/Zerodha",
         "accessedOn": "2026-12-07"
@@ -894,9 +1128,14 @@
     "highlights": [],
     "interests": [],
     "verifiedBy": [
+      "company-site",
       "wikipedia"
     ],
     "sources": [
+      {
+        "url": "https://zerodha.com/about",
+        "accessedOn": "2026-12-07"
+      },
       {
         "url": "https://en.wikipedia.org/wiki/Zerodha",
         "accessedOn": "2026-12-07"
@@ -1064,13 +1303,29 @@
     "role": "Founder & CEO",
     "location": "Delhi NCR",
     "education": [],
-    "pastCompanies": [],
+    "pastCompanies": [
+      {
+        "name": "Google India",
+        "role": "Country Head"
+      }
+    ],
     "highlights": [
-      "Founded ibibo (Goibibo)"
+      "Founded the ibibo Group (Goibibo, redBus, PayU India)"
     ],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://indmoney.com/blog/author/ashish-kashyap",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://yourstory.com/2018/11/why-ashish-kashyap-chose-fintech/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "jar--nishchay-ag",
@@ -1122,14 +1377,28 @@
     "location": "Bengaluru",
     "education": [
       {
-        "school": "IIT Kharagpur"
+        "school": "IIT Bombay"
       }
     ],
     "pastCompanies": [],
-    "highlights": [],
+    "highlights": [
+      "Earlier ventures include Housing.com and Kyte.ai",
+      "Khatabook was part of Y Combinator (Summer 2018)"
+    ],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://www.ycombinator.com/companies/khatabook",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://www.dnaindia.com/business/report-meet-man-ravish-naresh-who-built-rs-45000000000-company-with-ms-dhoni-s-help-his-business-is-khatabook-3105470",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "acko--varun-dua",
@@ -1252,11 +1521,7 @@
     "name": "Aravind Sanka",
     "role": "Co-founder",
     "location": "Bengaluru",
-    "education": [
-      {
-        "school": "IIT Kharagpur"
-      }
-    ],
+    "education": [],
     "pastCompanies": [],
     "highlights": [],
     "interests": [],
@@ -1276,12 +1541,13 @@
     "name": "Pavan Guntupalli",
     "role": "Co-founder",
     "location": "Bengaluru",
-    "education": [
+    "education": [],
+    "pastCompanies": [
       {
-        "school": "IIT Kharagpur"
+        "name": "Samsung",
+        "role": "Software developer"
       }
     ],
-    "pastCompanies": [],
     "highlights": [],
     "interests": [],
     "verifiedBy": [
@@ -1300,12 +1566,23 @@
     "name": "Rishikesh SR",
     "role": "Co-founder",
     "location": "Bengaluru",
-    "education": [],
+    "education": [
+      {
+        "school": "PES University"
+      }
+    ],
     "pastCompanies": [],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://westbridgecap.com/people/founder/rishikesh-s-r",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "yulu--amit-gupta",
@@ -1471,8 +1748,19 @@
     "pastCompanies": [],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://india.entrepreneur.com/entrepreneurs/meat-the-founders/426962",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://yourstory.com/2023/09/licious-co-founders-clear-the-air-exclusively-with-yourstory-fundraising-business-plans",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "licious--vivek-gupta",
@@ -1481,11 +1769,26 @@
     "role": "Co-founder",
     "location": "Bengaluru",
     "education": [],
-    "pastCompanies": [],
+    "pastCompanies": [
+      {
+        "name": "Helion Ventures"
+      }
+    ],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://india.entrepreneur.com/entrepreneurs/meat-the-founders/426962",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://yourstory.com/2023/09/licious-co-founders-clear-the-air-exclusively-with-yourstory-fundraising-business-plans",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "pocket-fm--rohan-nayak",
@@ -1495,14 +1798,26 @@
     "location": "Bengaluru",
     "education": [
       {
-        "school": "IIT Kharagpur"
+        "school": "IIT Kharagpur",
+        "degree": "Mechanical Engineering"
       }
     ],
-    "pastCompanies": [],
+    "pastCompanies": [
+      {
+        "name": "Cube26"
+      }
+    ],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://yourstory.com/2024/04/how-pocket-fm-cracked-audio-entertainment-rohan-nayak-interview",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "pocket-fm--prateek-dixit",
@@ -1511,11 +1826,28 @@
     "role": "Co-founder",
     "location": "Bengaluru",
     "education": [],
-    "pastCompanies": [],
+    "pastCompanies": [
+      {
+        "name": "Flipkart"
+      },
+      {
+        "name": "Grofers"
+      },
+      {
+        "name": "Hike"
+      }
+    ],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://yourstory.com/2024/04/how-pocket-fm-cracked-audio-entertainment-rohan-nayak-interview",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "pocket-fm--nishanth-ks",
@@ -1523,12 +1855,23 @@
     "name": "Nishanth KS",
     "role": "Co-founder",
     "location": "Bengaluru",
-    "education": [],
+    "education": [
+      {
+        "school": "IIT Kharagpur"
+      }
+    ],
     "pastCompanies": [],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://yourstory.com/2024/04/how-pocket-fm-cracked-audio-entertainment-rohan-nayak-interview",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "sharechat--ankush-sachdeva",
@@ -1681,16 +2024,33 @@
     "name": "Nirmit Parikh",
     "role": "Founder & CEO",
     "location": "Bengaluru",
-    "education": [],
+    "education": [
+      {
+        "school": "Stanford Graduate School of Business",
+        "degree": "MBA"
+      }
+    ],
     "pastCompanies": [
       {
-        "name": "Apple"
+        "name": "Apple",
+        "role": "iPhone operations"
       }
     ],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://www.weforum.org/people/nirmit-parikh",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://techcrunch.com/2021/03/01/apple-alum-jobs-app-apna-for-india-workers-raises-12-5-million",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "scaler--abhimanyu-saxena",
@@ -1840,12 +2200,31 @@
     "name": "Mukul Rustagi",
     "role": "Co-founder & CEO",
     "location": "Delhi NCR",
-    "education": [],
-    "pastCompanies": [],
+    "education": [
+      {
+        "school": "IIT Roorkee"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "name": "Futures First"
+      }
+    ],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://www.entrepreneurindia.com/2023/mukul-rustagi.php",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://yourstory.com/2021/04/edtech-startup-classplus-pandemic-purplle-ivycap-ventures-nagarro",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "classplus--bhaswat-agarwal",
@@ -1853,12 +2232,31 @@
     "name": "Bhaswat Agarwal",
     "role": "Co-founder",
     "location": "Delhi NCR",
-    "education": [],
-    "pastCompanies": [],
+    "education": [
+      {
+        "school": "NSIT Delhi"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "name": "Microsoft"
+      }
+    ],
     "highlights": [],
     "interests": [],
-    "verifiedBy": [],
-    "sources": []
+    "verifiedBy": [
+      "press"
+    ],
+    "sources": [
+      {
+        "url": "https://www.entrepreneurindia.com/2023/mukul-rustagi.php",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://yourstory.com/2021/04/edtech-startup-classplus-pandemic-purplle-ivycap-ventures-nagarro",
+        "accessedOn": "2026-12-07"
+      }
+    ]
   },
   {
     "id": "pixxel--awais-ahmed",

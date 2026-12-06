@@ -231,7 +231,7 @@ async function processStartup(s: SeedStartup) {
     if (!wikiUrl) wikiUrl = (await founderArticle(f.name, s.name))?.url;
     const onWiki = !!wikiUrl;
     const verifiedBy: Founder["verifiedBy"] = [];
-    const sources = [];
+    const sources: Founder["sources"] = [];
     if (sitePage) {
       verifiedBy.push("company-site");
       sources.push({ url: sitePage.url, accessedOn: TODAY });
@@ -239,6 +239,11 @@ async function processStartup(s: SeedStartup) {
     if (onWiki) {
       verifiedBy.push("wikipedia");
       sources.push({ url: wikiUrl!, accessedOn: TODAY });
+    }
+    // Press/official URLs found by manual web search (recorded in the seed).
+    if (f.press?.length) {
+      verifiedBy.push("press");
+      for (const url of f.press) sources.push({ url, accessedOn: TODAY });
     }
     founders.push({
       id: `${id}--${slug(f.name)}`,
@@ -297,7 +302,8 @@ async function main() {
     foundersVerified: founders.filter(v).length,
     foundersVerifiedBySite: founders.filter((f) => f.verifiedBy.includes("company-site")).length,
     foundersVerifiedByWikipedia: founders.filter((f) => f.verifiedBy.includes("wikipedia")).length,
-    foundersVerifiedByBoth: founders.filter((f) => f.verifiedBy.length === 2).length,
+    foundersVerifiedByPress: founders.filter((f) => f.verifiedBy.includes("press")).length,
+    foundersVerifiedBy2Plus: founders.filter((f) => f.verifiedBy.length >= 2).length,
     unverifiedFounders: founders.filter((f) => !v(f)).map((f) => `${f.name} (${f.startupId})`),
     problems: startups
       .filter((s) => !s.check.dnsOk || !s.check.mx.length || !s.check.siteReachable)

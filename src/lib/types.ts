@@ -28,6 +28,8 @@ export interface Startup {
   sources: Source[];
 }
 
+export type VerificationSource = "company-site" | "wikipedia" | "press";
+
 export type EmailStatus = "verified" | "likely" | "catch-all" | "guess" | "invalid" | "unknown";
 
 export interface FounderEmail {
@@ -51,8 +53,8 @@ export interface Founder {
   interests: string[];
   linkedinUrl?: string;
   email?: FounderEmail;
-  /** Independent places the founder's name + company were confirmed: "company-site" | "wikipedia". */
-  verifiedBy: ("company-site" | "wikipedia")[];
+  /** Independent places the founder's name + company were confirmed. */
+  verifiedBy: VerificationSource[];
   sources: Source[];
 }
 
