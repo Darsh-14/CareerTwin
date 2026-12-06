@@ -2,7 +2,7 @@
 
 export type Source = { url: string; accessedOn: string };
 
-export type Stage = "Pre-seed" | "Seed" | "Series A" | "Series B" | "Series C" | "Series D+" | "Bootstrapped";
+export type Stage = "Seed" | "Series A" | "Series B" | "Series C" | "Series D" | "Growth" | "Bootstrapped";
 
 export interface Startup {
   id: string;
@@ -14,10 +14,17 @@ export interface Startup {
   stage: Stage;
   founded?: number;
   investors: string[];
-  hiring: boolean;
   techStack: string[];
   oneLiner: string;
   whyIdWorkThere: string;
+  careersUrl?: string;
+  check: {
+    dnsOk: boolean;
+    mx: string[]; // MX hosts for the company domain (empty = domain can't receive mail)
+    siteReachable: boolean;
+    wikipediaUrl?: string;
+    checkedOn: string;
+  };
   sources: Source[];
 }
 
@@ -44,6 +51,8 @@ export interface Founder {
   interests: string[];
   linkedinUrl?: string;
   email?: FounderEmail;
+  /** Independent places the founder's name + company were confirmed: "company-site" | "wikipedia". */
+  verifiedBy: ("company-site" | "wikipedia")[];
   sources: Source[];
 }
 

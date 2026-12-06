@@ -1,0 +1,2047 @@
+[
+  {
+    "id": "sarvam-ai--vivek-raghavan",
+    "startupId": "sarvam-ai",
+    "name": "Vivek Raghavan",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "Carnegie Mellon University",
+        "degree": "PhD"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "name": "UIDAI (Aadhaar)",
+        "role": "Chief Product Manager & Biometric Architect"
+      }
+    ],
+    "highlights": [
+      "Helped build the technology behind Aadhaar",
+      "Worked with AI4Bharat on Indic language AI"
+    ],
+    "interests": [],
+    "verifiedBy": [
+      "company-site",
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sarvam.ai/about-us",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Sarvam_AI",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "sarvam-ai--pratyush-kumar",
+    "startupId": "sarvam-ai",
+    "name": "Pratyush Kumar",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIT Bombay"
+      },
+      {
+        "school": "ETH Zurich",
+        "degree": "PhD"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "name": "IBM Research"
+      },
+      {
+        "name": "Microsoft Research"
+      },
+      {
+        "name": "IIT Madras",
+        "role": "Faculty"
+      }
+    ],
+    "highlights": [
+      "Co-founded AI4Bharat, the open-source Indic AI initiative at IIT Madras"
+    ],
+    "interests": [],
+    "verifiedBy": [
+      "company-site",
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.sarvam.ai/about-us",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Sarvam_AI",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "krutrim--bhavish-aggarwal",
+    "startupId": "krutrim",
+    "name": "Bhavish Aggarwal",
+    "role": "Founder",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIT Bombay"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "name": "Microsoft Research"
+      }
+    ],
+    "highlights": [
+      "Co-founded Ola Cabs and Ola Electric"
+    ],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bhavish_Aggarwal",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "composio--soham-ganatra",
+    "startupId": "composio",
+    "name": "Soham Ganatra",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "composio--karan-vaidya",
+    "startupId": "composio",
+    "name": "Karan Vaidya",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "gnani-ai--ganesh-gopalan",
+    "startupId": "gnani-ai",
+    "name": "Ganesh Gopalan",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://www.gnani.ai/about-us",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "gnani-ai--ananth-nagaraj",
+    "startupId": "gnani-ai",
+    "name": "Ananth Nagaraj",
+    "role": "Co-founder & CTO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://www.gnani.ai/about-us",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "uniphore--umesh-sachdev",
+    "startupId": "uniphore",
+    "name": "Umesh Sachdev",
+    "role": "Co-founder & CEO",
+    "location": "Chennai",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [
+      "Started Uniphore from the IIT Madras incubator"
+    ],
+    "interests": [],
+    "verifiedBy": [
+      "company-site",
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.uniphore.com/our-team/",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Uniphore",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "postman--abhinav-asthana",
+    "startupId": "postman",
+    "name": "Abhinav Asthana",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "BITS Pilani"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "name": "Yahoo"
+      }
+    ],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site",
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.postman.com/company/about-postman/",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Postman,_Inc.",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "postman--ankit-sobti",
+    "startupId": "postman",
+    "name": "Ankit Sobti",
+    "role": "Co-founder & CTO",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "BITS Pilani"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "name": "Yahoo"
+      }
+    ],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site",
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.postman.com/company/about-postman/",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Postman,_Inc.",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "postman--abhijit-kane",
+    "startupId": "postman",
+    "name": "Abhijit Kane",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "BITS Pilani"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site",
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.postman.com/company/about-postman/",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Postman,_Inc.",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "browserstack--ritesh-arora",
+    "startupId": "browserstack",
+    "name": "Ritesh Arora",
+    "role": "Co-founder & CEO",
+    "location": "Mumbai",
+    "education": [
+      {
+        "school": "IIT Bombay"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site",
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.browserstack.com/company",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/BrowserStack",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "browserstack--nakul-aggarwal",
+    "startupId": "browserstack",
+    "name": "Nakul Aggarwal",
+    "role": "Co-founder & CTO",
+    "location": "Mumbai",
+    "education": [
+      {
+        "school": "IIT Bombay"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site",
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.browserstack.com/company",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/BrowserStack",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "hasura--tanmai-gopal",
+    "startupId": "hasura",
+    "name": "Tanmai Gopal",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIT Madras"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "hasura--rajoshi-ghosh",
+    "startupId": "hasura",
+    "name": "Rajoshi Ghosh",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "atlan--prukalpa-sankar",
+    "startupId": "atlan",
+    "name": "Prukalpa Sankar",
+    "role": "Co-founder",
+    "location": "Delhi NCR",
+    "education": [
+      {
+        "school": "Nanyang Technological University"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [
+      "Previously co-founded SocialCops, a data-for-good company"
+    ],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "atlan--varun-banka",
+    "startupId": "atlan",
+    "name": "Varun Banka",
+    "role": "Co-founder",
+    "location": "Delhi NCR",
+    "education": [
+      {
+        "school": "Nanyang Technological University"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [
+      "Previously co-founded SocialCops"
+    ],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://atlan.com/careers/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "sprinto--girish-redekar",
+    "startupId": "sprinto",
+    "name": "Girish Redekar",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [
+      "Previously co-founded RecruiterBox"
+    ],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "sprinto--raghuram-kulkarni",
+    "startupId": "sprinto",
+    "name": "Raghuram Kulkarni",
+    "role": "Co-founder & CTO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [
+      "Previously co-founded RecruiterBox"
+    ],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "spotdraft--shashank-bijapur",
+    "startupId": "spotdraft",
+    "name": "Shashank Bijapur",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://www.spotdraft.com/about-us",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "spotdraft--madhav-bhagat",
+    "startupId": "spotdraft",
+    "name": "Madhav Bhagat",
+    "role": "Co-founder & CTO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://www.spotdraft.com/about-us",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "chargebee--krish-subramanian",
+    "startupId": "chargebee",
+    "name": "Krish Subramanian",
+    "role": "Co-founder & CEO",
+    "location": "Chennai",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://www.chargebee.com/company/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "chargebee--rajaraman-santhanam",
+    "startupId": "chargebee",
+    "name": "Rajaraman Santhanam",
+    "role": "Co-founder",
+    "location": "Chennai",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://www.chargebee.com/company/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "chargebee--thiyagarajan-t",
+    "startupId": "chargebee",
+    "name": "Thiyagarajan T",
+    "role": "Co-founder",
+    "location": "Chennai",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "chargebee--saravanan-kp",
+    "startupId": "chargebee",
+    "name": "Saravanan KP",
+    "role": "Co-founder",
+    "location": "Chennai",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://www.chargebee.com/company/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "kissflow--suresh-sambandam",
+    "startupId": "kissflow",
+    "name": "Suresh Sambandam",
+    "role": "Founder & CEO",
+    "location": "Chennai",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://kissflow.com/about-us/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "darwinbox--jayant-paleti",
+    "startupId": "darwinbox",
+    "name": "Jayant Paleti",
+    "role": "Co-founder",
+    "location": "Hyderabad",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "darwinbox--chaitanya-peddi",
+    "startupId": "darwinbox",
+    "name": "Chaitanya Peddi",
+    "role": "Co-founder",
+    "location": "Hyderabad",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "darwinbox--rohit-chennamaneni",
+    "startupId": "darwinbox",
+    "name": "Rohit Chennamaneni",
+    "role": "Co-founder",
+    "location": "Hyderabad",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "locus--nishith-rastogi",
+    "startupId": "locus",
+    "name": "Nishith Rastogi",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://locus.sh/about/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "locus--geet-garg",
+    "startupId": "locus",
+    "name": "Geet Garg",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://locus.sh/about/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "shiprocket--saahil-goel",
+    "startupId": "shiprocket",
+    "name": "Saahil Goel",
+    "role": "Co-founder & CEO",
+    "location": "Delhi NCR",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://www.shiprocket.in/about-us/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "razorpay--harshil-mathur",
+    "startupId": "razorpay",
+    "name": "Harshil Mathur",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIT Roorkee"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "name": "Schlumberger"
+      }
+    ],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "razorpay--shashank-kumar",
+    "startupId": "razorpay",
+    "name": "Shashank Kumar",
+    "role": "Co-founder & MD",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIT Roorkee"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "name": "Microsoft"
+      }
+    ],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "juspay--vimal-kumar",
+    "startupId": "juspay",
+    "name": "Vimal Kumar",
+    "role": "Founder & CEO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "juspay--sheetal-lalwani",
+    "startupId": "juspay",
+    "name": "Sheetal Lalwani",
+    "role": "Co-founder & COO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "cashfree-payments--akash-sinha",
+    "startupId": "cashfree-payments",
+    "name": "Akash Sinha",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIT Kharagpur"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://www.cashfree.com/about-us",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "cashfree-payments--reeju-datta",
+    "startupId": "cashfree-payments",
+    "name": "Reeju Datta",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIT Kharagpur"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://www.cashfree.com/about-us",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "smallcase--vasanth-kamath",
+    "startupId": "smallcase",
+    "name": "Vasanth Kamath",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIT Kharagpur"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "smallcase--anugrah-shrivastava",
+    "startupId": "smallcase",
+    "name": "Anugrah Shrivastava",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIT Kharagpur"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "smallcase--rohan-gupta",
+    "startupId": "smallcase",
+    "name": "Rohan Gupta",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIT Kharagpur"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "zerodha--nithin-kamath",
+    "startupId": "zerodha",
+    "name": "Nithin Kamath",
+    "role": "Founder & CEO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Zerodha",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "zerodha--nikhil-kamath",
+    "startupId": "zerodha",
+    "name": "Nikhil Kamath",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Zerodha",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "cred--kunal-shah",
+    "startupId": "cred",
+    "name": "Kunal Shah",
+    "role": "Founder & CEO",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "Wilson College, Mumbai",
+        "degree": "BA Philosophy"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [
+      "Previously founded FreeCharge"
+    ],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Cred_(company)",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "navi--sachin-bansal",
+    "startupId": "navi",
+    "name": "Sachin Bansal",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIT Delhi"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "name": "Amazon"
+      }
+    ],
+    "highlights": [
+      "Co-founded Flipkart"
+    ],
+    "interests": [],
+    "verifiedBy": [
+      "company-site",
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://navi.com/careers",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Sachin_Bansal",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "zeta--bhavin-turakhia",
+    "startupId": "zeta",
+    "name": "Bhavin Turakhia",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [
+      "Co-founded Directi and Flock"
+    ],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Zeta_(company)",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "zeta--ramki-gaddipati",
+    "startupId": "zeta",
+    "name": "Ramki Gaddipati",
+    "role": "Co-founder & CTO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Zeta_(company)",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "jupiter--jitendra-gupta",
+    "startupId": "jupiter",
+    "name": "Jitendra Gupta",
+    "role": "Founder & CEO",
+    "location": "Mumbai",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [
+      "Previously founded Citrus Pay"
+    ],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://jupiter.money/about-us/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "slice--rajan-bajaj",
+    "startupId": "slice",
+    "name": "Rajan Bajaj",
+    "role": "Founder & CEO",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIT Kharagpur"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "name": "Flipkart"
+      }
+    ],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://slice.bank.in/about-us",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "indmoney--ashish-kashyap",
+    "startupId": "indmoney",
+    "name": "Ashish Kashyap",
+    "role": "Founder & CEO",
+    "location": "Delhi NCR",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [
+      "Founded ibibo (Goibibo)"
+    ],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "jar--nishchay-ag",
+    "startupId": "jar",
+    "name": "Nishchay AG",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://www.myjar.app/about",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "jar--misbah-ashraf",
+    "startupId": "jar",
+    "name": "Misbah Ashraf",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [
+      "Previously co-founded Marsplay"
+    ],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://www.myjar.app/about",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "khatabook--ravish-naresh",
+    "startupId": "khatabook",
+    "name": "Ravish Naresh",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIT Kharagpur"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "acko--varun-dua",
+    "startupId": "acko",
+    "name": "Varun Dua",
+    "role": "Founder & CEO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [
+      "Previously founded Coverfox"
+    ],
+    "interests": [],
+    "verifiedBy": [
+      "company-site",
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.acko.com/about-us/",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Acko_Insurance",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "plum--abhishek-poddar",
+    "startupId": "plum",
+    "name": "Abhishek Poddar",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://www.plumhq.com/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "plum--saurabh-arora",
+    "startupId": "plum",
+    "name": "Saurabh Arora",
+    "role": "Co-founder & CTO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://www.plumhq.com/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "zepto--aadit-palicha",
+    "startupId": "zepto",
+    "name": "Aadit Palicha",
+    "role": "Co-founder & CEO",
+    "location": "Mumbai",
+    "education": [
+      {
+        "school": "Stanford University"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Zepto_(company)",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "zepto--kaivalya-vohra",
+    "startupId": "zepto",
+    "name": "Kaivalya Vohra",
+    "role": "Co-founder",
+    "location": "Mumbai",
+    "education": [
+      {
+        "school": "Stanford University"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Zepto_(company)",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "rapido--aravind-sanka",
+    "startupId": "rapido",
+    "name": "Aravind Sanka",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIT Kharagpur"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Rapido_(company)",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "rapido--pavan-guntupalli",
+    "startupId": "rapido",
+    "name": "Pavan Guntupalli",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIT Kharagpur"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Rapido_(company)",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "rapido--rishikesh-sr",
+    "startupId": "rapido",
+    "name": "Rishikesh SR",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "yulu--amit-gupta",
+    "startupId": "yulu",
+    "name": "Amit Gupta",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [
+      "Co-founded InMobi"
+    ],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Yulu_(transportation_company)",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "yulu--naveen-dachuri",
+    "startupId": "yulu",
+    "name": "Naveen Dachuri",
+    "role": "Co-founder & CTO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Yulu_(transportation_company)",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "yulu--r-k-misra",
+    "startupId": "yulu",
+    "name": "R K Misra",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Yulu_(transportation_company)",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "cult-fit--mukesh-bansal",
+    "startupId": "cult-fit",
+    "name": "Mukesh Bansal",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIT Roorkee"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [
+      "Founded Myntra"
+    ],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Cult.fit",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "cult-fit--ankit-nagori",
+    "startupId": "cult-fit",
+    "name": "Ankit Nagori",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [
+      {
+        "name": "Flipkart"
+      }
+    ],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Cult.fit",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "ultrahuman--mohit-kumar",
+    "startupId": "ultrahuman",
+    "name": "Mohit Kumar",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [
+      "Previously founded Runnr, acquired by Zomato"
+    ],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ultrahuman",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "ultrahuman--vatsal-singhal",
+    "startupId": "ultrahuman",
+    "name": "Vatsal Singhal",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ultrahuman",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "licious--abhay-hanjura",
+    "startupId": "licious",
+    "name": "Abhay Hanjura",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "licious--vivek-gupta",
+    "startupId": "licious",
+    "name": "Vivek Gupta",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "pocket-fm--rohan-nayak",
+    "startupId": "pocket-fm",
+    "name": "Rohan Nayak",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIT Kharagpur"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "pocket-fm--prateek-dixit",
+    "startupId": "pocket-fm",
+    "name": "Prateek Dixit",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "pocket-fm--nishanth-ks",
+    "startupId": "pocket-fm",
+    "name": "Nishanth KS",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "sharechat--ankush-sachdeva",
+    "startupId": "sharechat",
+    "name": "Ankush Sachdeva",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIT Kanpur"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/ShareChat",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "sharechat--bhanu-pratap-singh",
+    "startupId": "sharechat",
+    "name": "Bhanu Pratap Singh",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIT Kanpur"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/ShareChat",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "sharechat--farid-ahsan",
+    "startupId": "sharechat",
+    "name": "Farid Ahsan",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIT Kanpur"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/ShareChat",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "udaan--amod-malviya",
+    "startupId": "udaan",
+    "name": "Amod Malviya",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [
+      {
+        "name": "Flipkart",
+        "role": "CTO"
+      }
+    ],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://udaan.com/about-us",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "udaan--vaibhav-gupta",
+    "startupId": "udaan",
+    "name": "Vaibhav Gupta",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [
+      {
+        "name": "Flipkart"
+      }
+    ],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://udaan.com/about-us",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "udaan--sujeet-kumar",
+    "startupId": "udaan",
+    "name": "Sujeet Kumar",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [
+      {
+        "name": "Flipkart"
+      }
+    ],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://udaan.com/about-us",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "apna--nirmit-parikh",
+    "startupId": "apna",
+    "name": "Nirmit Parikh",
+    "role": "Founder & CEO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [
+      {
+        "name": "Apple"
+      }
+    ],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "scaler--abhimanyu-saxena",
+    "startupId": "scaler",
+    "name": "Abhimanyu Saxena",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIIT Hyderabad"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "name": "Fab.com"
+      }
+    ],
+    "highlights": [
+      "Co-founded InterviewBit"
+    ],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://www.scaler.com/about/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "scaler--anshuman-singh",
+    "startupId": "scaler",
+    "name": "Anshuman Singh",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "IIIT Hyderabad"
+      }
+    ],
+    "pastCompanies": [
+      {
+        "name": "Facebook"
+      }
+    ],
+    "highlights": [
+      "Co-founded InterviewBit"
+    ],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://www.scaler.com/about/",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "unacademy--gaurav-munjal",
+    "startupId": "unacademy",
+    "name": "Gaurav Munjal",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site",
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://unacademy.com/about",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Unacademy",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "unacademy--roman-saini",
+    "startupId": "unacademy",
+    "name": "Roman Saini",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "AIIMS Delhi",
+        "degree": "MBBS"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [
+      "Cleared the civil services exam and served as an IAS officer"
+    ],
+    "interests": [],
+    "verifiedBy": [
+      "company-site",
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://unacademy.com/about",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Unacademy",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "unacademy--hemesh-singh",
+    "startupId": "unacademy",
+    "name": "Hemesh Singh",
+    "role": "Co-founder",
+    "location": "Bengaluru",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site",
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://unacademy.com/about",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Unacademy",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "classplus--mukul-rustagi",
+    "startupId": "classplus",
+    "name": "Mukul Rustagi",
+    "role": "Co-founder & CEO",
+    "location": "Delhi NCR",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "classplus--bhaswat-agarwal",
+    "startupId": "classplus",
+    "name": "Bhaswat Agarwal",
+    "role": "Co-founder",
+    "location": "Delhi NCR",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [],
+    "sources": []
+  },
+  {
+    "id": "pixxel--awais-ahmed",
+    "startupId": "pixxel",
+    "name": "Awais Ahmed",
+    "role": "Co-founder & CEO",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "BITS Pilani"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site",
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.pixxel.space/team",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Pixxel",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "pixxel--kshitij-khandelwal",
+    "startupId": "pixxel",
+    "name": "Kshitij Khandelwal",
+    "role": "Co-founder & CTO",
+    "location": "Bengaluru",
+    "education": [
+      {
+        "school": "BITS Pilani"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site",
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.pixxel.space/team",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Pixxel",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "skyroot-aerospace--pawan-kumar-chandana",
+    "startupId": "skyroot-aerospace",
+    "name": "Pawan Kumar Chandana",
+    "role": "Co-founder & CEO",
+    "location": "Hyderabad",
+    "education": [],
+    "pastCompanies": [
+      {
+        "name": "ISRO",
+        "role": "Scientist"
+      }
+    ],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site",
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.skyroot.in/about-skyroot",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Skyroot_Aerospace",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "skyroot-aerospace--naga-bharath-daka",
+    "startupId": "skyroot-aerospace",
+    "name": "Naga Bharath Daka",
+    "role": "Co-founder & COO",
+    "location": "Hyderabad",
+    "education": [],
+    "pastCompanies": [
+      {
+        "name": "ISRO",
+        "role": "Scientist"
+      }
+    ],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site",
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://www.skyroot.in/about-skyroot",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Skyroot_Aerospace",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "agnikul-cosmos--srinath-ravichandran",
+    "startupId": "agnikul-cosmos",
+    "name": "Srinath Ravichandran",
+    "role": "Co-founder & CEO",
+    "location": "Chennai",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [
+      "Co-founded Agnikul at IIT Madras's incubation cell"
+    ],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/AgniKul_Cosmos",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "agnikul-cosmos--moin-spm",
+    "startupId": "agnikul-cosmos",
+    "name": "Moin SPM",
+    "role": "Co-founder & COO",
+    "location": "Chennai",
+    "education": [],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "wikipedia"
+    ],
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/AgniKul_Cosmos",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "dehaat--shashank-kumar",
+    "startupId": "dehaat",
+    "name": "Shashank Kumar",
+    "role": "Co-founder & CEO",
+    "location": "Patna",
+    "education": [
+      {
+        "school": "IIT Delhi"
+      }
+    ],
+    "pastCompanies": [],
+    "highlights": [],
+    "interests": [],
+    "verifiedBy": [
+      "company-site"
+    ],
+    "sources": [
+      {
+        "url": "https://agrevolution.in/careers",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  }
+]

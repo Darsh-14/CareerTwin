@@ -1,0 +1,1903 @@
+[
+  {
+    "id": "sarvam-ai",
+    "name": "Sarvam AI",
+    "website": "https://www.sarvam.ai",
+    "domain": "sarvam.ai",
+    "city": "Bengaluru",
+    "sectors": [
+      "AI",
+      "LLMs",
+      "Indic languages"
+    ],
+    "stage": "Series A",
+    "founded": 2023,
+    "investors": [
+      "Lightspeed",
+      "Peak XV Partners",
+      "Khosla Ventures"
+    ],
+    "techStack": [
+      "Python",
+      "PyTorch"
+    ],
+    "oneLiner": "Builds full-stack generative AI for India: Indic-language LLMs, speech models and an enterprise platform.",
+    "whyIdWorkThere": "Frontier model work aimed at a billion Indian-language users. Rare in India.",
+    "careersUrl": "https://www.sarvam.ai/careers",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "smtp.google.com"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Sarvam_AI",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.sarvam.ai",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Sarvam_AI",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "krutrim",
+    "name": "Krutrim",
+    "website": "https://www.olakrutrim.com",
+    "domain": "olakrutrim.com",
+    "city": "Bengaluru",
+    "sectors": [
+      "AI",
+      "LLMs",
+      "Cloud"
+    ],
+    "stage": "Growth",
+    "founded": 2023,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Ola group's AI company building Indian LLMs, AI cloud infrastructure and chips.",
+    "whyIdWorkThere": "Full-stack AI, from silicon to apps, with Ola-scale distribution.",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "ms40626950.msv1.invalid"
+      ],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.olakrutrim.com",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "composio",
+    "name": "Composio",
+    "website": "https://composio.dev",
+    "domain": "composio.dev",
+    "city": "Bengaluru",
+    "sectors": [
+      "AI",
+      "AI agents",
+      "Dev tools"
+    ],
+    "stage": "Series A",
+    "founded": 2023,
+    "investors": [
+      "Lightspeed"
+    ],
+    "techStack": [
+      "Python",
+      "TypeScript"
+    ],
+    "oneLiner": "An integration platform that lets AI agents use hundreds of tools such as GitHub, Slack and Gmail.",
+    "whyIdWorkThere": "Sits at the centre of the AI-agent wave, with a developer-first, open-source product.",
+    "careersUrl": "https://jobs.ashbyhq.com/composio",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://composio.dev",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "gnani-ai",
+    "name": "Gnani.ai",
+    "website": "https://www.gnani.ai",
+    "domain": "gnani.ai",
+    "city": "Bengaluru",
+    "sectors": [
+      "AI",
+      "Voice AI",
+      "Enterprise"
+    ],
+    "stage": "Series B",
+    "founded": 2016,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Voice-first generative AI for customer service in Indian and global languages.",
+    "whyIdWorkThere": "Hard speech problems (multilingual, noisy, code-mixed) solved for real call centres.",
+    "careersUrl": "https://www.gnani.ai/careers",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "gnani-ai.mail.protection.outlook.com"
+      ],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.gnani.ai",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "uniphore",
+    "name": "Uniphore",
+    "website": "https://www.uniphore.com",
+    "domain": "uniphore.com",
+    "city": "Chennai",
+    "sectors": [
+      "AI",
+      "Conversational AI",
+      "Enterprise"
+    ],
+    "stage": "Growth",
+    "founded": 2008,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Enterprise conversational and agentic AI platform. Started at IIT Madras's incubator.",
+    "whyIdWorkThere": "An Indian deep-tech company that grew into a global enterprise AI vendor.",
+    "careersUrl": "https://www.uniphore.com/careers/",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "uniphore-com.mail.protection.outlook.com"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Uniphore",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.uniphore.com",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Uniphore",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "postman",
+    "name": "Postman",
+    "website": "https://www.postman.com",
+    "domain": "postman.com",
+    "city": "Bengaluru",
+    "sectors": [
+      "Dev tools",
+      "APIs",
+      "SaaS"
+    ],
+    "stage": "Growth",
+    "founded": 2014,
+    "investors": [
+      "Insight Partners",
+      "Nexus Venture Partners"
+    ],
+    "techStack": [
+      "JavaScript",
+      "Node.js",
+      "React",
+      "Electron"
+    ],
+    "oneLiner": "The API platform used by more than 30 million developers to design, test and document APIs.",
+    "whyIdWorkThere": "A global dev-tools leader built from India. Developers are the customers.",
+    "careersUrl": "https://www.postman.com/company/careers/",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Postman,_Inc.",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.postman.com",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Postman,_Inc.",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "browserstack",
+    "name": "BrowserStack",
+    "website": "https://www.browserstack.com",
+    "domain": "browserstack.com",
+    "city": "Mumbai",
+    "sectors": [
+      "Dev tools",
+      "Testing",
+      "SaaS"
+    ],
+    "stage": "Growth",
+    "founded": 2011,
+    "investors": [
+      "Accel",
+      "BOND",
+      "Insight Partners"
+    ],
+    "techStack": [],
+    "oneLiner": "Cloud testing platform for running web and mobile tests on thousands of real browsers and devices.",
+    "whyIdWorkThere": "Bootstrapped to profitability before raising. Deep infra plus a product developers love.",
+    "careersUrl": "https://www.browserstack.com/careers",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "smtp.google.com",
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/BrowserStack",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.browserstack.com",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/BrowserStack",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "hasura",
+    "name": "Hasura",
+    "website": "https://hasura.io",
+    "domain": "hasura.io",
+    "city": "Bengaluru",
+    "sectors": [
+      "Dev tools",
+      "Databases",
+      "GraphQL",
+      "Open source"
+    ],
+    "stage": "Series C",
+    "founded": 2017,
+    "investors": [
+      "Nexus Venture Partners",
+      "Greenoaks",
+      "Vertex Ventures"
+    ],
+    "techStack": [
+      "Haskell",
+      "Rust",
+      "GraphQL",
+      "TypeScript"
+    ],
+    "oneLiner": "Instant GraphQL and REST APIs on your data, through an open-source data-access engine.",
+    "whyIdWorkThere": "Serious compiler and database engineering in Haskell and Rust, built in the open.",
+    "careersUrl": "https://promptql.io/careers",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://hasura.io",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "atlan",
+    "name": "Atlan",
+    "website": "https://atlan.com",
+    "domain": "atlan.com",
+    "city": "Delhi NCR",
+    "sectors": [
+      "Data",
+      "SaaS",
+      "AI governance"
+    ],
+    "stage": "Series C",
+    "founded": 2019,
+    "investors": [
+      "Insight Partners",
+      "Meritech Capital",
+      "Salesforce Ventures"
+    ],
+    "techStack": [],
+    "oneLiner": "Active metadata platform: a collaborative workspace for data teams to find, trust and govern data.",
+    "whyIdWorkThere": "Known for remote-first culture and a strong engineering and design bar in modern data tooling.",
+    "careersUrl": "https://atlan.com/careers/",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://atlan.com",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "sprinto",
+    "name": "Sprinto",
+    "website": "https://sprinto.com",
+    "domain": "sprinto.com",
+    "city": "Bengaluru",
+    "sectors": [
+      "SaaS",
+      "Security",
+      "Compliance"
+    ],
+    "stage": "Series B",
+    "founded": 2020,
+    "investors": [
+      "Accel",
+      "Elevation Capital"
+    ],
+    "techStack": [],
+    "oneLiner": "Automates SOC 2, ISO 27001 and other security-compliance programs for cloud companies.",
+    "whyIdWorkThere": "B2B SaaS selling globally from India, run by second-time founders.",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "siteReachable": false,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://sprinto.com",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "spotdraft",
+    "name": "SpotDraft",
+    "website": "https://www.spotdraft.com",
+    "domain": "spotdraft.com",
+    "city": "Bengaluru",
+    "sectors": [
+      "Legal tech",
+      "AI",
+      "SaaS"
+    ],
+    "stage": "Series B",
+    "founded": 2017,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "AI-powered contract management for in-house legal teams.",
+    "whyIdWorkThere": "Applied LLMs to messy, high-stakes documents, sold to global companies.",
+    "careersUrl": "https://www.spotdraft.com/careers",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx3.googlemail.com",
+        "aspmx2.googlemail.com"
+      ],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.spotdraft.com",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "chargebee",
+    "name": "Chargebee",
+    "website": "https://www.chargebee.com",
+    "domain": "chargebee.com",
+    "city": "Chennai",
+    "sectors": [
+      "SaaS",
+      "Billing",
+      "Fintech"
+    ],
+    "stage": "Growth",
+    "founded": 2011,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Subscription billing and revenue-management platform for recurring-revenue businesses.",
+    "whyIdWorkThere": "One of Chennai's SaaS success stories, with a strong product culture.",
+    "careersUrl": "https://www.chargebee.com/company/careers/",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.chargebee.com",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "kissflow",
+    "name": "Kissflow",
+    "website": "https://kissflow.com",
+    "domain": "kissflow.com",
+    "city": "Chennai",
+    "sectors": [
+      "SaaS",
+      "Low-code",
+      "Workflow"
+    ],
+    "stage": "Bootstrapped",
+    "founded": 2012,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Low-code platform for building business workflows and apps.",
+    "whyIdWorkThere": "A bootstrapped, profitable SaaS company with a global customer base.",
+    "careersUrl": "https://careers.kissflow.com/",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "smtp.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com",
+        "inbound-smtp.us-east-1.amazonaws.com"
+      ],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://kissflow.com",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "darwinbox",
+    "name": "Darwinbox",
+    "website": "https://darwinbox.com",
+    "domain": "darwinbox.com",
+    "city": "Hyderabad",
+    "sectors": [
+      "HR tech",
+      "SaaS"
+    ],
+    "stage": "Growth",
+    "founded": 2015,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Cloud HR platform for large enterprises across Asia and beyond.",
+    "whyIdWorkThere": "A Hyderabad-built enterprise SaaS company competing with Workday and SAP.",
+    "careersUrl": "https://darwinbox.com/careers",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "darwinbox-com.mail.protection.outlook.com"
+      ],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://darwinbox.com",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "locus",
+    "name": "Locus",
+    "website": "https://locus.sh",
+    "domain": "locus.sh",
+    "city": "Bengaluru",
+    "sectors": [
+      "Logistics",
+      "SaaS",
+      "AI"
+    ],
+    "stage": "Series C",
+    "founded": 2015,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "AI-driven route optimisation and dispatch for last-mile logistics.",
+    "whyIdWorkThere": "Hard optimisation problems (vehicle routing) running in production for global enterprises.",
+    "careersUrl": "https://locus.sh/careers/",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://locus.sh",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "shiprocket",
+    "name": "Shiprocket",
+    "website": "https://www.shiprocket.in",
+    "domain": "shiprocket.in",
+    "city": "Delhi NCR",
+    "sectors": [
+      "Logistics",
+      "SaaS",
+      "E-commerce enablement"
+    ],
+    "stage": "Growth",
+    "founded": 2017,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Shipping, fulfilment and checkout platform for Indian D2C and SMB sellers.",
+    "whyIdWorkThere": "Infrastructure for India's long tail of online sellers.",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.shiprocket.in",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "razorpay",
+    "name": "Razorpay",
+    "website": "https://razorpay.com",
+    "domain": "razorpay.com",
+    "city": "Bengaluru",
+    "sectors": [
+      "Fintech",
+      "Payments",
+      "SaaS"
+    ],
+    "stage": "Growth",
+    "founded": 2014,
+    "investors": [
+      "Y Combinator",
+      "Peak XV Partners",
+      "Tiger Global",
+      "Ribbit Capital"
+    ],
+    "techStack": [
+      "Go",
+      "PHP",
+      "React"
+    ],
+    "oneLiner": "Full-stack payments and banking platform for Indian businesses.",
+    "whyIdWorkThere": "Payments infrastructure at national scale, with a famously strong engineering culture.",
+    "careersUrl": "https://razorpay.com/careers/",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://razorpay.com",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "juspay",
+    "name": "Juspay",
+    "website": "https://juspay.io",
+    "domain": "juspay.io",
+    "city": "Bengaluru",
+    "sectors": [
+      "Fintech",
+      "Payments",
+      "Open source"
+    ],
+    "stage": "Growth",
+    "founded": 2012,
+    "investors": [],
+    "techStack": [
+      "Haskell",
+      "PureScript",
+      "Rust"
+    ],
+    "oneLiner": "Payments orchestration and UPI infrastructure. Its open-source Hyperswitch is a payments switch.",
+    "whyIdWorkThere": "One of the few Indian companies running functional programming in production at scale.",
+    "careersUrl": "https://juspay.io/careers",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "smtp.google.com"
+      ],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://juspay.io",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "cashfree-payments",
+    "name": "Cashfree Payments",
+    "website": "https://www.cashfree.com",
+    "domain": "cashfree.com",
+    "city": "Bengaluru",
+    "sectors": [
+      "Fintech",
+      "Payments"
+    ],
+    "stage": "Series B",
+    "founded": 2015,
+    "investors": [
+      "Apis Partners",
+      "Stripe"
+    ],
+    "techStack": [],
+    "oneLiner": "Payments, payouts and API banking for Indian businesses.",
+    "whyIdWorkThere": "API-first payments with a lean, profitable culture.",
+    "careersUrl": "https://www.cashfree.com/careers/",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "smtp.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.cashfree.com",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "smallcase",
+    "name": "smallcase",
+    "website": "https://www.smallcase.com",
+    "domain": "smallcase.com",
+    "city": "Bengaluru",
+    "sectors": [
+      "Fintech",
+      "Investing",
+      "Wealth tech"
+    ],
+    "stage": "Series C",
+    "founded": 2015,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Platform and APIs for investing in curated portfolios of Indian stocks and ETFs.",
+    "whyIdWorkThere": "Wealth-tech infrastructure used across India's brokers and fintechs.",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.smallcase.com",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "zerodha",
+    "name": "Zerodha",
+    "website": "https://zerodha.com",
+    "domain": "zerodha.com",
+    "city": "Bengaluru",
+    "sectors": [
+      "Fintech",
+      "Investing",
+      "Open source"
+    ],
+    "stage": "Bootstrapped",
+    "founded": 2010,
+    "investors": [],
+    "techStack": [
+      "Go",
+      "Python",
+      "PostgreSQL"
+    ],
+    "oneLiner": "India's largest stockbroker by active clients. Bootstrapped and profitable.",
+    "whyIdWorkThere": "A tiny tech team at huge scale, with a strong open-source ethos (FOSS fund, listmonk).",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ],
+      "siteReachable": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zerodha",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://zerodha.com",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Zerodha",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "cred",
+    "name": "CRED",
+    "website": "https://cred.club",
+    "domain": "cred.club",
+    "city": "Bengaluru",
+    "sectors": [
+      "Fintech",
+      "Consumer"
+    ],
+    "stage": "Growth",
+    "founded": 2018,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Members-only app that rewards creditworthy Indians for paying credit card bills, plus payments and lending.",
+    "whyIdWorkThere": "Known for a very high design and product craft bar.",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "smtp.google.com"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cred_(company)",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://cred.club",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Cred_(company)",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "navi",
+    "name": "Navi",
+    "website": "https://navi.com",
+    "domain": "navi.com",
+    "city": "Bengaluru",
+    "sectors": [
+      "Fintech",
+      "Lending",
+      "Insurance"
+    ],
+    "stage": "Growth",
+    "founded": 2018,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Digital lending, insurance, UPI and mutual funds for India.",
+    "whyIdWorkThere": "Builds a full financial stack in-house, led by a founder who has done it before.",
+    "careersUrl": "https://navi.com/careers",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "mxb-00adad01.gslb.pphosted.com",
+        "mxa-00adad01.gslb.pphosted.com",
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "inbound-smtp.us-east-1.amazonaws.com",
+        "aspmx3.googlemail.com",
+        "aspmx2.googlemail.com"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Navi_Mumbai",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://navi.com",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Navi_Mumbai",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "zeta",
+    "name": "Zeta",
+    "website": "https://www.zeta.tech",
+    "domain": "zeta.tech",
+    "city": "Bengaluru",
+    "sectors": [
+      "Fintech",
+      "Banking infrastructure",
+      "SaaS"
+    ],
+    "stage": "Growth",
+    "founded": 2015,
+    "investors": [
+      "SoftBank Vision Fund",
+      "Mastercard"
+    ],
+    "techStack": [],
+    "oneLiner": "Cloud-native, API-first core banking and card-processing platform for banks.",
+    "whyIdWorkThere": "Modern core banking is deep systems work, and it is sold to global banks.",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "zeta-tech.mail.protection.outlook.com"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zeta_(company)",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.zeta.tech",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Zeta_(company)",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "jupiter",
+    "name": "Jupiter",
+    "website": "https://jupiter.money",
+    "domain": "jupiter.money",
+    "city": "Mumbai",
+    "sectors": [
+      "Fintech",
+      "Neobank",
+      "Consumer"
+    ],
+    "stage": "Series C",
+    "founded": 2019,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Mobile-first money app (a neobank) for salaried Indians.",
+    "whyIdWorkThere": "Consumer fintech product work led by an experienced payments founder.",
+    "careersUrl": "https://jupiter.money/careers/",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "jupitermoney.in.tmes-in.trendmicro.com"
+      ],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://jupiter.money",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "slice",
+    "name": "slice",
+    "website": "https://www.sliceit.com",
+    "domain": "sliceit.com",
+    "city": "Bengaluru",
+    "sectors": [
+      "Fintech",
+      "Banking",
+      "Consumer"
+    ],
+    "stage": "Growth",
+    "founded": 2016,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Consumer fintech that merged with North East Small Finance Bank to build a UPI-first bank.",
+    "whyIdWorkThere": "A young-user focus and the rare chance to build a bank from scratch.",
+    "careersUrl": "https://slice.bank.in/careers",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "sliceit-com.mail.protection.outlook.com"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Slice_(drink)",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.sliceit.com",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Slice_(drink)",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "indmoney",
+    "name": "INDmoney",
+    "website": "https://www.indmoney.com",
+    "domain": "indmoney.com",
+    "city": "Delhi NCR",
+    "sectors": [
+      "Fintech",
+      "Investing",
+      "Wealth tech"
+    ],
+    "stage": "Growth",
+    "founded": 2019,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Super-app for investing in Indian and US stocks, mutual funds and tracking net worth.",
+    "whyIdWorkThere": "A complex multi-asset product led by a serial founder.",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "siteReachable": false,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.indmoney.com",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "jar",
+    "name": "Jar",
+    "website": "https://www.myjar.app",
+    "domain": "myjar.app",
+    "city": "Bengaluru",
+    "sectors": [
+      "Fintech",
+      "Savings",
+      "Consumer"
+    ],
+    "stage": "Series B",
+    "founded": 2021,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Daily-savings app that helps Indians save small amounts automatically in digital gold.",
+    "whyIdWorkThere": "Fast-growing consumer fintech aimed at India's next hundred million savers.",
+    "careersUrl": "https://www.myjar.app/careers",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Jar_burial",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.myjar.app",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Jar_burial",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "khatabook",
+    "name": "Khatabook",
+    "website": "https://khatabook.com",
+    "domain": "khatabook.com",
+    "city": "Bengaluru",
+    "sectors": [
+      "Fintech",
+      "SMB",
+      "SaaS"
+    ],
+    "stage": "Series C",
+    "founded": 2018,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Digital ledger and business tools for India's small merchants.",
+    "whyIdWorkThere": "Software for tens of millions of small businesses, built mobile-first in vernacular languages.",
+    "careersUrl": "https://khatabook.com/hiring/",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "d366665a.ess.barracudanetworks.com",
+        "d366665b.ess.barracudanetworks.com"
+      ],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://khatabook.com",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "acko",
+    "name": "Acko",
+    "website": "https://www.acko.com",
+    "domain": "acko.com",
+    "city": "Bengaluru",
+    "sectors": [
+      "Insurtech",
+      "Fintech"
+    ],
+    "stage": "Growth",
+    "founded": 2016,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Digital-first general and health insurer.",
+    "whyIdWorkThere": "Rebuilding insurance from the stack up: pricing, claims and distribution.",
+    "careersUrl": "https://www.acko.com/careers/",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "ms49548554.msv1.invalid"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Acko_Insurance",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.acko.com",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Acko_Insurance",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "plum",
+    "name": "Plum",
+    "website": "https://www.plumhq.com",
+    "domain": "plumhq.com",
+    "city": "Bengaluru",
+    "sectors": [
+      "Insurtech",
+      "HR tech",
+      "Health"
+    ],
+    "stage": "Series B",
+    "founded": 2019,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Employee health insurance and benefits platform for Indian companies.",
+    "whyIdWorkThere": "Startup-friendly B2B insurtech with a clear mission: insure a hundred million Indians.",
+    "careersUrl": "https://www.plumhq.com/careers",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "smtp.google.com"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Plum_cake",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.plumhq.com",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Plum_cake",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "zepto",
+    "name": "Zepto",
+    "website": "https://www.zeptonow.com",
+    "domain": "zeptonow.com",
+    "city": "Mumbai",
+    "sectors": [
+      "Quick commerce",
+      "Consumer",
+      "Logistics"
+    ],
+    "stage": "Growth",
+    "founded": 2021,
+    "investors": [
+      "Y Combinator"
+    ],
+    "techStack": [],
+    "oneLiner": "10-minute grocery and essentials delivery across Indian cities.",
+    "whyIdWorkThere": "Extreme operating speed. Engineering for dark-store logistics in real time.",
+    "careersUrl": "https://www.zeptonow.com/careers",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "smtp.google.com"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Zepto_(company)",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.zeptonow.com",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Zepto_(company)",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "rapido",
+    "name": "Rapido",
+    "website": "https://www.rapido.bike",
+    "domain": "rapido.bike",
+    "city": "Bengaluru",
+    "sectors": [
+      "Mobility",
+      "Consumer",
+      "Marketplace"
+    ],
+    "stage": "Growth",
+    "founded": 2015,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Bike-taxi, auto and cab-hailing app with a zero-commission subscription model for drivers.",
+    "whyIdWorkThere": "A marketplace that grew against the giants, with real-time matching problems.",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "inbound-smtp.eu-west-1.amazonaws.com"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Rapido_(company)",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.rapido.bike",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Rapido_(company)",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "yulu",
+    "name": "Yulu",
+    "website": "https://www.yulu.bike",
+    "domain": "yulu.bike",
+    "city": "Bengaluru",
+    "sectors": [
+      "Mobility",
+      "EV",
+      "Climate"
+    ],
+    "stage": "Series B",
+    "founded": 2017,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Shared electric two-wheelers and battery swapping for urban commuters and delivery riders.",
+    "whyIdWorkThere": "Climate impact plus IoT, fleet and battery-network engineering.",
+    "careersUrl": "https://www.yulu.bike/careers",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Yulu_(transportation_company)",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.yulu.bike",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Yulu_(transportation_company)",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "cult-fit",
+    "name": "Cult.fit",
+    "website": "https://www.cult.fit",
+    "domain": "cult.fit",
+    "city": "Bengaluru",
+    "sectors": [
+      "Health",
+      "Fitness",
+      "Consumer"
+    ],
+    "stage": "Growth",
+    "founded": 2016,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Fitness and health platform: gyms, group classes, at-home workouts and wellness.",
+    "whyIdWorkThere": "Online meets offline at scale, led by the founder of Myntra.",
+    "careersUrl": "https://careers.cult.fit/cult/",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "smtp.google.com"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Cult.fit",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.cult.fit",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Cult.fit",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "ultrahuman",
+    "name": "Ultrahuman",
+    "website": "https://www.ultrahuman.com",
+    "domain": "ultrahuman.com",
+    "city": "Bengaluru",
+    "sectors": [
+      "Health tech",
+      "Wearables",
+      "Hardware"
+    ],
+    "stage": "Series B",
+    "founded": 2019,
+    "investors": [
+      "Blume Ventures",
+      "Nexus Venture Partners"
+    ],
+    "techStack": [],
+    "oneLiner": "Smart ring and metabolic-health wearables, built and manufactured in India.",
+    "whyIdWorkThere": "A rare Indian consumer-hardware company winning globally. Sensors, firmware and ML.",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "tpgzqpfbcofjvk3bogble33kxnbczfyvpnn5fuf7hcx3o6ufzqzq.mx-verification.google.com"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Ultrahuman",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.ultrahuman.com",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ultrahuman",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "licious",
+    "name": "Licious",
+    "website": "https://www.licious.in",
+    "domain": "licious.in",
+    "city": "Bengaluru",
+    "sectors": [
+      "D2C",
+      "Food",
+      "Consumer"
+    ],
+    "stage": "Growth",
+    "founded": 2015,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Direct-to-consumer brand for fresh meat and seafood with a vertically integrated cold chain.",
+    "whyIdWorkThere": "D2C with deep supply-chain tech.",
+    "careersUrl": "https://www.licious.in/careers",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com"
+      ],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.licious.in",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "pocket-fm",
+    "name": "Pocket FM",
+    "website": "https://www.pocketfm.com",
+    "domain": "pocketfm.com",
+    "city": "Bengaluru",
+    "sectors": [
+      "Audio",
+      "Consumer",
+      "Media",
+      "AI"
+    ],
+    "stage": "Series D",
+    "founded": 2018,
+    "investors": [
+      "Lightspeed"
+    ],
+    "techStack": [],
+    "oneLiner": "Audio-series platform with serialised stories, monetised globally.",
+    "whyIdWorkThere": "A consumer content product scaling to the US from India, increasingly using generative AI.",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.pocketfm.com",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "sharechat",
+    "name": "ShareChat",
+    "website": "https://sharechat.com",
+    "domain": "sharechat.com",
+    "city": "Bengaluru",
+    "sectors": [
+      "Social",
+      "Consumer",
+      "Vernacular"
+    ],
+    "stage": "Growth",
+    "founded": 2015,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Indian-language social media (ShareChat) and short video (Moj).",
+    "whyIdWorkThere": "Recommendation systems and infrastructure for hundreds of millions of Indian-language users.",
+    "careersUrl": "https://sharechat.com/careers",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/ShareChat",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://sharechat.com",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/ShareChat",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "udaan",
+    "name": "Udaan",
+    "website": "https://udaan.com",
+    "domain": "udaan.com",
+    "city": "Bengaluru",
+    "sectors": [
+      "B2B commerce",
+      "Marketplace",
+      "Logistics"
+    ],
+    "stage": "Growth",
+    "founded": 2016,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "B2B e-commerce platform connecting small retailers with brands, manufacturers and wholesalers.",
+    "whyIdWorkThere": "Ex-Flipkart founding team taking on India's fragmented trade.",
+    "careersUrl": "https://udaan.com/jobs",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "udaan-com.mail.protection.outlook.com"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Udaan_(2010_film)",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://udaan.com",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Udaan_(2010_film)",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "apna",
+    "name": "Apna",
+    "website": "https://apna.co",
+    "domain": "apna.co",
+    "city": "Bengaluru",
+    "sectors": [
+      "HR tech",
+      "Hiring",
+      "Marketplace"
+    ],
+    "stage": "Series C",
+    "founded": 2019,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Jobs and professional-networking platform for India's blue- and grey-collar workforce.",
+    "whyIdWorkThere": "Hiring and career tech at massive scale.",
+    "careersUrl": "https://careers.apna.co/",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "smtp.google.com",
+        "aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com",
+        "ms81285017.msv1.invalid"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Apna_Dal_(Soneylal)",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://apna.co",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Apna_Dal_(Soneylal)",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "scaler",
+    "name": "Scaler",
+    "website": "https://www.scaler.com",
+    "domain": "scaler.com",
+    "city": "Bengaluru",
+    "sectors": [
+      "Edtech",
+      "Upskilling",
+      "Careers"
+    ],
+    "stage": "Series B",
+    "founded": 2019,
+    "investors": [
+      "Peak XV Partners",
+      "Tiger Global"
+    ],
+    "techStack": [],
+    "oneLiner": "Career-focused tech upskilling programs, from the team behind InterviewBit.",
+    "whyIdWorkThere": "An outcomes-driven edtech company run by engineers, at the heart of the careers space.",
+    "careersUrl": "https://www.scaler.com/careers",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.scaler.com",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "unacademy",
+    "name": "Unacademy",
+    "website": "https://unacademy.com",
+    "domain": "unacademy.com",
+    "city": "Bengaluru",
+    "sectors": [
+      "Edtech",
+      "Consumer"
+    ],
+    "stage": "Growth",
+    "founded": 2015,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Online learning platform for competitive exam preparation.",
+    "whyIdWorkThere": "Live-learning infrastructure for millions of learners.",
+    "careersUrl": "https://unacademy.com/careers",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "aspmx2.googlemail.com",
+        "aspmx3.googlemail.com"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Unacademy",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://unacademy.com",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Unacademy",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "classplus",
+    "name": "Classplus",
+    "website": "https://classplusapp.com",
+    "domain": "classplusapp.com",
+    "city": "Delhi NCR",
+    "sectors": [
+      "Edtech",
+      "SaaS",
+      "Creator economy"
+    ],
+    "stage": "Series D",
+    "founded": 2018,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Lets coaching institutes and educators launch their own branded learning apps.",
+    "whyIdWorkThere": "SaaS for India's education creators. A B2B2C model.",
+    "careersUrl": "https://classplusapp.com/careers",
+    "check": {
+      "dnsOk": true,
+      "mx": [],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://classplusapp.com",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "pixxel",
+    "name": "Pixxel",
+    "website": "https://www.pixxel.space",
+    "domain": "pixxel.space",
+    "city": "Bengaluru",
+    "sectors": [
+      "Space tech",
+      "Earth observation",
+      "Climate"
+    ],
+    "stage": "Series B",
+    "founded": 2019,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Hyperspectral satellite constellation and analytics platform for monitoring the planet.",
+    "whyIdWorkThere": "Satellites plus ML on hyperspectral data. Founded by students who started out as BITS Hyperloop team members.",
+    "careersUrl": "https://www.pixxel.space/careers",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "smtp.google.com"
+      ],
+      "siteReachable": false,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Pixxel",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://www.pixxel.space",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Pixxel",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "skyroot-aerospace",
+    "name": "Skyroot Aerospace",
+    "website": "https://skyroot.in",
+    "domain": "skyroot.in",
+    "city": "Hyderabad",
+    "sectors": [
+      "Space tech",
+      "Launch vehicles",
+      "Deep tech"
+    ],
+    "stage": "Series C",
+    "founded": 2018,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Building the Vikram series of small-satellite launch vehicles. Flew India's first private rocket.",
+    "whyIdWorkThere": "Rocket science, literally. A historic first for Indian private space.",
+    "careersUrl": "https://www.skyroot.in/careers",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "skyroot-in-1.fortimailcloud.com",
+        "skyroot-in-2.fortimailcloud.com",
+        "skyroot-in.mail.protection.outlook.com"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/Skyroot_Aerospace",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://skyroot.in",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Skyroot_Aerospace",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "agnikul-cosmos",
+    "name": "Agnikul Cosmos",
+    "website": "https://agnikul.in",
+    "domain": "agnikul.in",
+    "city": "Chennai",
+    "sectors": [
+      "Space tech",
+      "Launch vehicles",
+      "Deep tech"
+    ],
+    "stage": "Series B",
+    "founded": 2017,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Customisable small-satellite launch vehicles with 3D-printed rocket engines.",
+    "whyIdWorkThere": "Pioneering single-piece 3D-printed engines. Incubated at IIT Madras.",
+    "careersUrl": "https://agnikul.in/careers/",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "siteReachable": true,
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/AgniKul_Cosmos",
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://agnikul.in",
+        "accessedOn": "2026-12-07"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/AgniKul_Cosmos",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "dehaat",
+    "name": "DeHaat",
+    "website": "https://agrevolution.in",
+    "domain": "agrevolution.in",
+    "city": "Patna",
+    "sectors": [
+      "Agritech",
+      "Marketplace",
+      "Supply chain"
+    ],
+    "stage": "Growth",
+    "founded": 2012,
+    "investors": [],
+    "techStack": [],
+    "oneLiner": "Full-stack agri platform serving millions of farmers: inputs, advisory and market linkage.",
+    "whyIdWorkThere": "Tech for rural India, a market most startups ignore.",
+    "careersUrl": "https://agrevolution.in/careers",
+    "check": {
+      "dnsOk": true,
+      "mx": [
+        "aspmx.l.google.com",
+        "alt1.aspmx.l.google.com",
+        "alt2.aspmx.l.google.com",
+        "alt3.aspmx.l.google.com",
+        "alt4.aspmx.l.google.com"
+      ],
+      "siteReachable": true,
+      "checkedOn": "2026-12-07"
+    },
+    "sources": [
+      {
+        "url": "https://agrevolution.in",
+        "accessedOn": "2026-12-07"
+      }
+    ]
+  }
+]

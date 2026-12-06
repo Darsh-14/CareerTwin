@@ -1,0 +1,78 @@
+{
+  "generatedOn": "2026-12-07",
+  "startups": 48,
+  "founders": 94,
+  "dnsOk": 48,
+  "withMx": 47,
+  "siteReachable": 44,
+  "withCareersPage": 37,
+  "withWikipedia": 24,
+  "foundersVerified": 65,
+  "foundersVerifiedBySite": 43,
+  "foundersVerifiedByWikipedia": 39,
+  "foundersVerifiedByBoth": 17,
+  "unverifiedFounders": [
+    "Soham Ganatra (composio)",
+    "Karan Vaidya (composio)",
+    "Tanmai Gopal (hasura)",
+    "Rajoshi Ghosh (hasura)",
+    "Prukalpa Sankar (atlan)",
+    "Girish Redekar (sprinto)",
+    "Raghuram Kulkarni (sprinto)",
+    "Thiyagarajan T (chargebee)",
+    "Jayant Paleti (darwinbox)",
+    "Chaitanya Peddi (darwinbox)",
+    "Rohit Chennamaneni (darwinbox)",
+    "Harshil Mathur (razorpay)",
+    "Shashank Kumar (razorpay)",
+    "Vimal Kumar (juspay)",
+    "Sheetal Lalwani (juspay)",
+    "Vasanth Kamath (smallcase)",
+    "Anugrah Shrivastava (smallcase)",
+    "Rohan Gupta (smallcase)",
+    "Ashish Kashyap (indmoney)",
+    "Ravish Naresh (khatabook)",
+    "Rishikesh SR (rapido)",
+    "Abhay Hanjura (licious)",
+    "Vivek Gupta (licious)",
+    "Rohan Nayak (pocket-fm)",
+    "Prateek Dixit (pocket-fm)",
+    "Nishanth KS (pocket-fm)",
+    "Nirmit Parikh (apna)",
+    "Mukul Rustagi (classplus)",
+    "Bhaswat Agarwal (classplus)"
+  ],
+  "problems": [
+    {
+      "id": "sprinto",
+      "dnsOk": true,
+      "mx": 5,
+      "siteReachable": false
+    },
+    {
+      "id": "zerodha",
+      "dnsOk": true,
+      "mx": 5,
+      "siteReachable": false
+    },
+    {
+      "id": "indmoney",
+      "dnsOk": true,
+      "mx": 5,
+      "siteReachable": false
+    },
+    {
+      "id": "classplus",
+      "dnsOk": true,
+      "mx": 0,
+      "siteReachable": true
+    },
+    {
+      "id": "pixxel",
+      "dnsOk": true,
+      "mx": 1,
+      "siteReachable": false
+    }
+  ],
+  "robotsSkipped": []
+}

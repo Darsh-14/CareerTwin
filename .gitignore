@@ -44,3 +44,6 @@ next-env.d.ts
 
 # assignment brief (not part of the source)
 *.pdf
+
+# script caches
+/.cache
