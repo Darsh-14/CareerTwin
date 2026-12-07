@@ -5,7 +5,7 @@ Cold emails to Indian startup founders, built on what you actually share with th
 You upload your CV and answer a few questions. CareerTwin pulls out your schools, companies, skills and interests. It ranks 93 founders of 48 Indian startups by what you have in common and how well each startup fits you, and shows the reason for every rank. It then drafts a short email for each founder from those shared facts. You edit the draft and send a **test copy to yourself**. A small pipeline tracks replies and follow-ups.
 
 - **Live demo:** _add the Vercel URL here_
-- **Methodology doc:** _add the Google Doc link here_
+- **Methodology doc:** https://docs.google.com/document/d/10dL9nZ47lg2UeBR7W839R1Td-Sv2Yge2D1dYGWSlno8/edit?usp=sharing
 - **Data and email method:** see `/data` in the app, which shows every check, status and cost behind the numbers below.
 
 No API keys, no paid services, no LLM calls. Everything runs on rules and open-source libraries, mostly in your browser.
@@ -17,13 +17,13 @@ No API keys, no paid services, no LLM calls. Everything runs on rules and open-s
 Requires Node.js 22.13 or later (pdf.js 6 needs it).
 
 ```bash
-git clone <this repo>
+git clone https://github.com/Darsh-14/CareerTwin.git
 cd CareerTwin
 npm install        # also copies the pdf.js worker into public/
 npm run dev        # http://localhost:3000
 ```
 
-Then open **Try it out**. Use **Try with a sample profile** if you don't want to upload a CV. The sample is a fictional student.
+Then click **Upload your CV**, or **Try a sample profile** if you don't want to upload one. The sample is a fictional student.
 
 Production build:
 
@@ -52,7 +52,7 @@ To try the server-side **Send test to me** button, copy `.env.example` to `.env.
 The brief asks that no real founder be emailed. This is enforced in three places:
 
 1. **Server:** [src/app/api/send/route.ts](src/app/api/send/route.ts) ignores the recipient the client sends and always sends to `SELF_EMAIL`. It is rate-limited to 10 per minute. `npm test` includes a fake SMTP server test that proves this.
-2. **UI:** the To line reads "Test mode → your email". Gmail compose and follow-ups are addressed to your own email.
+2. **UI:** a banner above every draft says where it goes, and the To line shows your own address. Gmail compose and follow-ups are addressed to your own email.
 3. **Data:** the repo never stores a founder's full address, only the pattern (`first@`), a masked form (`v••••@sarvam.ai`) and the evidence. So the public repo is not a founder mailing list.
 
 ---
