@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowRight, Bell, CalendarCheck, FlaskConical, KanbanSquare, MessageSquarePlus, Reply, Archive } from "lucide-react";
+import { ArrowRight, Bell, CalendarCheck, KanbanSquare, MessageSquarePlus, Reply, Archive } from "lucide-react";
 import { Avatar } from "@/components/Avatar";
 import { Button, Card, useHydrated } from "@/components/ui";
 import { founderById, startupOf } from "@/lib/data";
@@ -27,6 +27,10 @@ const NEXT: Partial<Record<OutreachStage, { to: OutreachStage; label: string; ic
   meeting: { to: "closed", label: "Close", icon: Archive, cls: "text-zinc-700 hover:bg-zinc-100" },
 };
 const DAY = 24 * 60 * 60 * 1000;
+/** Local midnight of a timestamp: due dates and "days ago" go by calendar day, not by the hour of sending. */
+const startOfDay = (t: number) => new Date(t).setHours(0, 0, 0, 0);
+/** A follow-up shown as "on 14 Dec" is due from the start of 14 Dec, not from the hour the first email went out. */
+const isFollowUpDue = (o: Outreach, now: number) => o.stage === "sent" && Boolean(o.followUpDue) && startOfDay(new Date(o.followUpDue!).getTime()) <= now;
 
 const fmt = (iso?: string) => (iso ? new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "short" }) : "");
 
@@ -68,7 +72,7 @@ function Board() {
   const contacted = items.filter((o) => o.stage !== "drafted").length;
   const replies = items.filter((o) => o.stage === "replied" || o.stage === "meeting").length;
   const meetings = items.filter((o) => o.stage === "meeting").length;
-  const due = items.filter((o) => o.stage === "sent" && o.followUpDue && new Date(o.followUpDue).getTime() <= now).length;
+  const due = items.filter((o) => isFollowUpDue(o, now)).length;
 
   return (
     <div className="space-y-4">
@@ -120,8 +124,9 @@ function PipelineCard({ o, now }: { o: Outreach; now: number }) {
     setNoting(false);
   };
   const next = NEXT[o.stage];
-  const days = o.sentAt ? Math.floor((now - new Date(o.sentAt).getTime()) / DAY) : null;
-  const isDue = o.stage === "sent" && o.followUpDue && new Date(o.followUpDue).getTime() <= now;
+  // Calendar days (round absorbs DST shifts), so "today" always matches the date shown next to it.
+  const days = o.sentAt ? Math.max(0, Math.round((startOfDay(now) - startOfDay(new Date(o.sentAt).getTime())) / DAY)) : null;
+  const isDue = isFollowUpDue(o, now);
   const idx = COLUMNS.findIndex((c) => c.stage === o.stage);
 
   return (
@@ -150,7 +155,7 @@ function PipelineCard({ o, now }: { o: Outreach; now: number }) {
         )}
         {o.stage === "drafted" && o.testSentAt && (
           <p className="flex items-center gap-1 text-amber-800">
-            <FlaskConical className="h-3 w-3" /> Test sent to you {fmt(o.testSentAt)}
+            Test sent to you {fmt(o.testSentAt)}
           </p>
         )}
         {o.stage === "sent" && o.followUpDue && (
@@ -204,7 +209,7 @@ function PipelineCard({ o, now }: { o: Outreach; now: number }) {
             value={note}
             onChange={(e) => setNote(e.target.value)}
             onKeyDown={(e) => {
-              if (e.key === "Enter") saveNote();
+              if (e.key === "Enter" && !e.nativeEvent.isComposing) saveNote();
               if (e.key === "Escape") setNoting(false);
             }}
             placeholder="Add a note…"

@@ -24,7 +24,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import type { Founder, FounderEmail, Startup } from "../src/lib/types";
 import { PATTERN_PRIOR, PATTERNS, ROLE_LOCALS, buildAddress, inferPattern, localPart, mask, type EmailPattern } from "../src/lib/email";
-import { TODAY, dns, get, robotsAllows, sleep } from "./lib/web";
+import { TODAY, dns, fetchRobots, get, robotsAllows, sleep } from "./lib/web";
 
 const DATA = path.join(__dirname, "..", "data");
 const startups: Startup[] = JSON.parse(readFileSync(path.join(DATA, "startups.json"), "utf8"));
@@ -55,7 +55,7 @@ async function mxFor(domain: string) {
 /** Collect published email addresses from a company's own pages, respecting robots.txt. */
 async function publishedEmails(website: string) {
   const origin = new URL(website).origin;
-  const robots = (await get(origin + "/robots.txt"))?.text ?? "";
+  const robots = await fetchRobots(origin);
   const found = new Map<string, string>(); // address → page url
   const context = new Map<string, string>(); // address → nearby visible text (to find the person's name)
   let pagesFetched = 0;
@@ -159,14 +159,16 @@ async function processStartup(s: Startup, canProbe: boolean): Promise<{ emails: 
     const rcpts = [`zz-${Math.random().toString(36).slice(2, 10)}-nope@${domain}`];
     for (const f of team) for (const p of PATTERNS) { const a = buildAddress(f.name, p, domain); if (a) rcpts.push(a); }
     const codes = await smtpProbe(mx[0], rcpts);
-    if (codes.size) {
-      catchAll = (codes.get(rcpts[0]) ?? 0) === 250;
-      for (const [k, v] of codes) probe.set(k, v);
-    }
+    // Catch-all only if the random address got a definite answer: 250 = yes, 5xx = no; 4xx/none = inconclusive.
+    const random = codes.get(rcpts[0]);
+    if (random === 250) catchAll = true;
+    else if (random !== undefined && random >= 500) catchAll = false;
+    for (const [k, v] of codes) probe.set(k, v);
   }
 
   const emails = team.map((f): FounderEmail => {
     const evidence: string[] = [`MX: ${mx[0]} (${prov})`];
+    let smtpRejected = false;
     const ranked = [...PATTERNS]
       .filter((p) => localPart(f.name, p))
       .sort((a, b) => (b === companyPattern ? 1 : 0) - (a === companyPattern ? 1 : 0) || PATTERN_PRIOR[b] - PATTERN_PRIOR[a]);
@@ -186,21 +188,24 @@ async function processStartup(s: Startup, canProbe: boolean): Promise<{ emails: 
         evidence.push("SMTP RCPT accepted; a random address was rejected, so the domain is not catch-all");
         return { founderId: f.id, domain, provider: prov, pattern: ok, masked: mask(buildAddress(f.name, ok, domain)!), status: "verified", confidence: 90, smtp: "accepted", evidence, alternatives: ranked.filter((p) => p !== ok).slice(0, 3), checkedOn: TODAY };
       }
-      evidence.push("SMTP rejected every candidate pattern");
+      if (ranked.every((p) => (probe.get(buildAddress(f.name, p, domain)!) ?? 0) >= 500)) {
+        smtpRejected = true;
+        evidence.push("SMTP rejected every candidate pattern");
+      }
     }
 
     const best = ranked[0];
     const addr = buildAddress(f.name, best, domain)!;
     if (companyPattern && best === companyPattern) {
       evidence.push(`Company pattern "${companyPattern}" seen in ${companyPatterns.length} published address(es) on ${domain}`);
-      return { founderId: f.id, domain, provider: prov, pattern: best, masked: mask(addr), status: catchAll ? "catch-all" : "likely", confidence: catchAll ? 50 : companyPatterns.filter((p) => p === companyPattern).length >= 2 ? 70 : 55, smtp: catchAll === null ? "not-run" : catchAll ? "catch-all" : "rejected", evidence, alternatives: ranked.slice(1, 4), checkedOn: TODAY };
+      return { founderId: f.id, domain, provider: prov, pattern: best, masked: mask(addr), status: catchAll ? "catch-all" : "likely", confidence: catchAll ? 45 : companyPatterns.filter((p) => p === companyPattern).length >= 2 ? 70 : 55, smtp: catchAll ? "catch-all" : smtpRejected ? "rejected" : "not-run", evidence, alternatives: ranked.slice(1, 4), checkedOn: TODAY };
     }
     if (catchAll) {
       evidence.push("Domain accepts any address (catch-all), so SMTP can't confirm it; most common founder pattern used");
       return { founderId: f.id, domain, provider: prov, pattern: best, masked: mask(addr), status: "catch-all", confidence: 45, smtp: "catch-all", evidence, alternatives: ranked.slice(1, 4), checkedOn: TODAY };
     }
     evidence.push(canProbe ? "No public evidence and SMTP was inconclusive" : "No public evidence. SMTP probe not run (outbound port 25 blocked on this network)");
-    return { founderId: f.id, domain, provider: prov, pattern: best, masked: mask(addr), status: "guess", confidence: 30, smtp: "not-run", evidence, alternatives: ranked.slice(1, 4), checkedOn: TODAY };
+    return { founderId: f.id, domain, provider: prov, pattern: best, masked: mask(addr), status: "guess", confidence: 30, smtp: smtpRejected ? "rejected" : "not-run", evidence, alternatives: ranked.slice(1, 4), checkedOn: TODAY };
   });
 
   // Shape of each person-style local part (e.g. "rahul.s" → "word.word"), for the report; no addresses.

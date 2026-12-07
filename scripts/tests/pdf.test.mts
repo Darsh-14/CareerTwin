@@ -3,6 +3,10 @@ import { readFileSync } from "node:fs";
 import * as pdfjs from "pdfjs-dist/legacy/build/pdf.mjs";
 import { extractFacts } from "../../src/lib/extract";
 const file = process.argv[2];
+if (!file) {
+  console.error("Usage: npx tsx scripts/tests/pdf.test.mts <path-to-cv.pdf>");
+  process.exit(1);
+}
 const doc = await pdfjs.getDocument({ data: new Uint8Array(readFileSync(file)) }).promise;
 const page = await doc.getPage(1);
 const content = await page.getTextContent();

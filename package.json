@@ -2,6 +2,9 @@
   "name": "careertwin",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "node scripts/copy-pdf-worker.mjs && next build",
@@ -9,7 +12,7 @@
     "lint": "eslint",
     "db:build": "tsx scripts/build-db.ts",
     "postinstall": "node scripts/copy-pdf-worker.mjs",
-    "test": "tsx scripts/tests/extract.test.mts && tsx scripts/tests/match.test.mts && tsx scripts/tests/compose.test.mts && tsx scripts/tests/send.test.mts",
+    "test": "tsx scripts/tests/extract.test.mts && tsx scripts/tests/match.test.mts && tsx scripts/tests/compose.test.mts && tsx scripts/tests/describe.test.mts && tsx scripts/tests/send.test.mts",
     "emails:verify": "tsx scripts/verify-emails.ts --smtp"
   },
   "dependencies": {

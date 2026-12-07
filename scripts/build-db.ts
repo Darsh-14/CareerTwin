@@ -16,20 +16,19 @@ import path from "node:path";
 import { SEED, type SeedStartup } from "../data/seed";
 import type { Founder, Startup } from "../src/lib/types";
 
-import { TODAY, dns, get, htmlToText, letters, robotsAllows, sleep, slug } from "./lib/web";
+import { TODAY, dns, fetchRobots, get, htmlToText, letters, robotsAllows, sleep, slug } from "./lib/web";
 
 const OUT = path.join(__dirname, "..", "data");
 const PAGES = ["/", "/about", "/about-us", "/company", "/team", "/our-team", "/leadership", "/careers", "/jobs"];
 
 async function checkSite(s: SeedStartup) {
   const origin = new URL(s.website).origin;
-  const robotsRes = await get(origin + "/robots.txt");
-  const robots = robotsRes?.ok ? robotsRes.text : "";
+  const robots = await fetchRobots(origin);
   const pages: { url: string; text: string }[] = [];
   let careersUrl: string | undefined;
   let reachable = false;
   const skippedByRobots: string[] = [];
-  const homeUrl = (await get(origin + "/"))?.url;
+  let homeUrl: string | undefined; // set from the "/" fetch below (PAGES[0]), only if robots.txt allows it
 
   for (const p of PAGES) {
     if (!robotsAllows(robots, p)) {
@@ -39,7 +38,10 @@ async function checkSite(s: SeedStartup) {
     const r = await get(origin + p);
     await sleep(250); // be polite
     if (!r?.ok) continue;
-    if (p === "/") reachable = true;
+    if (p === "/") {
+      reachable = true;
+      homeUrl = r.url;
+    }
     // Ignore pages that just redirect back to the homepage.
     if (p !== "/" && homeUrl && r.url.replace(/\/$/, "") === homeUrl.replace(/\/$/, "")) continue;
     pages.push({ url: r.url, text: letters(htmlToText(r.text)) });
@@ -221,6 +223,11 @@ async function main() {
   const results = await pool(SEED, 6, processStartup);
   const startups = results.map((r) => r.startup);
   const founders = results.flatMap((r) => r.founders);
+  // ids are slugs of names: two seed entries that slug the same would silently collide in the app's lookups.
+  for (const ids of [startups.map((s) => s.id), founders.map((f) => f.id)]) {
+    const dup = ids.find((id, i) => ids.indexOf(id) !== i);
+    if (dup) throw new Error(`Duplicate id "${dup}" in data/seed.ts`);
+  }
 
   saveWikiCache();
   writeFileSync(path.join(OUT, "startups.json"), JSON.stringify(startups, null, 2));

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CheckCircle2, Globe, Mail, Search, Server, ShieldCheck, XCircle } from "lucide-react";
+import { CheckCircle2, XCircle } from "lucide-react";
 import { PageHeader } from "@/components/PageHeader";
 import { STATUS_META } from "@/components/EmailStatus";
 import { emails, founders, startups } from "@/lib/data";
@@ -9,11 +9,11 @@ import emailReport from "../../../../data/email-report.json";
 import type { EmailStatus } from "@/lib/types";
 
 const STEPS = [
-  { icon: Globe, title: "Mail domain + provider", body: "MX records via public DNS. No MX means the domain can't receive mail. The provider (Google Workspace, Microsoft 365, …) predicts how verifiable addresses are.", cost: "Free" },
-  { icon: Search, title: "Public evidence", body: "Fetch the company's own contact, about, team, press and privacy/terms pages, as robots.txt allows. A founder's published address counts as verified. Other staff addresses (Indian privacy pages often name a grievance officer) reveal the company's pattern, matched against the name printed next to them.", cost: "Free" },
-  { icon: Mail, title: "Pattern candidates", body: "first@, first.last@, firstlast@, f.last@, flast@ … ranked by the company's known pattern, then by how common each is among startup founders.", cost: "Free" },
-  { icon: Server, title: "SMTP RCPT probe", body: "EHLO → MAIL FROM:<> → RCPT TO → QUIT. Nothing is sent. A random address goes first to detect catch-all domains. Needs outbound port 25, which is blocked on home ISPs and most clouds, so it runs from a small VPS.", cost: "≈ $4–6 / month VPS" },
-  { icon: ShieldCheck, title: "Confidence + send safely", body: "Published 95 · SMTP-accepted 90 · company pattern 70 (2+ examples) or 55 (one) · catch-all 45 · guess 30. Before a real campaign: verify the guesses, send in small batches from a warmed-up inbox, and pause if bounces exceed 2%.", cost: "—" },
+  { title: "Mail domain + provider", body: "MX records via public DNS. No MX means the domain can't receive mail. The provider (Google Workspace, Microsoft 365, …) predicts how verifiable addresses are.", cost: "Free" },
+  { title: "Public evidence", body: "Fetch the company's own contact, about, team, press and privacy/terms pages, as robots.txt allows. A founder's published address counts as verified. Other staff addresses (Indian privacy pages often name a grievance officer) reveal the company's pattern, matched against the name printed next to them.", cost: "Free" },
+  { title: "Pattern candidates", body: "first@, first.last@, firstlast@, f.last@, flast@ … ranked by the company's known pattern, then by how common each is among startup founders.", cost: "Free" },
+  { title: "SMTP RCPT probe", body: "EHLO → MAIL FROM:<> → RCPT TO → QUIT. Nothing is sent. A random address goes first to detect catch-all domains. Needs outbound port 25, which is blocked on home ISPs and most clouds, so it runs from a small VPS.", cost: "≈ $4–6 / month VPS" },
+  { title: "Confidence + send safely", body: "Published 95 · SMTP-accepted 90 · company pattern 70 (2+ examples) or 55 (one) · catch-all 45 · guess 30. Before a real campaign: verify the guesses, send in small batches from a warmed-up inbox, and pause if bounces exceed 2%.", cost: "—" },
 ];
 
 const ORDER: EmailStatus[] = ["verified", "likely", "catch-all", "guess", "invalid"];
@@ -72,12 +72,9 @@ export default function Page() {
       <section className="space-y-4">
         <h2 className="text-lg font-semibold">2 · Finding and checking founder emails</h2>
         <ol className="grid gap-3 sm:grid-cols-2 xl:grid-cols-5">
-          {STEPS.map(({ icon: Icon, title, body, cost }, i) => (
+          {STEPS.map(({ title, body, cost }, i) => (
             <li key={title} className="relative rounded-xl border border-zinc-200/80 bg-white p-4 shadow-[0_1px_2px_rgb(0_0_0/0.04)]">
               <div className="mb-2 flex items-center gap-2">
-                <span className="grid h-7 w-7 place-items-center rounded-lg bg-brand-50 text-brand-600">
-                  <Icon className="h-4 w-4" />
-                </span>
                 <span className="font-mono text-[11px] font-semibold text-zinc-500">STEP {i + 1}</span>
               </div>
               <p className="text-sm font-semibold">{title}</p>

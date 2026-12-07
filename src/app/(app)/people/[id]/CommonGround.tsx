@@ -46,10 +46,8 @@ export function CommonGround({ founderId }: { founderId: string }) {
       {!profile || !match ? (
         <div className="space-y-3 text-sm text-zinc-600">
           <p>Add your background to see what you share with {f.name.split(" ")[0]}.</p>
-          <Link href="/onboard">
-            <Button size="sm">
-              Add background <ArrowRight className="h-4 w-4" />
-            </Button>
+          <Link href="/onboard" className="inline-flex items-center gap-2 rounded-lg bg-brand-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-brand-700">
+            Add background <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
       ) : (

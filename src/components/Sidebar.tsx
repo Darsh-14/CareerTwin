@@ -3,7 +3,7 @@
 import { Suspense } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { UserRound, Users, Mail, KanbanSquare, Database, RotateCcw, FlaskConical } from "lucide-react";
+import { UserRound, Users, Mail, KanbanSquare, Database, RotateCcw } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { useApp } from "@/lib/store";
 import { useHydrated } from "@/components/ui";
@@ -63,7 +63,7 @@ function SidebarView({ pathname }: { pathname: string }) {
         <div className="mt-auto space-y-3 px-1">
           <div className="rounded-lg border border-amber-200/80 bg-amber-50/70 p-3">
             <p className="flex items-center gap-1.5 text-xs font-semibold text-amber-900">
-              <FlaskConical className="h-3.5 w-3.5" /> Test mode
+              Test mode
             </p>
             <p className="mt-1 text-xs leading-relaxed text-amber-900/80">Emails only go to your own address. No founder is ever emailed.</p>
           </div>

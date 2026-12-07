@@ -24,7 +24,12 @@ export interface Composed {
 
 const first = (name: string) => name.trim().split(/\s+/)[0] ?? name;
 const lowerFirst = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
-const article = (w: string) => (/^[AEIOU]/i.test(w) ? "an" : "a");
+// Acronyms ("SDE", "ML/AI") are read letter by letter, so "an SDE", "an ML/AI".
+const article = (w: string) => {
+  const first = w.trim().split(/[\s/-]/)[0] ?? "";
+  if (/^[A-Z]{2,}$/.test(first)) return /^[AEFHILMNORSX]/.test(first) ? "an" : "a";
+  return /^[AEIOU]/i.test(w) ? "an" : "a";
+};
 
 /** "Backend Developer Intern at Hasura" → "I was a Backend Developer Intern at Hasura"; "Studied at X" → "I studied at X". */
 function asFirstPerson(fact: string) {
@@ -80,7 +85,8 @@ function hook(u: UserProfile, m: Match, r: Reason, variant: number): GroundedLin
       `I'm writing as a fellow ${r.label} grad${eduDetail ? ` (${eduDetail})` : ""} who'd love to build at ${s}.`,
     ],
     company: [
-      `We share a ${r.label.replace(/^Ex-/, "")} connection: ${lowerFirst(asFirstPerson(r.userFact))}, and I saw you were there too.`,
+      // asFirstPerson() starts with the pronoun "I", which stays capitalised mid-sentence; "an Amazon", not "a Amazon".
+      `We share ${article(r.label.replace(/^Ex-/, ""))} ${r.label.replace(/^Ex-/, "")} connection: ${asFirstPerson(r.userFact)}, and I saw you were there too.`,
       `I noticed we both spent time at ${r.label.replace(/^Ex-/, "")}. ${asFirstPerson(r.userFact)}.`,
     ],
     "worked-at-startup": [
@@ -117,15 +123,19 @@ function whyLine(u: UserProfile, m: Match, variant: number): GroundedLine | null
 }
 
 /** One line of proof from the user's own record (latest role + top skills). */
-function proofLine(u: UserProfile, m: Match): GroundedLine | null {
+function proofLine(u: UserProfile, m: Match, hookKind?: Reason["kind"]): GroundedLine | null {
   const c = latestCompany(u);
   const stackOverlap = m.reasons.find((r) => r.kind === "stack");
-  const skills = u.skills.filter((sk) => !stackOverlap?.label.includes(sk)).slice(0, 3);
-  const hookIsCompany = m.reasons.some((r) => (r.kind === "company" || r.kind === "worked-at-startup") && PERSONAL_ORDER.includes(r.kind));
+  // Exact names: a substring test dropped "Java" when the stack line said "JavaScript", "C" for "C++", "SQL" for "MySQL".
+  const mentioned = stackOverlap ? stackOverlap.label.split(", ") : [];
+  const skills = u.skills.filter((sk) => !mentioned.includes(sk)).slice(0, 3);
+  // Only skip the role line when the hook already talked about a company (not whenever any company reason exists:
+  // with a school hook that hid the shared employer entirely).
+  const hookIsCompany = hookKind === "company" || hookKind === "worked-at-startup";
   if (c && !hookIsCompany) {
     return {
       text: `Most recently I was ${c.role ? `${/^[AEIOU]/i.test(c.role) ? "an" : "a"} ${c.role}` : "working"} at ${c.name}${skills.length ? `, working mostly in ${skills.join(", ")}` : ""}.`,
-      facts: [{ side: "you", text: `${c.role ?? "Worked"} at ${c.name}` }, ...(skills.length ? [{ side: "you" as const, text: `Skills: ${skills.join(", ")}` }] : [])],
+      facts: [{ side: "you", text: `${c.role || "Worked"} at ${c.name}` }, ...(skills.length ? [{ side: "you" as const, text: `Skills: ${skills.join(", ")}` }] : [])],
     };
   }
   if (skills.length) {
@@ -145,14 +155,14 @@ export function compose(u: UserProfile, m: Match, variant = 0): Composed {
   if (top) lines.push(hook(u, m, top, variant));
   const why = whyLine(u, m, variant);
   if (why) lines.push(why);
-  const proof = proofLine(u, m);
+  const proof = proofLine(u, m, top?.kind);
   if (proof) lines.push(proof);
   lines.push({
     text: `Would you be open to a 15-minute chat about ${roleAsk(u)} at ${m.startup.name}? Happy to send my CV.`,
     facts: [{ side: "you", text: `Looking for ${u.targetRoles.join(", ") || "a role"}` }],
   });
 
-  const hookLabel = top ? (top.kind === "school" ? `Fellow ${top.label} alum` : top.kind === "worked-at-startup" ? `Ex-${m.startup.name} intern` : top.label) : null;
+  const hookLabel = top ? (top.kind === "school" ? `Fellow ${top.label} alum` : top.kind === "worked-at-startup" ? `Ex-${m.startup.name}${/\bintern/i.test(top.userFact) ? " intern" : ""}` : top.label) : null;
   const role = u.targetRoles[0] ?? "Engineer";
   const subjects = [
     `${hookLabel ? hookLabel + " | " : ""}${role} interested in ${m.startup.name}`,
@@ -166,10 +176,11 @@ export function compose(u: UserProfile, m: Match, variant = 0): Composed {
 
 export function followUp(u: UserProfile, founderName: string, startupName: string, n: number) {
   const f = first(founderName);
+  const sign = u.name || "—"; // same fallback as compose(): never end on an empty line
   const bodies = [
-    `Hi ${f},\n\nBumping this in case it got buried. I'd still love 15 minutes to hear about the team at ${startupName}.\n\nThanks,\n${u.name}`,
-    `Hi ${f},\n\nFollowing up once more. If now isn't a good time, is there someone on the ${startupName} team you'd suggest I speak with?\n\nThanks,\n${u.name}`,
-    `Hi ${f},\n\nLast note from me, I promise. If ${startupName} is hiring later, I'd love to be considered. Wishing you and the team the best.\n\n${u.name}`,
+    `Hi ${f},\n\nBumping this in case it got buried. I'd still love 15 minutes to hear about the team at ${startupName}.\n\nThanks,\n${sign}`,
+    `Hi ${f},\n\nFollowing up once more. If now isn't a good time, is there someone on the ${startupName} team you'd suggest I speak with?\n\nThanks,\n${sign}`,
+    `Hi ${f},\n\nLast note from me, I promise. If ${startupName} is hiring later, I'd love to be considered. Wishing you and the team the best.\n\n${sign}`,
   ];
   return bodies[Math.min(n, bodies.length - 1)];
 }
@@ -190,14 +201,17 @@ export function checkClaims(body: string, u: UserProfile, m: Match): string[] {
     ].map((x) => x.toLowerCase()),
   );
   const supportedText = [...supported].join(" | ");
+  // Whole-word test that also works for names ending in punctuation, e.g. "UIDAI (Aadhaar)" (a plain \b fails there).
+  const word = (s: string, flags = "") => new RegExp(`(?<![A-Za-z0-9])${s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![A-Za-z0-9])`, flags);
   const mentioned = new Set<string>();
   for (const c of COMPANIES) {
-    const re = c.length <= 4 ? new RegExp(`\\b${c.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`) : new RegExp(`\\b${c.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i");
+    const re = c.length <= 4 ? word(c) : word(c, "i");
     if (re.test(body)) mentioned.add(c);
   }
   for (const m2 of body.matchAll(/\bIIT[\s-]+([A-Z][a-z]+)/g)) mentioned.add(`IIT ${m2[1]}`);
   for (const [canon, aliases] of Object.entries(SCHOOL_ALIASES)) {
     if ([canon, ...aliases].some((a) => new RegExp(`\\b${a.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(body))) mentioned.add(canon);
   }
-  return [...mentioned].filter((x) => !supported.has(x.toLowerCase()) && !supportedText.includes(x.toLowerCase()));
+  // Part of a supported name counts ("Google" in "Google India"), but only as whole words: "Ola" is not in "Solarify".
+  return [...mentioned].filter((x) => !supported.has(x.toLowerCase()) && !word(x.toLowerCase()).test(supportedText));
 }

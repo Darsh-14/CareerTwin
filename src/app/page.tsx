@@ -6,11 +6,8 @@ import {
   Briefcase,
   CheckCircle2,
   FileText,
-  FlaskConical,
   GraduationCap,
   Heart,
-  Lock,
-  ShieldCheck,
   Wrench,
 } from "lucide-react";
 import { Logo } from "@/components/Logo";
@@ -40,7 +37,11 @@ const STATS = [
 const FAQ = [
   {
     q: "Will this email founders on my behalf?",
-    a: "No. In test mode every send goes to your own inbox, and the server ignores any other recipient. You read and edit every email before anything leaves.",
+    a: "Only when you press send. Each email goes from your own Gmail to the founder, after you have read and edited it. Nothing is sent automatically, and follow-ups wait for you too.",
+  },
+  {
+    q: "What if a founder's email address is wrong?",
+    a: "Every address shows its status and a confidence score before you send. Verified and likely addresses are marked, guesses are flagged, and invalid ones are marked so you can skip them.",
   },
   {
     q: "Is my CV uploaded anywhere?",
@@ -116,11 +117,6 @@ export default function Home() {
               Try a sample profile
             </Link>
           </div>
-          <ul className="mt-7 flex animate-rise flex-wrap justify-center gap-x-6 gap-y-2 text-[13px] text-zinc-600 [animation-delay:240ms]">
-            <li className="flex items-center gap-1.5"><Lock className="h-3.5 w-3.5 text-zinc-500" /> CV read in your browser</li>
-            <li className="flex items-center gap-1.5"><FlaskConical className="h-3.5 w-3.5 text-zinc-500" /> Test sends only to you</li>
-            <li className="flex items-center gap-1.5"><ShieldCheck className="h-3.5 w-3.5 text-zinc-500" /> Every fact has a source</li>
-          </ul>
         </div>
 
         <HeroDemo />

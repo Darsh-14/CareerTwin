@@ -21,8 +21,16 @@ const server = net.createServer((sock) => {
 await new Promise<void>((r) => server.listen(2526, r));
 Object.assign(process.env, { SMTP_HOST: "127.0.0.1", SMTP_PORT: "2526", SMTP_USER: "me@test.local", SMTP_PASS: "x", SELF_EMAIL: "me@test.local" });
 const { POST } = await import("../../src/app/api/send/route");
-const res = await POST(new Request("http://x/api/send", { method: "POST", body: JSON.stringify({ subject: "Hi", body: "Hello", founderName: "Some Founder", to: "founder@startup.com" }) }));
+const json = { "content-type": "application/json" };
+// Tries every way to add a recipient: to/cc/bcc/replyTo fields and CRLF header injection in subject and name.
+const res = await POST(new Request("http://x/api/send", { method: "POST", headers: json, body: JSON.stringify({ subject: "Hi\r\nBcc: bcc@evil.com", body: "Hello", founderName: "Some Founder\r\nCc: cc@evil.com", to: "founder@startup.com", cc: "cc@evil.com", bcc: ["bcc@evil.com"], replyTo: "r@evil.com" }) }));
 console.log(res.status, await res.json());
+// A cross-site page must not be able to trigger a send (CSRF), and huge bodies are refused.
+const csrf = await POST(new Request("http://x/api/send", { method: "POST", headers: { ...json, origin: "https://evil.example", host: "x" }, body: JSON.stringify({ subject: "a", body: "b" }) }));
+const big = await POST(new Request("http://x/api/send", { method: "POST", headers: json, body: JSON.stringify({ subject: "a", body: "x".repeat(1_000_000) }) }));
+console.log("cross-origin:", csrf.status, "oversized:", big.status);
 console.log("RCPT seen by SMTP server:", rcpts);
-console.log(rcpts.length === 1 && rcpts[0].includes("me@test.local") && !rcpts.join().includes("founder@") ? "PASS: only SELF_EMAIL received it" : "FAIL");
+const ok = res.status === 200 && csrf.status === 403 && big.status === 413 && rcpts.length === 1 && rcpts[0].includes("me@test.local") && !/founder@|evil/.test(rcpts.join());
+console.log(ok ? "PASS: only SELF_EMAIL received it" : "FAIL");
+if (!ok) process.exitCode = 1;
 server.close();

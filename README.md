@@ -14,7 +14,7 @@ No API keys, no paid services, no LLM calls. Everything runs on rules and open-s
 
 ## Quick start
 
-Requires Node.js 20 or later.
+Requires Node.js 22.13 or later (pdf.js 6 needs it).
 
 ```bash
 git clone <this repo>
@@ -63,7 +63,7 @@ The brief asks that no real founder be emailed. This is enforced in three places
 |---|---|
 | `npm run dev` / `build` / `start` | Next.js dev server, production build, production server |
 | `npm run lint` | ESLint |
-| `npm test` | Tests: CV extraction, ranking, email composition and claim checks, and the self-only send lock |
+| `npm test` | Tests: CV extraction, ranking, founder descriptions, email composition and claim checks, and the self-only send lock |
 | `npm run db:build` | Rebuilds `data/startups.json` and `data/founders.json` from `data/seed.ts`. Checks DNS and MX, the company site (founder names on its pages, robots.txt respected), Wikipedia (MediaWiki API, cached), careers pages and press sources. Writes `data/validation-report.json`. |
 | `npm run emails:verify` | The email finder. It looks up MX records and the provider, collects addresses published on each company's own pages, infers the company's address pattern, and runs an SMTP mailbox check and catch-all test when port 25 is open. Writes `data/emails.json` and `data/email-report.json`. |
 

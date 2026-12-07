@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, Briefcase, Building2, ExternalLink, GraduationCap, MapPin, ShieldCheck } from "lucide-react";
+import { ArrowLeft, Briefcase, Building2, ExternalLink, GraduationCap, MapPin } from "lucide-react";
 import { Avatar } from "@/components/Avatar";
 import { EmailBadge, STATUS_META } from "@/components/EmailStatus";
 import { founderById, founders, startupOf } from "@/lib/data";
@@ -21,7 +22,21 @@ export async function generateMetadata({ params }: PageProps<"/people/[id]">): P
 
 const VERIFY_LABEL: Record<VerificationSource, string> = { "company-site": "Company site", wikipedia: "Wikipedia", press: "Press" };
 
-export default async function FounderPage({ params }: PageProps<"/people/[id]">) {
+// The id is URL data: reading it inside Suspense keeps the page shell shareable across links (instant navigation).
+export default function FounderPage({ params }: PageProps<"/people/[id]">) {
+  return (
+    <div className="space-y-6">
+      <Link href="/people" className="inline-flex items-center gap-1 text-sm text-zinc-500 hover:text-zinc-900">
+        <ArrowLeft className="h-4 w-4" /> All founders
+      </Link>
+      <Suspense fallback={<div className="h-[520px] animate-pulse rounded-xl bg-zinc-200/50" />}>
+        <FounderProfile params={params} />
+      </Suspense>
+    </div>
+  );
+}
+
+async function FounderProfile({ params }: { params: PageProps<"/people/[id]">["params"] }) {
   const { id } = await params;
   const f = founderById.get(id);
   if (!f) notFound();
@@ -29,11 +44,7 @@ export default async function FounderPage({ params }: PageProps<"/people/[id]">)
   const cofounders = founders.filter((x) => x.startupId === s.id && x.id !== f.id);
 
   return (
-    <div className="space-y-6">
-      <Link href="/people" className="inline-flex items-center gap-1 text-sm text-zinc-500 hover:text-zinc-900">
-        <ArrowLeft className="h-4 w-4" /> All founders
-      </Link>
-
+    <>
       {/* Header */}
       <div className="flex flex-wrap items-start gap-5 rounded-xl border border-zinc-200/80 bg-white p-6 shadow-[0_1px_2px_rgb(0_0_0/0.04)]">
         <Avatar name={f.name} size="lg" />
@@ -47,7 +58,6 @@ export default async function FounderPage({ params }: PageProps<"/people/[id]">)
               <MapPin className="h-4 w-4" /> {f.location}
             </span>
             <span className="inline-flex items-center gap-1">
-              <ShieldCheck className="h-4 w-4 text-emerald-600" />
               Verified via {f.verifiedBy.map((v) => VERIFY_LABEL[v]).join(", ")}
             </span>
           </div>
@@ -202,7 +212,7 @@ export default async function FounderPage({ params }: PageProps<"/people/[id]">)
           </section>
         </aside>
       </div>
-    </div>
+    </>
   );
 }
 

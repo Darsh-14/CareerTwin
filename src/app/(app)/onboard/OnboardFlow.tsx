@@ -6,7 +6,7 @@ import { ArrowLeft, ArrowRight, Check, CheckCircle2, FileText, GraduationCap, Br
 import { Button, Card, Chip, ChipList, Field, Toggle, inputCls, useHydrated } from "@/components/ui";
 import { useApp, emptyProfile } from "@/lib/store";
 import { extractFacts, extractFromAnswer } from "@/lib/extract";
-import { pdfToText } from "@/lib/pdf";
+import { pdfErrorMessage, pdfToText } from "@/lib/pdf";
 import { SAMPLE_CV } from "@/lib/sample-cv";
 import { CITY_OPTIONS, DOMAIN_OPTIONS, ROLE_OPTIONS } from "@/lib/dictionaries";
 import type { UserProfile } from "@/lib/types";
@@ -70,8 +70,9 @@ function Flow({ initial, startWithSample }: { initial: UserProfile; startWithSam
     setP((prev) => ({ ...prev, [key]: prev[key].includes(v) ? prev[key].filter((x) => x !== v) : [...prev[key], v] }));
 
   function applyText(text: string, source: string, isSample = false) {
-    const { profile, n } = withFacts(p, text, isSample);
-    setP(profile);
+    const { n } = withFacts(p, text, isSample);
+    // Merge into the latest state: a PDF read is async, and edits made meanwhile must not be lost.
+    setP((prev) => withFacts(prev, text, isSample).profile);
     setStatus({ kind: "done", msg: `Read ${source}: found ${n} facts. Check them in “What CareerTwin read”.` });
   }
 
@@ -94,7 +95,7 @@ function Flow({ initial, startWithSample }: { initial: UserProfile; startWithSam
       applyText(text, file.name);
     } catch (e) {
       console.error(e);
-      setStatus({ kind: "error", msg: "Couldn't read that PDF. Try pasting the text instead." });
+      setStatus({ kind: "error", msg: pdfErrorMessage(e) });
     }
   }
 
@@ -172,12 +173,12 @@ function Flow({ initial, startWithSample }: { initial: UserProfile; startWithSam
                     e.preventDefault();
                     setDrag(false);
                     const f = e.dataTransfer.files[0];
-                    if (f) onFile(f);
+                    if (f && status.kind !== "reading") onFile(f);
                   }}
                   className={cn(
                     "flex cursor-pointer flex-col items-center justify-center gap-3 rounded-2xl border-2 border-dashed px-6 py-12 text-center transition-colors focus-within:border-brand-500 focus-within:bg-brand-50/50",
                     drag ? "border-brand-500 bg-brand-50" : cvRead ? "border-emerald-300 bg-emerald-50/40" : "border-zinc-300 hover:border-brand-300 hover:bg-brand-50/30",
-                    status.kind === "reading" && "pointer-events-none opacity-70",
+                    status.kind === "reading" && "cursor-wait opacity-70",
                   )}
                 >
                   {status.kind === "reading" ? (
@@ -199,7 +200,13 @@ function Flow({ initial, startWithSample }: { initial: UserProfile; startWithSam
                     type="file"
                     accept="application/pdf,.pdf"
                     className="sr-only"
-                    onChange={(e) => e.target.files?.[0] && onFile(e.target.files[0])}
+                    disabled={status.kind === "reading"}
+                    onChange={(e) => {
+                      const f = e.target.files?.[0];
+                      // Clear the value so choosing the same file again (e.g. after an error) still fires onChange.
+                      e.target.value = "";
+                      if (f) onFile(f);
+                    }}
                   />
                 </label>
               ) : (
@@ -388,6 +395,7 @@ function WhatWeRead({ p, setP, done }: { p: UserProfile; setP: React.Dispatch<Re
           placeholder="School, degree, year"
           onAdd={(v) => {
             const [school, degree, year] = v.split(",").map((s) => s.trim());
+            if (!school) return;
             setP((x) => ({ ...x, education: [...x.education, { school, degree: degree || undefined, year: Number(year) || undefined }] }));
           }}
         />
@@ -406,6 +414,7 @@ function WhatWeRead({ p, setP, done }: { p: UserProfile; setP: React.Dispatch<Re
           placeholder="Company, role"
           onAdd={(v) => {
             const [name, role] = v.split(",").map((s) => s.trim());
+            if (!name) return;
             setP((x) => ({ ...x, companies: [...x.companies, { name, role: role || undefined }] }));
           }}
         />

@@ -36,7 +36,8 @@ export interface Match {
 const W = { school: 28, company: 20, domain: 20, stack: 10, semantic: 10, role: 5, city: 4, interest: 3, hiring: 2 };
 
 // ───────────── normalisation ─────────────
-const norm = (s: string) => s.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, " ").trim();
+// Drop the accents NFKD splits off ("Zürich" → "zurich"), rather than turning them into word breaks ("zu rich").
+const norm = (s: string) => s.toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
 
 const ALIAS_TO_SCHOOL = new Map<string, string>();
 for (const [canon, aliases] of Object.entries(SCHOOL_ALIASES)) {
@@ -46,7 +47,12 @@ for (const [canon, aliases] of Object.entries(SCHOOL_ALIASES)) {
 export function canonicalSchool(s: string) {
   const n = norm(s);
   const iit = n.match(/^(?:iit|indian institute of technology)\s+(.+)$/);
-  if (iit) return `IIT ${iit[1].replace(/\b\w/g, (c) => c.toUpperCase())}`;
+  if (iit) {
+    // Same names the extractor emits, not "IIT Bhu Varanasi".
+    if (/^(?:bhu\b|varanasi$)/.test(iit[1])) return "IIT (BHU) Varanasi";
+    if (/^(?:ism\b|dhanbad$)/.test(iit[1])) return "IIT (ISM) Dhanbad";
+    return `IIT ${iit[1].replace(/\b\w/g, (c) => c.toUpperCase())}`;
+  }
   return ALIAS_TO_SCHOOL.get(n) ?? s.trim();
 }
 const schoolFamily = (s: string) => (/^IIT /.test(s) ? "IIT" : /^NIT /.test(s) ? "NIT" : /^IIIT/.test(s) ? "IIIT" : /^IIM /.test(s) ? "IIM" : /^BITS/.test(s) ? "BITS" : null);
@@ -54,7 +60,8 @@ const FAMILY_LABEL: Record<string, string> = { IIT: "Fellow IITian", NIT: "Fello
 
 const COMPANY_SYNONYMS: Record<string, string> = { facebook: "meta", "j p morgan": "jpmorgan", "tata consultancy services": "tcs", aws: "amazon" };
 const canonCompany = (s: string) => {
-  const n = norm(s).replace(/\b(pvt|private|ltd|limited|inc|technologies|labs)\b/g, "").trim();
+  // A trailing "India" is the local arm of the same employer: "Google India" = "Google".
+  const n = norm(s).replace(/\b(pvt|private|ltd|limited|inc|technologies|labs)\b/g, "").trim().replace(/\s+india$/, "").replace(/\s+/g, " ");
   return COMPANY_SYNONYMS[n] ?? n;
 };
 
@@ -156,7 +163,7 @@ export function scoreFounder(u: UserProfile, f: Founder, s: Startup, userVec = v
   }
   const atStartup = myCos.find((m) => m.k === canonCompany(s.name));
   if (atStartup) {
-    reasons.push({ kind: "worked-at-startup", label: `You've worked at ${s.name}`, text: `You've already worked at ${s.name}${atStartup.role ? " as " + atStartup.role : ""}.`, userFact: `${atStartup.role ?? "Worked"} at ${s.name}`, theirFact: `${f.name} co-founded ${s.name}`, points: Math.round(W.company * 0.8) });
+    reasons.push({ kind: "worked-at-startup", label: `You've worked at ${s.name}`, text: `You've already worked at ${s.name}${atStartup.role ? " as " + atStartup.role : ""}.`, userFact: `${atStartup.role || "Worked"} at ${s.name}`, theirFact: `${f.name} co-founded ${s.name}`, points: Math.round(W.company * 0.8) });
   }
 
   // Domain fit: picked domains (strong) + domains implied by skills/interests (weaker).

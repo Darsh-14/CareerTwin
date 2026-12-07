@@ -12,13 +12,11 @@ import {
   Circle,
   Copy,
   ExternalLink,
-  FlaskConical,
   GraduationCap,
   KanbanSquare,
   Mail,
   RefreshCw,
   Send,
-  ShieldCheck,
   Users,
   X,
 } from "lucide-react";
@@ -36,6 +34,8 @@ export function gmailComposeUrl(to: string, subject: string, body: string) {
   const e = encodeURIComponent;
   return `https://mail.google.com/mail/?view=cm&fs=1&to=${e(to)}&su=${e(subject)}&body=${e(body)}`;
 }
+/** Google rejects very long compose URLs (HTTP 400/414). Past this, the body goes via the clipboard instead. */
+const GMAIL_URL_MAX = 7500;
 
 const fmtTime = (iso: string) => new Date(iso).toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
 
@@ -44,7 +44,7 @@ export function DraftsWorkspace() {
   const profile = useApp((s) => s.profile);
   const selected = useApp((s) => s.selected);
   const drafts = useApp((s) => s.drafts);
-  const hasOutreach = useApp((s) => Object.keys(s.outreach).length > 0);
+  const hasOutreach = useApp((s) => Object.keys(s.outreach).some((id) => founderById.has(id)));
   if (!hydrated) {
     return (
       <div className="grid gap-4 lg:grid-cols-[240px_minmax(0,1fr)]" aria-hidden>
@@ -152,7 +152,7 @@ function Workspace({ profile, ids }: { profile: UserProfile; ids: string[] }) {
                     {st && st !== "drafted" ? (
                       <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" aria-label="Contacted" />
                     ) : o?.testSentAt ? (
-                      <FlaskConical className="h-4 w-4 shrink-0 text-amber-600" aria-label="Test sent" />
+                      <span className="h-2 w-2 shrink-0 rounded-full bg-amber-500" aria-label="Test sent" />
                     ) : null}
                   </button>
                   {removable && (
@@ -184,7 +184,6 @@ function Workspace({ profile, ids }: { profile: UserProfile; ids: string[] }) {
 function TestModeBanner({ email }: { email: string }) {
   return (
     <div className="flex flex-wrap items-center gap-x-3 gap-y-1 rounded-xl border border-amber-200 bg-amber-50/80 px-4 py-3 text-sm text-amber-950">
-      <FlaskConical className="h-4 w-4 shrink-0 text-amber-700" />
       <p>
         <b className="font-semibold">Test mode.</b> Every send and every Gmail draft goes to <b className="font-semibold">{email || "your own email"}</b>. The
         founder&apos;s address is shown for reference only and is never used.
@@ -213,25 +212,39 @@ function Editor({ profile, match }: { profile: UserProfile; match: Match }) {
   const issues = checkClaims(draft.body, profile, match);
   const words = draft.body.trim() ? draft.body.trim().split(/\s+/).length : 0;
   const contacted = Boolean(outreach && outreach.stage !== "drafted");
-  // "Edited" = the stored body isn't one of the phrasings CareerTwin itself produces (so a plain Regenerate never asks).
-  const edited = useMemo(
-    () => Boolean(stored) && ![0, 1, 2, 3, 4, 5].some((v) => compose(profile, match, v).body === stored!.body),
-    [stored, profile, match],
-  );
+  // Which of CareerTwin's own phrasings (subject and body) the stored draft is, or -1 if the user changed it.
+  const storedVariant = useMemo(() => {
+    if (!stored) return -1;
+    return [0, 1, 2, 3, 4, 5].findIndex((v) => {
+      const c = compose(profile, match, v);
+      return c.body === stored.body && c.subject === stored.subject;
+    });
+  }, [stored, profile, match]);
+  // "Edited" = not one of the generated phrasings (so a plain Regenerate never asks, but a changed subject does).
+  const edited = Boolean(stored) && storedVariant < 0;
 
   const regenerate = () => {
     if (edited && !window.confirm("Replace your edited draft with a new phrasing? Your edits will be lost.")) return;
-    const next = compose(profile, match, variant + 1);
-    setVariant((v) => v + 1);
+    // Continue from the phrasing on screen; `variant` resets to 0 when switching people and back.
+    const nextVariant = (storedVariant >= 0 ? storedVariant : variant) + 1;
+    const next = compose(profile, match, nextVariant);
+    setVariant(nextVariant);
     setDraft({ founderId: id, subject: next.subject, body: next.body, factsUsed: next.factsUsed, generator: "template", updatedAt: new Date().toISOString() });
     say("ok", "New phrasing, same facts.");
   };
 
   const openGmail = (fromFallback = false) => {
     save({});
-    window.open(gmailComposeUrl(profile.email, draft.subject, draft.body), "_blank", "noopener");
+    const full = gmailComposeUrl(profile.email, draft.subject, draft.body);
+    const tooLong = full.length > GMAIL_URL_MAX;
+    window.open(tooLong ? gmailComposeUrl(profile.email, draft.subject, "") : full, "_blank", "noopener");
     markTestSent(id, "gmail");
-    if (!fromFallback) say("ok", `Opened in Gmail, addressed to ${profile.email || "you"}. Send it to see how it reads in an inbox.`);
+    if (tooLong) {
+      navigator.clipboard?.writeText(draft.body).then(
+        () => say("warn", "This email is too long for a Gmail link, so the body was copied. Paste it into the Gmail window."),
+        () => say("warn", "This email is too long for a Gmail link. Use Copy, then paste the body into the Gmail window."),
+      );
+    } else if (!fromFallback) say("ok", `Opened in Gmail, addressed to ${profile.email || "you"}. Send it to see how it reads in an inbox.`);
   };
 
   const sendTest = async () => {
@@ -243,15 +256,18 @@ function Editor({ profile, match }: { profile: UserProfile; match: Match }) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ subject: draft.subject, body: draft.body, founderName: match.founder.name }),
       });
-      const j = await r.json();
+      // Error pages (proxy, crash) may not be JSON: that is a failed send, not a network error.
+      const j: { to?: string; message?: string; error?: string } = await r.json().catch(() => ({}));
       if (r.ok) {
         markTestSent(id, "smtp-test");
-        say("ok", `Test email sent to ${j.to}. Check your inbox.`);
+        say("ok", `Test email sent to ${j.to || profile.email || "you"}. Check your inbox.`);
       } else if (r.status === 501) {
         say("warn", "Server sending isn't set up (it's optional), so Gmail opened instead, addressed to you.");
         openGmail(true);
+      } else if (r.status === 429) {
+        say("err", "Too many test sends in the last minute. Wait a minute, or use Open in Gmail.");
       } else {
-        say("err", `Send failed: ${j.message ?? j.error}`);
+        say("err", `Send failed: ${j.message ?? j.error ?? `server error ${r.status}`}`);
       }
     } catch {
       say("err", "Network error while sending. Try Open in Gmail instead.");
@@ -272,7 +288,7 @@ function Editor({ profile, match }: { profile: UserProfile; match: Match }) {
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 px-5 py-3 text-sm">
           <span className="w-16 shrink-0 text-xs font-medium text-zinc-500">To</span>
           <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-50 px-2.5 py-1 text-xs font-medium text-amber-900 ring-1 ring-amber-200">
-            <FlaskConical className="h-3 w-3" /> {profile.email || "your email"} (you)
+            {profile.email || "your email"} (you)
           </span>
         </div>
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 px-5 py-3 text-sm">
@@ -316,7 +332,7 @@ function Editor({ profile, match }: { profile: UserProfile; match: Match }) {
       <div className="flex flex-wrap items-center gap-2 border-t border-zinc-100 bg-zinc-50/60 px-4 py-3">
         <span className={cn("mr-auto text-xs", words > 150 ? "font-medium text-amber-700" : "text-zinc-600")}>
           <span className="tabular-nums">{words}</span> words{words > 150 ? " · shorter emails get more replies" : ""}
-          {outreach?.testSentAt ? ` · test sent ${fmtTime(outreach.testSentAt)}` : stored?.updatedAt ? " · edited" : " · built from shared facts"}
+          {outreach?.testSentAt ? ` · test sent ${fmtTime(outreach.testSentAt)}` : edited ? " · edited" : " · built from shared facts"}
         </span>
         <Button variant="ghost" size="sm" onClick={regenerate} title="Another phrasing, same facts">
           <RefreshCw className="h-4 w-4" /> Regenerate
@@ -325,8 +341,12 @@ function Editor({ profile, match }: { profile: UserProfile; match: Match }) {
           variant="ghost"
           size="sm"
           onClick={async () => {
-            await navigator.clipboard.writeText(`Subject: ${draft.subject}\n\n${draft.body}`);
-            say("ok", "Copied to clipboard.");
+            try {
+              await navigator.clipboard.writeText(`Subject: ${draft.subject}\n\n${draft.body}`);
+              say("ok", "Copied to clipboard.");
+            } catch {
+              say("err", "Couldn't copy. Your browser blocked clipboard access; select the text and copy it instead.");
+            }
           }}
         >
           <Copy className="h-4 w-4" /> Copy
@@ -402,7 +422,7 @@ function PersonPanel({ match, body }: { match: Match; body: string }) {
             </p>
           ))}
           <p className="flex items-center gap-2 text-xs text-zinc-600">
-            <ShieldCheck className="h-4 w-4 text-emerald-600" /> Checked against: {f.verifiedBy.join(", ")}
+            Checked against: {f.verifiedBy.join(", ")}
           </p>
         </div>
       </Card>
