@@ -5,7 +5,7 @@ Cold emails to Indian startup founders, built on what you actually share with th
 You upload your CV and answer a few questions. CareerTwin pulls out your schools, companies, skills and interests. It ranks 93 founders of 48 Indian startups by what you have in common and how well each startup fits you, and shows the reason for every rank. It then drafts a short email for each founder from those shared facts. You edit the draft and send a **test copy to yourself**. A small pipeline tracks replies and follow-ups.
 
 - **Live demo:** https://careertwin-one.vercel.app
-- **Methodology doc:** https://docs.google.com/document/d/10dL9nZ47lg2UeBR7W839R1Td-Sv2Yge2D1dYGWSlno8/edit?usp=sharing
+- **Methodology doc:** https://docs.google.com/document/d/1rpfM0-4CHupNxVn8Hvff9NLXmpv5NuIbNKQUqyTwvX0/edit?usp=sharing
 - **Data and email method:** see `/data` in the app, which shows every check, status and cost behind the numbers below.
 
 No API keys, no paid services, no LLM calls. Everything runs on rules and open-source libraries, mostly in your browser.
