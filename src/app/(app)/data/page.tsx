@@ -29,6 +29,7 @@ export default function Page() {
   return (
     <div className="space-y-10">
       <PageHeader
+        eyebrow="Transparency"
         title="Data & founder emails"
         subtitle="How the startup database was built, how founder emails are found and checked, what that costs, and the results on this real sample."
       />
@@ -70,21 +71,21 @@ export default function Page() {
       {/* ───────── Email method ───────── */}
       <section className="space-y-4">
         <h2 className="text-lg font-semibold">2 · Finding and checking founder emails</h2>
-        <div className="grid gap-3 md:grid-cols-5">
+        <ol className="grid gap-3 sm:grid-cols-2 xl:grid-cols-5">
           {STEPS.map(({ icon: Icon, title, body, cost }, i) => (
-            <div key={title} className="rounded-2xl border border-zinc-200 bg-white p-4 shadow-sm">
+            <li key={title} className="relative rounded-xl border border-zinc-200/80 bg-white p-4 shadow-[0_1px_2px_rgb(0_0_0/0.04)]">
               <div className="mb-2 flex items-center gap-2">
                 <span className="grid h-7 w-7 place-items-center rounded-lg bg-brand-50 text-brand-600">
                   <Icon className="h-4 w-4" />
                 </span>
-                <span className="text-xs font-semibold text-zinc-400">STEP {i + 1}</span>
+                <span className="font-mono text-[11px] font-semibold text-zinc-500">STEP {i + 1}</span>
               </div>
               <p className="text-sm font-semibold">{title}</p>
               <p className="mt-1 text-xs leading-relaxed text-zinc-600">{body}</p>
-              <p className="mt-2 text-[11px] font-medium text-zinc-400">{cost}</p>
-            </div>
+              <p className="mt-2 inline-block rounded-md bg-zinc-100 px-1.5 py-0.5 text-[11px] font-medium text-zinc-700">{cost}</p>
+            </li>
           ))}
-        </div>
+        </ol>
         <p className="text-xs text-zinc-500">
           Deliberately not used: harvesting addresses from LinkedIn or GitHub commits (against their terms), and paid finder APIs (the brief asks for free tools). Addresses are stored only as pattern + masked form, so the public repo doesn&apos;t become a founder email list.
         </p>
@@ -95,9 +96,13 @@ export default function Page() {
         <h2 className="text-lg font-semibold">3 · Results on the real sample ({total} founders, {r.startups} startups)</h2>
         <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_360px]">
           <Card title={`Email status · run ${r.generatedOn} in ${r.runtimeSeconds}s · SMTP probe: ${r.smtpProbe}`}>
-            <div className="flex h-3 overflow-hidden rounded-full">
+            <div
+              className="flex h-3 overflow-hidden rounded-full bg-zinc-100"
+              role="img"
+              aria-label={ORDER.map((k) => `${STATUS_META[k].label}: ${r.status[k as keyof typeof r.status]}`).join(", ")}
+            >
               {ORDER.map((k) => (
-                <div key={k} className={STATUS_META[k].dot} style={{ width: `${(r.status[k as keyof typeof r.status] / total) * 100}%` }} title={k} />
+                <div key={k} className={STATUS_META[k].dot} style={{ width: `${(r.status[k as keyof typeof r.status] / total) * 100}%` }} title={`${STATUS_META[k].label}: ${r.status[k as keyof typeof r.status]}`} />
               ))}
             </div>
             <ul className="mt-4 grid gap-2 sm:grid-cols-2">
@@ -122,7 +127,7 @@ export default function Page() {
           </Card>
           <Card title="Mail providers (by startup)">
             <Bars rows={Object.entries(r.providers).map(([label, n]) => ({ label, n: n as number, of: r.startups }))} />
-            <p className="mt-4 text-xs font-semibold uppercase tracking-wide text-zinc-400">Inferred company patterns</p>
+            <p className="mt-4 text-xs font-semibold uppercase tracking-wide text-zinc-500">Inferred company patterns</p>
             <p className="mt-1 text-sm text-zinc-700">
               {Object.entries(r.foundersByInferredPattern)
                 .map(([p, n]) => `${p}@ (${n})`)
@@ -131,10 +136,10 @@ export default function Page() {
           </Card>
         </div>
 
-        <div className="overflow-x-auto rounded-2xl border border-zinc-200 bg-white shadow-sm">
+        <div className="overflow-x-auto rounded-xl border border-zinc-200/80 bg-white shadow-[0_1px_2px_rgb(0_0_0/0.04)]">
           <table className="w-full text-sm">
             <thead>
-              <tr className="border-b border-zinc-100 text-left text-xs uppercase tracking-wide text-zinc-400">
+              <tr className="border-b border-zinc-100 text-left text-xs uppercase tracking-wide text-zinc-500">
                 <th className="px-4 py-3">Founder</th>
                 <th className="py-3">Startup</th>
                 <th className="py-3">Provider</th>
@@ -177,10 +182,10 @@ export default function Page() {
       {/* ───────── Cost ───────── */}
       <section className="space-y-4">
         <h2 className="text-lg font-semibold">4 · What it costs per 1,000 founders</h2>
-        <div className="overflow-x-auto rounded-2xl border border-zinc-200 bg-white shadow-sm">
+        <div className="overflow-x-auto rounded-xl border border-zinc-200/80 bg-white shadow-[0_1px_2px_rgb(0_0_0/0.04)]">
           <table className="w-full text-sm">
             <thead>
-              <tr className="border-b border-zinc-100 text-left text-xs uppercase tracking-wide text-zinc-400">
+              <tr className="border-b border-zinc-100 text-left text-xs uppercase tracking-wide text-zinc-500">
                 <th className="px-4 py-3">Approach</th>
                 <th className="py-3">What you pay</th>
                 <th className="py-3">≈ per 1,000 founders</th>
@@ -216,7 +221,7 @@ export default function Page() {
 
 function Stat({ value, label }: { value: number | string; label: string }) {
   return (
-    <div className="rounded-2xl border border-zinc-200 bg-white px-5 py-4">
+    <div className="rounded-xl border border-zinc-200/80 bg-white px-5 py-4">
       <p className="text-2xl font-semibold tabular-nums">{value}</p>
       <p className="text-xs text-zinc-500">{label}</p>
     </div>
@@ -225,7 +230,7 @@ function Stat({ value, label }: { value: number | string; label: string }) {
 
 function Card({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <div className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm">
+    <div className="rounded-xl border border-zinc-200/80 bg-white p-5 shadow-[0_1px_2px_rgb(0_0_0/0.04)]">
       <p className="mb-3 text-sm font-semibold">{title}</p>
       {children}
     </div>

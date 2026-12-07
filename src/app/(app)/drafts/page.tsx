@@ -9,6 +9,7 @@ export default function Page() {
   return (
     <>
       <PageHeader
+        eyebrow="Step 3 · Review & send"
         title="Review & send"
         subtitle="Short emails built only from what you and each founder share. Edit freely. In test mode, sends go to your own inbox, never to founders."
       />

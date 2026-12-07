@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, Briefcase, Building2, ExternalLink, GraduationCap, MapPin, ShieldCheck, Sparkles } from "lucide-react";
+import { ArrowLeft, Briefcase, Building2, ExternalLink, GraduationCap, MapPin, ShieldCheck } from "lucide-react";
 import { Avatar } from "@/components/Avatar";
 import { EmailBadge, STATUS_META } from "@/components/EmailStatus";
 import { founderById, founders, startupOf } from "@/lib/data";
 import type { VerificationSource } from "@/lib/types";
 import { CommonGround } from "./CommonGround";
+import { cn } from "@/lib/utils";
 
 export function generateStaticParams() {
   return founders.map((f) => ({ id: f.id }));
@@ -34,7 +35,7 @@ export default async function FounderPage({ params }: PageProps<"/people/[id]">)
       </Link>
 
       {/* Header */}
-      <div className="flex flex-wrap items-start gap-5 rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm">
+      <div className="flex flex-wrap items-start gap-5 rounded-xl border border-zinc-200/80 bg-white p-6 shadow-[0_1px_2px_rgb(0_0_0/0.04)]">
         <Avatar name={f.name} size="lg" />
         <div className="min-w-0 flex-1">
           <h1 className="text-2xl font-semibold tracking-tight">{f.name}</h1>
@@ -56,9 +57,9 @@ export default async function FounderPage({ params }: PageProps<"/people/[id]">)
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_380px]">
         <div className="space-y-6">
           {/* Experience */}
-          <section className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm">
+          <section className="rounded-xl border border-zinc-200/80 bg-white p-6 shadow-[0_1px_2px_rgb(0_0_0/0.04)]">
             <h2 className="mb-4 flex items-center gap-2 font-semibold">
-              <Briefcase className="h-4 w-4 text-zinc-400" /> Experience
+              <Briefcase className="h-4 w-4 text-zinc-500" /> Experience
             </h2>
             <ol className="relative space-y-5 border-l border-zinc-200 pl-6">
               <TimelineItem title={f.role} org={s.name} sub={`${s.founded ? `${s.founded} – present · ` : ""}${s.city}`} current />
@@ -69,21 +70,21 @@ export default async function FounderPage({ params }: PageProps<"/people/[id]">)
             {f.highlights.length > 0 && (
               <ul className="mt-5 space-y-2 border-t border-zinc-100 pt-4">
                 {f.highlights.map((h) => (
-                  <li key={h} className="flex gap-2 text-sm text-zinc-700">
-                    <Sparkles className="mt-0.5 h-4 w-4 shrink-0 text-amber-500" /> {h}
+                  <li key={h} className="flex gap-2.5 text-sm text-zinc-700">
+                    <span aria-hidden className="mt-2 h-1 w-1 shrink-0 rounded-full bg-zinc-400" /> {h}
                   </li>
                 ))}
               </ul>
             )}
             {f.pastCompanies.length === 0 && f.highlights.length === 0 && (
-              <p className="mt-4 text-xs text-zinc-400">No earlier roles are publicly documented in our sources, so none are shown.</p>
+              <p className="mt-4 text-xs text-zinc-500">No earlier roles are publicly documented in our sources, so none are shown.</p>
             )}
           </section>
 
           {/* Education */}
-          <section className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm">
+          <section className="rounded-xl border border-zinc-200/80 bg-white p-6 shadow-[0_1px_2px_rgb(0_0_0/0.04)]">
             <h2 className="mb-4 flex items-center gap-2 font-semibold">
-              <GraduationCap className="h-4 w-4 text-zinc-400" /> Education
+              <GraduationCap className="h-4 w-4 text-zinc-500" /> Education
             </h2>
             {f.education.length ? (
               <ul className="space-y-3">
@@ -100,14 +101,14 @@ export default async function FounderPage({ params }: PageProps<"/people/[id]">)
                 ))}
               </ul>
             ) : (
-              <p className="text-sm text-zinc-400">Not publicly documented in our sources.</p>
+              <p className="text-sm text-zinc-500">Not publicly documented in our sources.</p>
             )}
           </section>
 
           {/* Startup */}
-          <section className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm">
+          <section className="rounded-xl border border-zinc-200/80 bg-white p-6 shadow-[0_1px_2px_rgb(0_0_0/0.04)]">
             <h2 className="mb-1 flex items-center gap-2 font-semibold">
-              <Building2 className="h-4 w-4 text-zinc-400" /> {s.name}
+              <Building2 className="h-4 w-4 text-zinc-500" /> {s.name}
             </h2>
             <p className="mb-4 text-sm text-zinc-600">{s.oneLiner}</p>
             <dl className="grid grid-cols-2 gap-x-6 gap-y-3 text-sm sm:grid-cols-3">
@@ -134,7 +135,7 @@ export default async function FounderPage({ params }: PageProps<"/people/[id]">)
             </div>
             {cofounders.length > 0 && (
               <div className="mt-5 border-t border-zinc-100 pt-4">
-                <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-zinc-400">Co-founders</p>
+                <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-zinc-500">Co-founders</p>
                 <div className="flex flex-wrap gap-2">
                   {cofounders.map((c) => (
                     <Link key={c.id} href={`/people/${c.id}`} className="flex items-center gap-2 rounded-full border border-zinc-200 py-1 pl-1 pr-3 text-sm hover:bg-zinc-50">
@@ -151,7 +152,7 @@ export default async function FounderPage({ params }: PageProps<"/people/[id]">)
           <CommonGround founderId={f.id} />
 
           {/* Contact: email found + how sure we are */}
-          <section className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm">
+          <section className="rounded-xl border border-zinc-200/80 bg-white p-6 shadow-[0_1px_2px_rgb(0_0_0/0.04)]">
             <div className="mb-3 flex items-center justify-between">
               <h2 className="font-semibold">Contact</h2>
               <EmailBadge email={f.email} />
@@ -163,9 +164,9 @@ export default async function FounderPage({ params }: PageProps<"/people/[id]">)
                   Pattern <span className="font-mono">{f.email.pattern}@{f.email.domain}</span> · {f.email.provider}
                 </p>
                 <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-zinc-100">
-                  <div className="h-full rounded-full bg-emerald-500" style={{ width: `${f.email.confidence}%` }} />
+                  <div className={cn("h-full rounded-full", STATUS_META[f.email.status].dot)} style={{ width: `${f.email.confidence}%` }} />
                 </div>
-                <p className="mt-1 text-[11px] text-zinc-400">{STATUS_META[f.email.status].help}</p>
+                <p className="mt-1 text-[11px] text-zinc-500">{STATUS_META[f.email.status].help}</p>
               </>
             ) : (
               <p className="text-sm text-zinc-500">{f.email ? STATUS_META[f.email.status].help : "Not checked yet."}</p>
@@ -178,13 +179,13 @@ export default async function FounderPage({ params }: PageProps<"/people/[id]">)
                 {f.email.alternatives.length > 0 && <li>• Next patterns to try: {f.email.alternatives.join(", ")}</li>}
               </ul>
             )}
-            <p className="mt-3 text-[11px] text-zinc-400">
-              Addresses are masked and never stored in full. <Link href="/data" className="text-brand-700 hover:underline">How emails are found and checked →</Link>
+            <p className="mt-3 text-[11px] text-zinc-500">
+              Addresses are masked and never stored in full. <Link href="/data" className="text-brand-700 hover:underline">How emails are found and checked</Link>
             </p>
           </section>
 
           {/* Sources */}
-          <section className="rounded-2xl border border-zinc-200 bg-white p-6 shadow-sm">
+          <section className="rounded-xl border border-zinc-200/80 bg-white p-6 shadow-[0_1px_2px_rgb(0_0_0/0.04)]">
             <h2 className="mb-3 font-semibold">Sources</h2>
             <ul className="space-y-2 text-xs">
               {[...f.sources, ...s.sources]
@@ -194,7 +195,7 @@ export default async function FounderPage({ params }: PageProps<"/people/[id]">)
                     <a href={src.url} target="_blank" rel="noreferrer" className="break-all text-brand-700 hover:underline">
                       {src.url.replace(/^https?:\/\/(www\.)?/, "")}
                     </a>
-                    <span className="shrink-0 text-zinc-400">{src.accessedOn}</span>
+                    <span className="shrink-0 text-zinc-500">{src.accessedOn}</span>
                   </li>
                 ))}
             </ul>
@@ -211,7 +212,7 @@ function TimelineItem({ title, org, sub, current }: { title: string; org: string
       <span className={`absolute -left-[31px] top-1 h-3 w-3 rounded-full border-2 border-white ${current ? "bg-brand-600" : "bg-zinc-300"}`} />
       <p className="font-medium">{title}</p>
       <p className="text-sm text-zinc-600">{org}</p>
-      {sub && <p className="text-xs text-zinc-400">{sub}</p>}
+      {sub && <p className="text-xs text-zinc-500">{sub}</p>}
     </li>
   );
 }
@@ -219,7 +220,7 @@ function TimelineItem({ title, org, sub, current }: { title: string; org: string
 function Fact({ k, v }: { k: string; v: string }) {
   return (
     <div>
-      <dt className="text-xs text-zinc-400">{k}</dt>
+      <dt className="text-xs text-zinc-500">{k}</dt>
       <dd className="text-zinc-800">{v}</dd>
     </div>
   );

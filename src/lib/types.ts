@@ -94,7 +94,9 @@ export interface Outreach {
   stage: OutreachStage;
   sentAt?: string;
   /** How the first email went out: test send via SMTP, Gmail compose, or copied by hand. */
-  sentVia?: "smtp-test" | "gmail" | "copy";
+  sentVia?: "smtp-test" | "gmail" | "copy" | "manual";
+  /** Last time a test copy went to the user's own inbox. Tests never change the stage. */
+  testSentAt?: string;
   followUpDue?: string;
   followUps?: number; // follow-ups sent so far (max 3: days 7, 14, 21)
   notes: { at: string; text: string }[];

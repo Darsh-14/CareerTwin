@@ -29,6 +29,8 @@ interface AppState {
   setSelected: (ids: string[]) => void;
   setStage: (founderId: string, stage: OutreachStage) => void;
   markSent: (founderId: string, via: NonNullable<Outreach["sentVia"]>) => void;
+  /** Records a test copy sent to yourself. Does not move the contact out of "Drafted". */
+  markTestSent: (founderId: string, via: "smtp-test" | "gmail") => void;
   logFollowUp: (founderId: string) => void;
   addNote: (founderId: string, text: string) => void;
   reset: () => void;
@@ -71,7 +73,7 @@ export const useApp = create<AppState>()(
         set((s) => {
           const prev = s.outreach[founderId] ?? { founderId, stage: "drafted" as const, notes: [] };
           const sentAt = prev.sentAt ?? new Date().toISOString();
-          const label = via === "smtp-test" ? "Test email sent to yourself" : via === "gmail" ? "Sent from Gmail" : "Copied and sent manually";
+          const label = via === "smtp-test" ? "Test email sent to yourself" : via === "gmail" ? "Sent from Gmail" : via === "manual" ? "Marked as contacted" : "Copied and sent manually";
           return {
             outreach: {
               ...s.outreach,
@@ -85,6 +87,14 @@ export const useApp = create<AppState>()(
                 notes: [...prev.notes, { at: new Date().toISOString(), text: label }],
               },
             },
+          };
+        }),
+      markTestSent: (founderId, via) =>
+        set((s) => {
+          const prev = s.outreach[founderId] ?? { founderId, stage: "drafted" as const, notes: [] };
+          const text = via === "smtp-test" ? "Test copy sent to your inbox" : "Test copy opened in Gmail, addressed to you";
+          return {
+            outreach: { ...s.outreach, [founderId]: { ...prev, testSentAt: new Date().toISOString(), notes: [...prev.notes, { at: new Date().toISOString(), text }] } },
           };
         }),
       logFollowUp: (founderId) =>

@@ -156,7 +156,7 @@ export function compose(u: UserProfile, m: Match, variant = 0): Composed {
   const role = u.targetRoles[0] ?? "Engineer";
   const subjects = [
     `${hookLabel ? hookLabel + " | " : ""}${role} interested in ${m.startup.name}`,
-    `${hookLabel ? hookLabel + " → " : ""}${m.startup.name}?`,
+    `${hookLabel ? hookLabel + ", " : ""}${role} role at ${m.startup.name}?`,
   ];
 
   const body = [`Hi ${f},`, "", ...lines.map((l) => l.text), "", "Thanks,", u.name || "—"].join("\n");

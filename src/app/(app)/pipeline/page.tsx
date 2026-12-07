@@ -8,6 +8,7 @@ export default function Page() {
   return (
     <>
       <PageHeader
+        eyebrow="Step 4 · Track"
         title="Pipeline"
         subtitle="Who you contacted and what happened next. Follow-ups come due on day 7, 14 and 21 and stop once someone replies."
       />
